@@ -1,0 +1,7 @@
+﻿formulation,profile,n_per_scenario,parameters_min_gCO2eq_per_day,parameters_max_gCO2eq_per_day,weights_min_gCO2eq_per_day,weights_max_gCO2eq_per_day
+GA-Food,Regular,10,2796.7,4210.5,3916.7,4440.7
+GA-Food,Vegetarian,10,2546.9,2847.3,2715.1,2748.1
+GA-Food,Vegan,10,1654.2,1868.1,1822.4,1869.5
+GA-Meal,Regular,10,3653.8,5635.2,4312.3,4758.5
+GA-Meal,Vegetarian,10,2513.1,2892.8,2630.3,2711.7
+GA-Meal,Vegan,10,1675.3,1809.7,1727.6,1765.0
