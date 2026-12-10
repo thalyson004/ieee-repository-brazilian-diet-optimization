@@ -1,0 +1,322 @@
+{
+  "method": "MILP",
+  "condition": "daily",
+  "nutrition_only": true,
+  "status_code": 0,
+  "status": "optimal",
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "time_limit_seconds": 60,
+  "duration_seconds": 0.9621670999986236,
+  "preparation_seconds": 0.0036262000030546915,
+  "solver_objective": 0.04707490616966602,
+  "dual_bound": 0.04707490616966602,
+  "relative_gap": 0.0,
+  "nodes": 23.0,
+  "maximum_normalized_constraint_residual": 2.220446049250313e-16,
+  "maximum_integrality_residual": 0.0,
+  "choices": [
+    74,
+    103,
+    22,
+    69,
+    131,
+    40
+  ],
+  "objective": 472.81428603984637,
+  "normalized_nutrient_deviation": 0.04707490616966587,
+  "mean_normalized_nutrient_deviation": 0.04707490616966587,
+  "daily_normalized_nutrient_deviation": 0.04707490616966587,
+  "weighted_nutrient_penalty": 471.07858603984636,
+  "carbon_gco2eq_per_day": 3471.4,
+  "unique_foods": 18,
+  "mean_bounds_satisfied": 19,
+  "daily_bounds_satisfied": 19,
+  "mean_all_bounds_satisfied": false,
+  "days_all_bounds_satisfied": 0,
+  "all_days_all_bounds_satisfied": false,
+  "maximum_relative_daily_violation": 0.036496499999999966,
+  "daily_nutrients": [
+    {
+      "Energia": 2013.6,
+      "Carboidrato total": 249.00500000000002,
+      "Proteína": 94.30200000000002,
+      "Lipídios": 78.623,
+      "Fibra alimentar": 33.235,
+      "Vitamina A (RAE)": 757.688,
+      "Vitamina C": 247.95399999999998,
+      "Vitamina D": 16.45,
+      "Alfa-tocoferol (Vitamina E)": 15.573999999999998,
+      "Tiamina": 1.234,
+      "Riboflavina": 1.1280000000000001,
+      "Niacina": 15.687,
+      "Vitamina B6": 1.4140000000000001,
+      "Vitamina B12": 16.764,
+      "Cálcio": 1440.2330000000002,
+      "Magnésio": 418.14,
+      "Sódio": 2072.993
+    }
+  ],
+  "mean_nutrients": {
+    "Energia": 2013.6,
+    "Carboidrato total": 249.00500000000002,
+    "Proteína": 94.30200000000002,
+    "Lipídios": 78.623,
+    "Fibra alimentar": 33.235,
+    "Vitamina A (RAE)": 757.688,
+    "Vitamina C": 247.95399999999998,
+    "Vitamina D": 16.45,
+    "Alfa-tocoferol (Vitamina E)": 15.573999999999998,
+    "Tiamina": 1.234,
+    "Riboflavina": 1.1280000000000001,
+    "Niacina": 15.687,
+    "Vitamina B6": 1.4140000000000001,
+    "Vitamina B12": 16.764,
+    "Cálcio": 1440.2330000000002,
+    "Magnésio": 418.14,
+    "Sódio": 2072.993
+  },
+  "bound_deviations": [
+    {
+      "nutrient": "Energia",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Carboidrato total",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Proteína",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Lipídios",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Fibra alimentar",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Vitamina A (RAE)",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Vitamina C",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Vitamina D",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Alfa-tocoferol (Vitamina E)",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Tiamina",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Riboflavina",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Niacina",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Vitamina B6",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Vitamina B12",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Cálcio",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Magnésio",
+      "side": "lower",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Energia",
+      "side": "upper",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Carboidrato total",
+      "side": "upper",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Proteína",
+      "side": "upper",
+      "mean_relative_violation": 0.0,
+      "violating_days": 0,
+      "maximum_relative_daily_violation": 0.0
+    },
+    {
+      "nutrient": "Lipídios",
+      "side": "upper",
+      "mean_relative_violation": 0.010578406169665907,
+      "violating_days": 1,
+      "maximum_relative_daily_violation": 0.010578406169665907
+    },
+    {
+      "nutrient": "Sódio",
+      "side": "upper",
+      "mean_relative_violation": 0.036496499999999966,
+      "violating_days": 1,
+      "maximum_relative_daily_violation": 0.036496499999999966
+    }
+  ],
+  "menu": {
+    "1": {
+      "Café da Manhã": [
+        {
+          "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+          "quantidade": "50"
+        },
+        {
+          "alimento": "Queijo, ricota, light",
+          "quantidade": "60"
+        },
+        {
+          "alimento": "Kiwi, in natura",
+          "quantidade": "100"
+        }
+      ],
+      "Lanche da Manhã": [
+        {
+          "alimento": "Banana, da terra, assada, s/ adição de ingredientes",
+          "quantidade": "120"
+        }
+      ],
+      "Almoço": [
+        {
+          "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+          "quantidade": "150"
+        },
+        {
+          "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+          "quantidade": "130"
+        },
+        {
+          "alimento": "Tomate, in natura",
+          "quantidade": "60"
+        },
+        {
+          "alimento": "Cenoura, s/ casca, crua",
+          "quantidade": "50"
+        }
+      ],
+      "Lanche da Tarde": [
+        {
+          "alimento": "Iogurte, frutas, diet",
+          "quantidade": "150"
+        },
+        {
+          "alimento": "Morango, in natura",
+          "quantidade": "150"
+        },
+        {
+          "alimento": "Chia, semente, seca",
+          "quantidade": "10"
+        }
+      ],
+      "Jantar": [
+        {
+          "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+          "quantidade": "150"
+        },
+        {
+          "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+          "quantidade": "100"
+        },
+        {
+          "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+          "quantidade": "150"
+        },
+        {
+          "alimento": "Alface, crua",
+          "quantidade": "50"
+        },
+        {
+          "alimento": "Tomate, in natura",
+          "quantidade": "50"
+        },
+        {
+          "alimento": "Azeite, oliva",
+          "quantidade": "10"
+        }
+      ],
+      "Ceia": [
+        {
+          "alimento": "Abacate, polpa, in natura",
+          "quantidade": "100"
+        },
+        {
+          "alimento": "Bebida, chá, infusão, s/ açúcar (média de várias ervas)",
+          "quantidade": "200"
+        }
+      ]
+    }
+  },
+  "assessment_seconds": 0.0003880000003846362,
+  "profile": "regular",
+  "analysis": "one-day-minimum-normalized-nutrient-deviation"
+}

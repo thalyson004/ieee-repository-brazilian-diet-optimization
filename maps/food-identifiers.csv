@@ -1,0 +1,301 @@
+﻿source_food_name,profiles,selected_tbca_code,replication_tbca_code,environment_lookup_label,used_in_selected,used_in_replication,preparation_words_in_source,record_available_in_replication,code_differs_between_collections
+"Abacate, polpa, in natura",Regular|Vegan|Vegetarian,BRC0001C,BRC0001C,"Abacate, polpa, in natura",True,True,in natura,True,False
+"Abacaxi, polpa, in natura",Regular|Vegan|Vegetarian,BRC0002C,BRC0002C,"Abacaxi, polpa, in natura",True,True,in natura,True,False
+"Abobrinha, italiana, c/ casca, cozida, drenada, s/ óleo, c/ sal",Regular|Vegetarian,BRC0152B,BRC0152B,"Abobrinha, italiana, c/ casca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Abobrinha, italiana, c/ casca, crua",Regular,BRC0006B,BRC0006B,"Abobrinha, italiana, c/ casca, crua",True,True,cru,True,False
+"Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0153B,BRC0153B,"Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Abóbora, moranga, refogada (c/ óleo, cebolha e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0151B,BRC0151B,"Abóbora, moranga, refogada (c/ óleo, cebolha e alho), c/ sal",True,True,refogada,True,False
+"Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",Vegan|Vegetarian,BRC0355B,BRC0355B,"Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Abóbora, moranga, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",Vegetarian,BRC0166B,BRC0166B,"Abóbora, moranga, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Abóbora, pescoço, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",Vegetarian,BRC0228B,BRC0228B,"Abóbora, pescoço, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Acelga, crua",Regular|Vegan|Vegetarian,BRC0007B,BRC0007B,"Acelga, crua",True,True,cru,True,False
+"Acerola, madura, polpa",Regular|Vegan|Vegetarian,BRC0004C,BRC0004C,"Acerola, madura, polpa",True,False,not specified by these keywords,,False
+"Achocolatado, pó (média diferentes amostras)",Vegetarian,BRC0001K,BRC0001K,"Achocolatado, pó (média diferentes amostras)",True,True,not specified by these keywords,True,False
+"Alface, crua",Regular|Vegan|Vegetarian,BRC0009B,BRC0009B,"Alface, crua",True,True,cru,True,False
+"Alho, refogado c/ óleo de soja, s/ sal",Vegan,BRC0113B,BRC0113B,"Alho, refogado c/ óleo de soja, s/ sal",True,True,refogado,True,False
+"Almeirão, cru",Regular|Vegan|Vegetarian,BRC0020T,BRC0011B,"Almeirão, cru",True,True,cru,True,True
+"Amendoim, grão, cru",Regular|Vegan|Vegetarian,BRC0020T,BRC0020T,"Amendoim, grão, cru",True,True,cru,True,False
+"Amendoim, torrado, c/ sal",Regular|Vegan|Vegetarian,BRC0021T,BRC0021T,"Amendoim, torrado, c/ sal",True,True,not specified by these keywords,True,False
+"Amêndoa, torrada, c/ sal",Regular|Vegan|Vegetarian,BRC0001U,BRC0001U,"Amêndoa, torrada, c/ sal",True,True,not specified by these keywords,True,False
+"Arroz com brócolis, c/ arroz polido, c/ sal",Regular|Vegetarian,BRC0545A,BRC0545A,"Arroz com brócolis, c/ arroz polido, c/ sal",True,True,not specified by these keywords,True,False
+"Arroz, creme, cozido, s/ tempero",Vegan,BRC0012A,BRC0012A,"Arroz, creme, cozido, s/ tempero",True,True,cozido,True,False
+"Arroz, integral, cozido, c/ óleo, cebolha e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0210A,BRC0211A,"Arroz, integral, cozido, c/ óleo, cebolha e alho, c/ sal",True,True,cozido,True,True
+"Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0995A,BRC0209A,"Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",True,True,cozido,True,True
+"Aveia, crua (média de diferentes tipos)",Regular|Vegan|Vegetarian,BRC0021A,BRC0021A,"Aveia, crua (média de diferentes tipos)",True,True,cru,True,False
+"Avelã , crua, s/ sal",Vegan,BRC0061T,BRC0013U,"Avelã , crua, s/ sal",True,True,cru,True,True
+"Azeite, oliva",Regular|Vegan|Vegetarian,BRC0044D,BRC0002D,"Azeite, oliva",True,True,not specified by these keywords,True,True
+"Azeitona, verde, conserva, drenada",Vegetarian,BRC0121B,BRC0121B,"Azeitona, verde, conserva, drenada",True,False,not specified by these keywords,,False
+Baba de moça,Regular,BRC0127K,BRC0127K,Baba de moça,True,True,not specified by these keywords,True,False
+"Banana, da terra, assada, s/ adição de ingredientes",Regular|Vegan|Vegetarian,BRC0107C,BRC0107C,"Banana, da terra, assada, s/ adição de ingredientes",True,True,not specified by these keywords,True,False
+"Banana, in natura",Regular|Vegan|Vegetarian,BRC0093C,BRC0006C,"Banana, in natura",True,True,in natura,True,True
+"Barra de cereal, diet",Vegan,BRC0064N,BRC0064N,"Barra de cereal, diet",True,True,not specified by these keywords,True,False
+"Batata baroa (mandioquinha, batata salsa), cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0911B,BRC0911B,"Batata baroa (mandioquinha, batata salsa), cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0907B,BRC0907B,"Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Batata, inglesa, s/ casca, assada, s/ óleo, c/ sal",Regular|Vegetarian,BRC0141B,BRC0141B,"Batata, inglesa, s/ casca, assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Batata, inglesa, s/ casca, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan,BRC0117B,BRC0117B,"Batata, inglesa, s/ casca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Batata, inglesa, sauté (c/ margarina e salsa), c/ sal",Regular|Vegetarian,BRC0103B,BRC0170B,"Batata, inglesa, sauté (c/ margarina e salsa), c/ sal",True,True,not specified by these keywords,True,True
+"Bebida, café - infusão 8% - média, c/ leite (meio a meio), ""média"", s/ açúcar",Regular|Vegetarian,BRC0081H,BRC0081H,"Bebida, café - infusão 8% - média, c/ leite (meio a meio), ""média"", s/ açúcar",True,True,not specified by these keywords,True,False
+"Bebida, café, infusão 10%, s/ açúcar",Regular|Vegan|Vegetarian,BRC0042H,BRC0007H,"Bebida, café, infusão 10%, s/ açúcar",True,True,not specified by these keywords,True,True
+"Bebida, café, infusão 8% - médio, s/ açúcar",Vegetarian,BRC0063H,BRC0062H,"Bebida, café, infusão 8% - médio, s/ açúcar",True,True,not specified by these keywords,True,True
+"Bebida, capuccino tradicional (leite desnatado, café - infusão 10% e canela em pó), s/ açúcar",Vegetarian,BRC0109H,BRC0109H,"Bebida, capuccino tradicional (leite desnatado, café - infusão 10% e canela em pó), s/ açúcar",True,True,not specified by these keywords,True,False
+"Bebida, chá, infusão, s/ açúcar (média de várias ervas)",Regular|Vegan|Vegetarian,BRC0050H,BRC0015H,"Bebida, chá, infusão, s/ açúcar (média de várias ervas)",True,True,not specified by these keywords,True,True
+"Bebida, chá, mate, infusão 5%, s/ açúcar",Regular|Vegan|Vegetarian,BRC0055H,BRC0011H,"Bebida, chá, mate, infusão 5%, s/ açúcar",True,True,not specified by these keywords,True,True
+"Bebida, chá, preto, infusão 5%, s/ açúcar",Regular|Vegan|Vegetarian,BRC0049H,BRC0013H,"Bebida, chá, preto, infusão 5%, s/ açúcar",True,True,not specified by these keywords,True,True
+"Bebida, infusão, erva-mate, chimarrão, (70g de matéria seca - 30% de ramos e 70% de folhas - em 1 L de água)",Vegan,BRC0022H,BRC0022H,"Bebida, infusão, erva-mate, chimarrão, (70g de matéria seca - 30% de ramos e 70% de folhas - em 1 L de água)",True,True,not specified by these keywords,True,False
+"Bebida, infusão, hortelã rasteira, planta, folha, s/ açúcar",Vegetarian,BRC0052H,BRC0015H,"Bebida, infusão, hortelã rasteira, planta, folha, s/ açúcar",True,True,not specified by these keywords,True,True
+"Bebida, refresco, em pó, preparado, c/ água",Vegetarian,BRC0148H,BRC0148H,"Bebida, refresco, em pó, preparado, c/ água",True,True,not specified by these keywords,True,False
+"Bebida, água, rede pública, torneira",Regular|Vegan|Vegetarian,BRC0145H,BRC0145H,"Bebida, água, rede pública, torneira",True,False,not specified by these keywords,,False
+"Beringela, c/ casca, cozida, drenada, s/ óleo, c/ sal",Vegetarian,BRC0157B,BRC0157B,"Beringela, c/ casca, cozida, drenada, s/ óleo, c/ sal",True,False,cozida,,False
+"Berinjela recheada, c/ muçarela, c/ vegetais, c/ sal",Vegetarian,BRC0696B,BRC0696B,"Berinjela recheada, c/ muçarela, c/ vegetais, c/ sal",True,False,not specified by these keywords,,False
+"Berinjela, c/ casca, grelhada, s/ gordura, c/ sal",Vegan|Vegetarian,BRC0287B,BRC0287B,"Berinjela, c/ casca, grelhada, s/ gordura, c/ sal",True,True,not specified by these keywords,True,False
+"Berinjela, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0359B,BRC0359B,"Berinjela, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Beterraba, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0912B,BRC0912B,"Beterraba, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Beterraba, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan,BRC0327B,BRC0327B,"Beterraba, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Beterraba, s/ casca, crua",Regular|Vegan|Vegetarian,BRC0015B,BRC0015B,"Beterraba, s/ casca, crua",True,True,cru,True,False
+"Biscoito, arroz",Regular|Vegan|Vegetarian,BRC0946A,BRC0836A,"Biscoito, arroz",True,True,not specified by these keywords,True,True
+"Biscoito, doce, maisena",Regular|Vegetarian,BRC0028A,BRC0200A,"Biscoito, doce, maisena",True,True,not specified by these keywords,True,True
+"Biscoito, doce, simples (média de diferentes tipos)",Regular|Vegan|Vegetarian,BRC0027A,BRC0027A,"Biscoito, doce, simples (média de diferentes tipos)",True,True,not specified by these keywords,True,False
+"Biscoito, salgado, cream cracker",Regular|Vegetarian,BRC0201A,BRC0201A,"Biscoito, salgado, cream cracker",True,True,not specified by these keywords,True,False
+"Biscoito, salgado, cream cracker , integral",Vegetarian,BRC0059A,BRC0059A,"Biscoito, salgado, cream cracker , integral",True,True,not specified by these keywords,True,False
+"Brócolis, flor, refogado (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0164B,BRC0164B,"Brócolis, flor, refogado (c/ óleo, cebola e alho), c/ sal",True,True,refogado,True,False
+"Brócolis, flor, à milanesa (farinha de trigo, ovo e farinha de rosca), frita em imersão, c/ sal",Vegetarian,BRC0262B,BRC0262B,"Brócolis, flor, à milanesa (farinha de trigo, ovo e farinha de rosca), frita em imersão, c/ sal",True,False,not specified by these keywords,,False
+"Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0150B,BRC0150B,"Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,False
+"Cacau, in natura",Vegan,BRC0225C,BRC0071C,"Cacau, in natura",True,False,in natura,,True
+Caldo de peixe,Regular|Vegan|Vegetarian,BRC0094G,BRC0094G,Caldo de peixe,True,False,not specified by these keywords,,False
+"Canela, em pó",Vegan,BRC0009R,BRC0778B,"Canela, em pó",True,True,not specified by these keywords,True,True
+"Canelone, c/ muçarela, s/ molho, caseiro",Vegetarian,BRC0568A,BRC0568A,"Canelone, c/ muçarela, s/ molho, caseiro",True,False,not specified by these keywords,,False
+"Canelone, c/ ricota, s/ molho, caseiro, c/ sal",Regular|Vegetarian,BRC0570A,BRC0570A,"Canelone, c/ ricota, s/ molho, caseiro, c/ sal",True,False,not specified by these keywords,,False
+"Canjica, milho, branca, cozida, drenada",Vegan,BRC0185A,BRC0185A,"Canjica, milho, branca, cozida, drenada",True,True,cozida,True,False
+"Caqui, in natura",Vegan,BRC0225C,BRC0012C,"Caqui, in natura",True,True,in natura,True,True
+"Carne, boi, acém moída, cozida, c/ óleo, cebola e alho, c/ sal",Regular,BRC0355F,BRC0354F,"Carne, boi, acém moída, cozida, c/ óleo, cebola e alho, c/ sal",True,True,cozida,True,True
+"Carne, boi, acém, moída, refogada (c/ óleo, cebola e alho), c/ sal",Regular,BRC0355F,BRC0245F,"Carne, boi, acém, moída, refogada (c/ óleo, cebola e alho), c/ sal",True,False,refogada,,True
+"Carne, boi, alcatra, frita (c/ óleo de soja), c/ sal",Regular,BRC0608F,BRC0608F,"Carne, boi, alcatra, frita (c/ óleo de soja), c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, contrafilé, s/ gordura, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0617F,BRC0617F,"Carne, boi, contrafilé, s/ gordura, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, filé mignon, s/ gordura, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0595F,BRC0595F,"Carne, boi, filé mignon, s/ gordura, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, lagarto, cozida, s/ óleo, c/ sal",Regular,BRC0625F,BRC0625F,"Carne, boi, lagarto, cozida, s/ óleo, c/ sal",True,False,cozida,,False
+"Carne, boi, maminha, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0816F,BRC0816F,"Carne, boi, maminha, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, miolo de alcatra, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0606F,BRC0606F,"Carne, boi, miolo de alcatra, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, músculo, s/ gordura, cozida, s/ óleo, c/ sal",Regular,BRC0670F,BRC0670F,"Carne, boi, músculo, s/ gordura, cozida, s/ óleo, c/ sal",True,False,cozida,,False
+"Carne, boi, patinho, s/ gordura, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0632F,BRC0632F,"Carne, boi, patinho, s/ gordura, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, boi, seca, cozida, s/ óleo",Regular,BRC0085F,BRC0085F,"Carne, boi, seca, cozida, s/ óleo",True,False,cozida,,False
+"Carne, frango, coxa, c/ pele, assada, s/ óleo, c/ sal",Regular,BRC0842F,BRC0842F,"Carne, frango, coxa, c/ pele, assada, s/ óleo, c/ sal",True,False,not specified by these keywords,,False
+"Carne, frango, coxa, s/ pele, cozida, s/ óleo, c/ sal",Regular,BRC0843F,BRC0843F,"Carne, frango, coxa, s/ pele, cozida, s/ óleo, c/ sal",True,False,cozida,,False
+"Carne, frango, peito, s/ pele, cozida, drenada, s/ óleo, c/ sal",Regular,BRC0195F,BRC0195F,"Carne, frango, peito, s/ pele, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Carne, frango, peito, s/ pele, grelhada, s/ gordura, s/ óleo, c/ sal",Regular,BRC0230F,BRC0230F,"Carne, frango, peito, s/ pele, grelhada, s/ gordura, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, frango, peito, s/ pele, refogado (c/ óleo, cebola e alho), c/ sal",Regular,BRC0235F,BRC0235F,"Carne, frango, peito, s/ pele, refogado (c/ óleo, cebola e alho), c/ sal",True,False,refogado,,False
+"Carne, peru, peito, s/ pele, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0783F,BRC0783F,"Carne, peru, peito, s/ pele, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Carne, porco, lombo, grelhada/assada, s/ óleo, c/ sal",Regular,BRC0697F,BRC0697F,"Carne, porco, lombo, grelhada/assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Castanha de caju, crua, s/ sal",Regular|Vegan|Vegetarian,BRC0012U,BRC0012U,"Castanha de caju, crua, s/ sal",True,True,cru,True,False
+"Castanha do Brasil, crua",Regular|Vegan|Vegetarian,BRC0003U,BRC0003U,"Castanha do Brasil, crua",True,True,cru,True,False
+"Catchup, tomate, molho",Vegan,BRC0030L,BRC0030L,"Catchup, tomate, molho",True,True,not specified by these keywords,True,False
+"Cebola, branca, assada, s/ óleo, c/ sal",Regular,BRC0357B,BRC0357B,"Cebola, branca, assada, s/ óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Cebolinha, verde, crua",Vegan,BRC0019B,BRC0019B,"Cebolinha, verde, crua",True,True,cru,True,False
+"Cenoura, s/ casca, cozida, drenada, c/ óleo de soja, c/ sal",Vegetarian,BRC0333B,BRC0333B,"Cenoura, s/ casca, cozida, drenada, c/ óleo de soja, c/ sal",True,True,cozida,True,False
+"Cenoura, s/ casca, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0913B,BRC0913B,"Cenoura, s/ casca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Cenoura, s/ casca, crua",Regular|Vegan|Vegetarian,BRC0020B,BRC0020B,"Cenoura, s/ casca, crua",True,True,cru,True,False
+"Cenoura, s/ casca, refogada (c/ óleo, cebola e alho), c/ sal",Vegetarian,BRC0335B,BRC0335B,"Cenoura, s/ casca, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Cereais, barra (média de diferentes sabores)",Regular|Vegan|Vegetarian,BRC0082A,BRC0082A,"Cereais, barra (média de diferentes sabores)",True,True,not specified by these keywords,True,False
+"Cereais, granola, caseira",Regular|Vegan|Vegetarian,BRC0396A,BRC0396A,"Cereais, granola, caseira",True,True,not specified by these keywords,True,False
+"Cereal matinal, milho",Regular|Vegan|Vegetarian,BRC0100A,BRC0100A,"Cereal matinal, milho",True,True,not specified by these keywords,True,False
+"Cevada, s/ casca (pérola), crua",Regular|Vegan|Vegetarian,BRC0789A,BRC0789A,"Cevada, s/ casca (pérola), crua",True,False,cru,,False
+"Chia, semente, seca",Regular|Vegan|Vegetarian,BRC0402A,BRC0402A,"Chia, semente, seca",True,True,not specified by these keywords,True,False
+"Chicória, crua",Regular|Vegan,BRC0071B,BRC0071B,"Chicória, crua",True,True,cru,True,False
+"Chicória, refogada (c/ óleo, cebola e alho), c/ sal",Vegan|Vegetarian,BRC0159B,BRC0159B,"Chicória, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Chuchu, s/ casca, cozido, drenado, s/ óleo, c/ sal",Regular|Vegetarian,BRC0154B,BRC0154B,"Chuchu, s/ casca, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,False
+"Chuchu, s/ casca, refogado (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0058B,BRC0058B,"Chuchu, s/ casca, refogado (c/ óleo, cebola e alho), c/ sal",True,True,refogado,True,False
+"Coco, leite",Vegan,BRC0805A,BRC0175C,"Coco, leite",True,True,not specified by these keywords,True,True
+"Coco, polpa, in natura",Vegan,BRC0071C,BRC0013C,"Coco, polpa, in natura",True,True,in natura,True,True
+"Coco, água",Regular|Vegan|Vegetarian,BRC0218K,BRC0174C,"Coco, água",True,True,not specified by these keywords,True,True
+"Cogumelo, Paris, cozido, drenado, s/ óleo, c/ sal",Vegan,BRC0701B,BRC0701B,"Cogumelo, Paris, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,False
+"Couve, crua",Regular|Vegan|Vegetarian,BRC0024B,BRC0023B,"Couve, crua",True,True,cru,True,True
+"Couve, manteiga, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0145B,BRC0145B,"Couve, manteiga, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Couve-flor, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0116B,BRC0116B,"Couve-flor, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+Cream cheese (média de diferentes sabores),Regular|Vegetarian,BRC0006G,BRC0006G,Cream cheese (média de diferentes sabores),True,True,not specified by these keywords,True,False
+"Cuscuz de milho, cozido, c/ sal",Regular|Vegan|Vegetarian,BRC1147A,BRC0409A,"Cuscuz de milho, cozido, c/ sal",True,True,cozido,True,True
+"Ervilha, em vagem, fresca, cozida, drenada, s/ óleo, c/ sal",Vegetarian,BRC0076T,BRC0076T,"Ervilha, em vagem, fresca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Ervilha, enlatada, drenada",Vegetarian,BRC0023T,BRC0022T,"Ervilha, enlatada, drenada",True,True,not specified by these keywords,True,True
+"Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0074T,BRC0074T,"Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Espinafre, folha, cozida, drenado, s/ óleo, c/ sal",Vegetarian,BRC0146B,BRC0146B,"Espinafre, folha, cozida, drenado, s/ óleo, c/ sal",True,True,cozida,True,False
+"Espinafre, folha, cru",Vegan|Vegetarian,BRC0072B,BRC0072B,"Espinafre, folha, cru",True,True,cru,True,False
+"Espinafre, folha, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0147B,BRC0147B,"Espinafre, folha, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Fava, grão, seco, cozida, drenada, s/ óleo, c/ sal",Vegan,BRC0085T,BRC0085T,"Fava, grão, seco, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+Feijoada vegetariana,Vegan,BRC0172T,BRC0172T,Feijoada vegetariana,True,True,not specified by these keywords,True,False
+"Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0090T,BRC0091T,"Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",True,True,cozido,True,True
+"Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0100T,BRC0100T,"Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",True,True,cozido,True,False
+"Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0082T,BRC0082T,"Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",True,True,cozido,True,False
+"Feijão, preto, cozido (50% grão e 50% caldo), c/ carne de boi, músculo, s/ gordura, c/ óleo, cebola e alho, c/ sal",Regular|Vegan,BRC0194T,BRC0194T,"Feijão, preto, cozido (50% grão e 50% caldo), c/ carne de boi, músculo, s/ gordura, c/ óleo, cebola e alho, c/ sal",True,True,cozido,True,False
+"Geleia, s/ açúcar (média de diferentes sabores)",Vegan|Vegetarian,BRC0058N,BRC0058N,"Geleia, s/ açúcar (média de diferentes sabores)",True,True,not specified by these keywords,True,False
+"Goiaba, inteira, in natura",Regular|Vegan|Vegetarian,BRC0015C,BRC0014C,"Goiaba, inteira, in natura",True,True,in natura,True,True
+"Grão de bico, cozido, dreando, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0106T,BRC0106T,"Grão de bico, cozido, dreando, s/ óleo, c/ sal",True,True,cozido,True,False
+"Inhame, s/ casca, cozido, drenado, s/ óleo, c/ sal",Regular|Vegan,BRC0343B,BRC0343B,"Inhame, s/ casca, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,False
+"Inhame, s/ casca, refogado (c/ óleo, cebola e alho), c/ sal",Vegan,BRC0349B,BRC0349B,"Inhame, s/ casca, refogado (c/ óleo, cebola e alho), c/ sal",True,True,refogado,True,False
+"Iogurte, frutas, diet",Regular|Vegetarian,BRC0079N,BRC0073N,"Iogurte, frutas, diet",True,True,not specified by these keywords,True,True
+"Iogurte, integral (média de diferentes sabores)",Regular|Vegetarian,BRC0011G,BRC0011G,"Iogurte, integral (média de diferentes sabores)",True,True,not specified by these keywords,True,False
+"Iogurte, natural",Regular|Vegetarian,BRC0021G,BRC0020G,"Iogurte, natural",True,True,not specified by these keywords,True,True
+"Iogurte, natural, desnatado",Regular|Vegetarian,BRC0023G,BRC0022G,"Iogurte, natural, desnatado",True,True,not specified by these keywords,True,True
+"Kiwi, in natura",Regular|Vegan|Vegetarian,BRC0225C,BRC0061C,"Kiwi, in natura",True,True,in natura,True,True
+"Laranja, in natura",Regular|Vegan,BRC0018C,BRC0017C,"Laranja, in natura",True,True,in natura,True,True
+"Lasanha, queijos, c/ molho branco, c/ sal, caseira",Vegetarian,BRC0894A,BRC0894A,"Lasanha, queijos, c/ molho branco, c/ sal, caseira",True,False,not specified by these keywords,,False
+"Lasanha, vegetais, caseira",Vegetarian,BRC0560A,BRC0560A,"Lasanha, vegetais, caseira",True,False,not specified by these keywords,,False
+"Leite, vaca, c/ chocolate",Vegan|Vegetarian,BRC0035G,BRC0034G,"Leite, vaca, c/ chocolate",True,True,not specified by these keywords,True,True
+"Leite, vaca, desnatado, em pó",Regular,BRC0038G,BRC0038G,"Leite, vaca, desnatado, em pó",True,True,not specified by these keywords,True,False
+"Leite, vaca, desnatado, fluído (média de diferentes amostras)",Regular|Vegetarian,BRC0036G,BRC0036G,"Leite, vaca, desnatado, fluído (média de diferentes amostras)",True,True,not specified by these keywords,True,False
+"Leite, vaca, integral, em pó",Regular|Vegetarian,BRC0041G,BRC0039G,"Leite, vaca, integral, em pó",True,True,not specified by these keywords,True,True
+"Leite, vaca, integral, fluído",Regular|Vegetarian,BRC0028G,BRC0043G,"Leite, vaca, integral, fluído",True,True,not specified by these keywords,True,True
+"Leite, vaca, semidesnatado, UHT",Regular|Vegetarian,BRC0046G,BRC0046G,"Leite, vaca, semidesnatado, UHT",True,True,not specified by these keywords,True,False
+"Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",Regular|Vegan|Vegetarian,BRC0078T,BRC0078T,"Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",True,True,cozida,True,False
+"Linhaça, semente",Regular|Vegan|Vegetarian,BRC0006U,BRC0006U,"Linhaça, semente",True,True,not specified by these keywords,True,False
+"Macarrão, trigo, c/ ovos, c/ alho e óleo, c/ sal",Regular|Vegetarian,BRC0214A,BRC0214A,"Macarrão, trigo, c/ ovos, c/ alho e óleo, c/ sal",True,True,not specified by these keywords,True,False
+"Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal",Vegetarian,BRC0220A,BRC0220A,"Macarrão, trigo, c/ ovos, c/ molho branco (leite, manteiga e farinha de trigo), c/ sal",True,True,not specified by these keywords,True,False
+"Macarrão, trigo, c/ vegetais, c/ sal",Regular|Vegan|Vegetarian,BRC0597A,BRC0596A,"Macarrão, trigo, c/ vegetais, c/ sal",True,False,not specified by these keywords,,True
+"Macarrão, trigo, cozido, drenado, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0835A,BRC0834A,"Macarrão, trigo, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,True
+"Macarrão, trigo, integral, cozido, drenado, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0835A,BRC0835A,"Macarrão, trigo, integral, cozido, drenado, s/ óleo, c/ sal",True,True,cozido,True,False
+"Mamão, Papaia, polpa, in natura",Regular|Vegan|Vegetarian,BRC0044C,BRC0044C,"Mamão, Papaia, polpa, in natura",True,True,in natura,True,False
+"Mamão, polpa, in natura",Vegan|Vegetarian,BRC0028C,BRC0024C,"Mamão, polpa, in natura",True,True,in natura,True,True
+"Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",Regular|Vegan|Vegetarian,BRC0908B,BRC0908B,"Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Mandioca, farinha, crua",Regular,BRC0087B,BRC0087B,"Mandioca, farinha, crua",True,True,cru,True,False
+"Mandioca, farofa, temperada, c/ sal",Vegan,BRC0089B,BRC0089B,"Mandioca, farofa, temperada, c/ sal",True,True,not specified by these keywords,True,False
+"Mandioca, s/ casca, cozida, assada, s/ óleo, c/ sal",Vegan,BRC0361B,BRC0361B,"Mandioca, s/ casca, cozida, assada, s/ óleo, c/ sal",True,False,cozida,,False
+"Manga, polpa, in natura",Vegan|Vegetarian,BRC0027C,BRC0025C,"Manga, polpa, in natura",True,True,in natura,True,True
+"Manteiga, c/ sal",Regular|Vegetarian,BRC0007D,BRC0007D,"Manteiga, c/ sal",True,True,not specified by these keywords,True,False
+"Margarina, c/ óleo interesterificado (65% lipídeos), s/ sal",Vegan,BRC0013D,BRC0013D,"Margarina, c/ óleo interesterificado (65% lipídeos), s/ sal",True,True,not specified by these keywords,True,False
+"Maçã, c/ casca, in natura",Regular|Vegan|Vegetarian,BRC0064C,BRC0023C,"Maçã, c/ casca, in natura",True,True,in natura,True,True
+"Melado, cana",Vegan,BRC0029K,BRC0029K,"Melado, cana",True,True,not specified by these keywords,True,False
+"Melancia, polpa, in natura",Regular|Vegan|Vegetarian,BRC0027C,BRC0027C,"Melancia, polpa, in natura",True,True,in natura,True,False
+"Melão, polpa, in natura",Regular|Vegan|Vegetarian,BRC0028C,BRC0028C,"Melão, polpa, in natura",True,True,in natura,True,False
+"Milho, polenta/fubá, cozido, c/ sal",Vegan|Vegetarian,BRC0143A,BRC0143A,"Milho, polenta/fubá, cozido, c/ sal",True,False,cozido,,False
+"Milho, verde, grão, cozido, drenado, c/ sal",Vegan,BRC0177A,BRC0177A,"Milho, verde, grão, cozido, drenado, c/ sal",True,True,cozido,True,False
+"Mingau, de amido de milho (maisena)",Regular|Vegetarian,BRC0055G,BRC0054G,"Mingau, de amido de milho (maisena)",True,True,not specified by these keywords,True,True
+"Mingau, farinha de cereais, c/ leite integral",Vegetarian,BRC0125G,BRC0125G,"Mingau, farinha de cereais, c/ leite integral",True,True,not specified by these keywords,True,False
+"Morango, in natura",Regular|Vegan|Vegetarian,BRC0170C,BRC0029C,"Morango, in natura",True,True,in natura,True,True
+"Mostarda, folha, refogada (c/ óleo, cebola e alho), c/ sal",Vegetarian,BRC0256B,BRC0256B,"Mostarda, folha, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Nabo, c/ casca, cru",Regular,BRC0077B,BRC0077B,"Nabo, c/ casca, cru",True,False,cru,,False
+"Nhoque (batata, ovo, farinha de trigo), cozido, s/ molho, c/ sal",Vegetarian,BRC0920B,BRC0920B,"Nhoque (batata, ovo, farinha de trigo), cozido, s/ molho, c/ sal",True,True,cozido,True,False
+"Noz, crua",Regular|Vegan|Vegetarian,BRC0009U,BRC0009U,"Noz, crua",True,True,cru,True,False
+"Omelete, c/ ovo de galinha, c/ queijo muçarela, c/ sal",Regular|Vegetarian,BRC0031J,BRC0031J,"Omelete, c/ ovo de galinha, c/ queijo muçarela, c/ sal",True,True,not specified by these keywords,True,False
+"Omelete, frios, c/ sal",Regular|Vegetarian,BRC0036J,BRC0036J,"Omelete, frios, c/ sal",True,True,not specified by these keywords,True,False
+"Omelete, vegetais, c/ sal",Regular|Vegetarian,BRC0037J,BRC0037J,"Omelete, vegetais, c/ sal",True,True,not specified by these keywords,True,False
+"Ovo, galinha, inteiro, cozido, c/ sal",Regular|Vegetarian,BRC0023J,BRC0023J,"Ovo, galinha, inteiro, cozido, c/ sal",True,True,cozido,True,False
+"Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",Regular|Vegetarian,BRC0028J,BRC0028J,"Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",True,True,not specified by these keywords,True,False
+"Ovo, galinha, mexido, c/ margarina, c/ sal",Regular|Vegetarian,BRC0027J,BRC0027J,"Ovo, galinha, mexido, c/ margarina, c/ sal",True,True,not specified by these keywords,True,False
+"Palmito, conversa, drenado (média de variedades - Pupunha e Juçara)",Vegetarian,BRC0078B,BRC0078B,"Palmito, conversa, drenado (média de variedades - Pupunha e Juçara)",True,True,not specified by these keywords,True,False
+"Peixe, água doce, filé, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal (média de 7 espécies)",Regular,BRC0113E,BRC0113E,"Peixe, água doce, filé, ensopado (c/ cebola, tomate e pimentão), c/ óleo, c/ sal (média de 7 espécies)",True,False,not specified by these keywords,,False
+"Peixe, água doce, filé, grelhado/assado, s/ óleo, c/ sal (média de 7 espécies)",Regular,BRC0104E,BRC0104E,"Peixe, água doce, filé, grelhado/assado, s/ óleo, c/ sal (média de 7 espécies)",True,True,grelhado|assado,True,False
+"Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",Regular,BRC0104E,BRC0105E,"Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",True,True,grelhado|assado,True,True
+"Peixe, água doce, filé, refogado (c/ óleo, cebola e alho), c/ sal (média de 7 espécies)",Regular,BRC0111E,BRC0111E,"Peixe, água doce, filé, refogado (c/ óleo, cebola e alho), c/ sal (média de 7 espécies)",True,True,refogado,True,False
+"Peixe, água salgada, atum, assado/grelhado, s/ óleo, c/ sal",Regular,BRC0130E,BRC0130E,"Peixe, água salgada, atum, assado/grelhado, s/ óleo, c/ sal",True,True,grelhado|assado,True,False
+"Peixe, água salgada, atum, sólido, conserva, light",Regular,BRC0053N,BRC0053N,"Peixe, água salgada, atum, sólido, conserva, light",True,True,not specified by these keywords,True,False
+"Peixe, água salgada, filé/ posta, assado/grelhado, s/ óleo, c/ sal (média de várias espécies)",Regular,BRC0215E,BRC0215E,"Peixe, água salgada, filé/ posta, assado/grelhado, s/ óleo, c/ sal (média de várias espécies)",True,True,grelhado|assado,True,False
+"Peixe, água salgada, sardinha, filé, conserva, em óleo",Regular,BRC0073E,BRC0073E,"Peixe, água salgada, sardinha, filé, conserva, em óleo",True,True,not specified by these keywords,True,False
+"Pepino, c/ casca, cru",Regular|Vegan|Vegetarian,BRC0030B,BRC0030B,"Pepino, c/ casca, cru",True,True,cru,True,False
+"Pequi, polpa, maduro, cru",Vegetarian,BRC0930B,BRC0173C,"Pequi, polpa, maduro, cru",True,True,cru,True,True
+"Pera, in natura",Regular|Vegan|Vegetarian,BRC0225C,BRC0030C,"Pera, in natura",True,True,in natura,True,True
+"Pimenta, vermelha, caiena, in natura",Regular|Vegan|Vegetarian,BRC0828B,BRC0828B,"Pimenta, vermelha, caiena, in natura",True,False,in natura,,False
+"Pimentão, cru",Regular,BRC0037B,BRC0031B,"Pimentão, cru",True,False,cru,,True
+"Pimentão, refogado, c/ sal",Vegan,BRC0719B,BRC0482B,"Pimentão, refogado, c/ sal",True,True,refogado,True,True
+"Pinhão, cozido, s/ sal",Vegan|Vegetarian,BRC0007U,BRC0007U,"Pinhão, cozido, s/ sal",True,True,cozido,True,False
+"Pistache, cru, s/ sal",Vegan|Vegetarian,BRC0015U,BRC0015U,"Pistache, cru, s/ sal",True,True,cru,True,False
+"Pizza, Marguerita, caseira",Vegetarian,BRC0685A,BRC0685A,"Pizza, Marguerita, caseira",True,False,not specified by these keywords,,False
+"Pizza, muçarela, caseira",Regular|Vegetarian,BRC0685A,BRC0225A,"Pizza, muçarela, caseira",True,False,not specified by these keywords,,True
+"Pizza, vegetariana, caseira",Vegetarian,BRC0687A,BRC0687A,"Pizza, vegetariana, caseira",True,False,not specified by these keywords,,False
+"Presunto, porco, cozido, s/ capa de gordura",Regular,BRC0248F,BRC0248F,"Presunto, porco, cozido, s/ capa de gordura",True,False,cozido,,False
+Pudim de leite,Vegetarian,BRC0227K,BRC0227K,Pudim de leite,True,True,not specified by these keywords,True,False
+Purê de abóbora,Regular|Vegan|Vegetarian,BRC0127B,BRC0127B,Purê de abóbora,True,False,not specified by these keywords,,False
+"Pão de alho, assado",Regular,BRC0830A,BRC0830A,"Pão de alho, assado",True,False,assado,,False
+"Pão francês, trigo, branco, de padaria (médias de diferentes amostras)",Regular|Vegan|Vegetarian,BRC0064G,BRC0002A,"Pão francês, trigo, branco, de padaria (médias de diferentes amostras)",True,True,not specified by these keywords,True,True
+"Pão, de queijo, industrializado, assado",Regular|Vegetarian,BRC0123B,BRC0123B,"Pão, de queijo, industrializado, assado",True,False,assado,,False
+"Pão, milho, forma",Regular|Vegetarian,BRC0146A,BRC0146A,"Pão, milho, forma",True,True,not specified by these keywords,True,False
+"Pão, sírio, branco",Regular|Vegan|Vegetarian,BRC0149A,BRC0575A,"Pão, sírio, branco",True,True,not specified by these keywords,True,True
+"Pão, trigo, branco, hamburguer/hot dog/leite, de padaria (média de diferentes tipos)",Regular,BRC0004A,BRC0004A,"Pão, trigo, branco, hamburguer/hot dog/leite, de padaria (média de diferentes tipos)",True,True,not specified by these keywords,True,False
+"Pão, trigo, ciabatta",Vegetarian,BRC0149A,BRC0874A,"Pão, trigo, ciabatta",True,False,not specified by these keywords,,True
+"Pão, trigo, integral, caseiro",Regular|Vegan,BRC0149A,BRC0149A,"Pão, trigo, integral, caseiro",True,True,not specified by these keywords,True,False
+"Pão, trigo, integral, forma (média de diferentes marcas)",Regular|Vegan|Vegetarian,BRC0132A,BRC0155A,"Pão, trigo, integral, forma (média de diferentes marcas)",True,True,not specified by these keywords,True,True
+"Pão, trigo, leite, industrializado (média de diferentes marcas)",Vegetarian,BRC0069A,BRC0147A,"Pão, trigo, leite, industrializado (média de diferentes marcas)",True,True,not specified by these keywords,True,True
+"Pêssego, in natura",Vegetarian,BRC0031C,BRC0031C,"Pêssego, in natura",True,True,in natura,True,False
+"Queijo, coalho",Regular|Vegetarian,BRC0048G,BRC0048G,"Queijo, coalho",True,True,not specified by these keywords,True,False
+"Queijo, minas, frescal, light",Regular|Vegetarian,BRC0037N,BRC0036N,"Queijo, minas, frescal, light",True,True,not specified by these keywords,True,True
+"Queijo, minas, padrão (média de diferentes amostras)",Regular|Vegetarian,BRC0056G,BRC0056G,"Queijo, minas, padrão (média de diferentes amostras)",True,True,not specified by these keywords,True,False
+"Queijo, muçarela (média de diferentes amostras)",Regular|Vegetarian,BRC0064G,BRC0059G,"Queijo, muçarela (média de diferentes amostras)",True,True,not specified by these keywords,True,True
+"Queijo, muçarela, light",Regular|Vegetarian,BRC0037N,BRC0074N,"Queijo, muçarela, light",True,True,not specified by these keywords,True,True
+"Queijo, parmesão, ralado",Vegetarian,BRC0061G,BRC0061G,"Queijo, parmesão, ralado",True,False,not specified by these keywords,,False
+"Queijo, pasteurizado",Vegetarian,BRC0063G,BRC0062G,"Queijo, pasteurizado",True,False,not specified by these keywords,,True
+"Queijo, pasteurizado (média de diferentes amostras)",Vegetarian,BRC0062G,BRC0062G,"Queijo, pasteurizado (média de diferentes amostras)",True,True,not specified by these keywords,True,False
+"Queijo, prato",Regular|Vegetarian,BRC0071G,BRC0064G,"Queijo, prato",True,True,not specified by these keywords,True,True
+"Queijo, requeijão (média de diferentes amostras)",Regular|Vegetarian,BRC0066G,BRC0066G,"Queijo, requeijão (média de diferentes amostras)",True,True,not specified by these keywords,True,False
+"Queijo, requeijão, zero % gordura",Vegetarian,BRC0041N,BRC0041N,"Queijo, requeijão, zero % gordura",True,True,not specified by these keywords,True,False
+"Queijo, ricota",Regular|Vegetarian,BRC0051G,BRC0051G,"Queijo, ricota",True,True,not specified by these keywords,True,False
+"Queijo, ricota, light",Regular|Vegetarian,BRC0075N,BRC0075N,"Queijo, ricota, light",True,True,not specified by these keywords,True,False
+"Quiabo, c/ casca, refogado (c/ óleo, cebola e alho), c/ sal",Vegan,BRC0200B,BRC0200B,"Quiabo, c/ casca, refogado (c/ óleo, cebola e alho), c/ sal",True,True,refogado,True,False
+"Quinoa, grão, cozida, s/ óleo, s/ sal",Vegan|Vegetarian,BRC0399A,BRC0399A,"Quinoa, grão, cozida, s/ óleo, s/ sal",True,True,cozida,True,False
+"Rabanete, c/ casca, cru",Vegetarian,BRC0079B,BRC0079B,"Rabanete, c/ casca, cru",True,True,cru,True,False
+"Repolho, branco, refogado (c/ óleo, cebola e alho), c/ sal",Vegan|Vegetarian,BRC0161B,BRC0161B,"Repolho, branco, refogado (c/ óleo, cebola e alho), c/ sal",True,True,refogado,True,False
+"Repolho, cru",Regular|Vegan|Vegetarian,BRC0080B,BRC0033B,"Repolho, cru",True,True,cru,True,True
+"Repolho, roxo, cru",Regular|Vegan|Vegetarian,BRC0080B,BRC0080B,"Repolho, roxo, cru",True,True,cru,True,False
+"Risoto de cogumelos, c/ arroz polido, c/ sal",Vegan|Vegetarian,BRC0626A,BRC0626A,"Risoto de cogumelos, c/ arroz polido, c/ sal",True,True,not specified by these keywords,True,False
+"Risoto de legumes, c/ arroz polido, c/ sal",Regular|Vegan|Vegetarian,BRC0626A,BRC0623A,"Risoto de legumes, c/ arroz polido, c/ sal",True,True,not specified by these keywords,True,True
+"Rúcula, crua",Regular|Vegan|Vegetarian,BRC0081B,BRC0081B,"Rúcula, crua",True,True,cru,True,False
+"Salada de frutas, c/ açúcar",Regular|Vegan|Vegetarian,BRC0188C,BRC0188C,"Salada de frutas, c/ açúcar",True,True,not specified by these keywords,True,False
+"Salada de legumes, cozidos no vapor",Regular|Vegan|Vegetarian,BRC0919B,BRC0919B,"Salada de legumes, cozidos no vapor",True,True,cozido,True,False
+"Salada, alface crespa, c/ óleo de soja, c/ sal",Regular|Vegan|Vegetarian,BRC0580B,BRC0580B,"Salada, alface crespa, c/ óleo de soja, c/ sal",True,True,not specified by these keywords,True,False
+"Salada, beterraba cozida, c/ óleo de soja, c/ sal",Regular|Vegan|Vegetarian,BRC0489B,BRC0489B,"Salada, beterraba cozida, c/ óleo de soja, c/ sal",True,True,cozida,True,False
+"Salada, brócolis, cozido, c/ óleo de soja, c/ sal",Vegetarian,BRC0640B,BRC0640B,"Salada, brócolis, cozido, c/ óleo de soja, c/ sal",True,True,cozido,True,False
+"Salada, couve-flor, cozida, c/ óleo de soja, c/ sal",Regular|Vegetarian,BRC0569B,BRC0569B,"Salada, couve-flor, cozida, c/ óleo de soja, c/ sal",True,False,cozida,,False
+"Salada, folhas e vegetais, c/ óleo de soja e c/ sal",Regular|Vegan|Vegetarian,BRC0404B,BRC0404B,"Salada, folhas e vegetais, c/ óleo de soja e c/ sal",True,True,not specified by these keywords,True,False
+"Salada, folhas, c/ óleo de soja, c/ sal",Vegetarian,BRC0398B,BRC0398B,"Salada, folhas, c/ óleo de soja, c/ sal",True,True,not specified by these keywords,True,False
+"Salada, legumes cozidos, c/ óleo de soja, c/ sal",Vegan|Vegetarian,BRC0370B,BRC0370B,"Salada, legumes cozidos, c/ óleo de soja, c/ sal",True,True,cozido,True,False
+"Salada, palmito, c/ óleo de soja, c/ sal",Regular|Vegetarian,BRC0609B,BRC0609B,"Salada, palmito, c/ óleo de soja, c/ sal",True,False,not specified by these keywords,,False
+"Salada, pepino, c/ óleo de soja, c/ sal",Regular|Vegetarian,BRC0523B,BRC0523B,"Salada, pepino, c/ óleo de soja, c/ sal",True,True,not specified by these keywords,True,False
+"Salada, repolho, branco, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal",Regular|Vegan|Vegetarian,BRC0186B,BRC0186B,"Salada, repolho, branco, cru, c/ molho vinagrete (tomate, cebola, salsinha, vinagre e óleo), c/ sal",True,True,cru,True,False
+"Salada, tomate, c/ óleo de soja, c/ sal",Regular|Vegetarian,BRC0558B,BRC0558B,"Salada, tomate, c/ óleo de soja, c/ sal",True,True,not specified by these keywords,True,False
+"Salada, vegetais crus, s/ óleo, s/ sal",Vegan|Vegetarian,BRC0427B,BRC0427B,"Salada, vegetais crus, s/ óleo, s/ sal",True,True,cru,True,False
+"Sanduíche, pão francês, c/ manteiga",Regular,BRC0418A,BRC0418A,"Sanduíche, pão francês, c/ manteiga",True,False,not specified by these keywords,,False
+"Sanduíche, queijo quente, pão francês, c/ queijo muçarela e manteiga",Regular,BRC0280A,BRC0280A,"Sanduíche, queijo quente, pão francês, c/ queijo muçarela e manteiga",True,False,not specified by these keywords,,False
+"Semente de abóbora, inteira, torrada, s/ óleo, s/ sal",Vegan|Vegetarian,BRC0024U,BRC0024U,"Semente de abóbora, inteira, torrada, s/ óleo, s/ sal",True,True,not specified by these keywords,True,False
+"Semente de girassol, torrada, s/ óleo, s/ sal",Regular|Vegan|Vegetarian,BRC0025U,BRC0025U,"Semente de girassol, torrada, s/ óleo, s/ sal",True,True,not specified by these keywords,True,False
+"Soja, extrato, bebida (média de diferentes sabores)",Vegan,BRC0042T,BRC0042T,"Soja, extrato, bebida (média de diferentes sabores)",True,True,not specified by these keywords,True,False
+"Soja, extrato, bebida, natural (média de diferentes amostras)",Vegan,BRC0042T,BRC0043T,"Soja, extrato, bebida, natural (média de diferentes amostras)",True,True,not specified by these keywords,True,True
+"Soja, extrato, solúvel, em pó",Vegan,BRC0048T,BRC0048T,"Soja, extrato, solúvel, em pó",True,True,not specified by these keywords,True,False
+"Soja, grão, cozido, drenado, c/ sal",Vegan|Vegetarian,BRC0148T,BRC0148T,"Soja, grão, cozido, drenado, c/ sal",True,True,cozido,True,False
+"Soja, proteína, texturizada, hidratada (c/ caldo de legumes), refogada, c/ óleo, cebola e alho, c/ sal",Vegan|Vegetarian,BRC0169T,BRC0169T,"Soja, proteína, texturizada, hidratada (c/ caldo de legumes), refogada, c/ óleo, cebola e alho, c/ sal",True,True,refogada,True,False
+"Soja, tofu",Regular|Vegan|Vegetarian,BRC0048D,BRC0056T,"Soja, tofu",True,True,not specified by these keywords,True,True
+"Sopa, abóbora, cabotian (japonesa), c/ sal",Regular|Vegetarian,BRC0268B,BRC0268B,"Sopa, abóbora, cabotian (japonesa), c/ sal",True,True,not specified by these keywords,True,False
+"Sopa, carne bovina, c/ macarrão, c/ vegetais, c/ sal",Regular,BRC0959F,BRC0959F,"Sopa, carne bovina, c/ macarrão, c/ vegetais, c/ sal",True,False,not specified by these keywords,,False
+"Sopa, feijão, preto, c/ macarrão, c/ sal",Regular|Vegetarian,BRC0129T,BRC0129T,"Sopa, feijão, preto, c/ macarrão, c/ sal",True,True,not specified by these keywords,True,False
+"Sopa, feijão, preto, c/ sal",Vegan,BRC0127T,BRC0127T,"Sopa, feijão, preto, c/ sal",True,False,not specified by these keywords,,False
+"Sopa, legumes, c/ sal",Regular|Vegetarian,BRC0272B,BRC0272B,"Sopa, legumes, c/ sal",True,False,not specified by these keywords,,False
+"Sopa, peito de frango, c/ vegetais, c/ sal",Regular,BRC0499F,BRC0499F,"Sopa, peito de frango, c/ vegetais, c/ sal",True,True,not specified by these keywords,True,False
+Strogonoff de soja,Vegan,BRC0171T,BRC0171T,Strogonoff de soja,True,True,not specified by these keywords,True,False
+"Suco natural, abacaxi, s/ açúcar",Regular|Vegan|Vegetarian,BRC0109C,BRC0109C,"Suco natural, abacaxi, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, acerola, s/ açúcar",Regular,BRC0149C,BRC0149C,"Suco natural, acerola, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, goiaba, vermelha, s/ açúcar",Vegan|Vegetarian,BRC0121C,BRC0121C,"Suco natural, goiaba, vermelha, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, laranja, mamão, pera e maçã, s/ açúcar",Regular|Vegetarian,BRC0130C,BRC0129C,"Suco natural, laranja, mamão, pera e maçã, s/ açúcar",True,True,not specified by these keywords,True,True
+"Suco natural, manga, s/ açúcar",Vegan,BRC0141C,BRC0141C,"Suco natural, manga, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, melancia, c/ açúcar",Vegan|Vegetarian,BRC0208C,BRC0208C,"Suco natural, melancia, c/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, melão, s/ açúcar",Regular|Vegan,BRC0145C,BRC0145C,"Suco natural, melão, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco natural, morango, s/ açúcar",Vegan,BRC0147C,BRC0147C,"Suco natural, morango, s/ açúcar",True,True,not specified by these keywords,True,False
+"Suco, clorofila",Vegan,BRC0198C,BRC0198C,"Suco, clorofila",True,True,not specified by these keywords,True,False
+"Suco, laranja, s/ açúcar",Regular|Vegan|Vegetarian,BRC0108C,BRC0038C,"Suco, laranja, s/ açúcar",True,True,not specified by these keywords,True,True
+"Suco, laranjada, c/ açúcar",Vegetarian,BRC0108C,BRC0108C,"Suco, laranjada, c/ açúcar",True,True,not specified by these keywords,True,False
+"Suco, limonada), s/ açúcar",Vegan,BRC0161C,BRC0161C,"Suco, limonada), s/ açúcar",True,True,not specified by these keywords,True,False
+"Suflê, cenoura, c/ molho branco, c/ sal",Vegetarian,BRC0616A,BRC0616A,"Suflê, cenoura, c/ molho branco, c/ sal",True,True,not specified by these keywords,True,False
+"Suplemento, à base de proteina, em pó",Regular|Vegan|Vegetarian,BRC0097N,BRC0097N,"Suplemento, à base de proteina, em pó",True,False,not specified by these keywords,,False
+Tahini (pasta de gergelim),Vegan,BRC0023U,BRC0023U,Tahini (pasta de gergelim),True,True,not specified by these keywords,True,False
+"Taioba, folha, cozida, drenada, s/ óleo, c/ sal",Vegetarian,BRC0238B,BRC0238B,"Taioba, folha, cozida, drenada, s/ óleo, c/ sal",True,True,cozida,True,False
+"Taioba, folha, crua",Regular|Vegan|Vegetarian,BRC0083B,BRC0083B,"Taioba, folha, crua",True,False,cru,,False
+"Tangerina, Ponkã, in natura",Regular|Vegan|Vegetarian,BRC0032C,BRC0032C,"Tangerina, Ponkã, in natura",True,True,in natura,True,False
+"Tapioca, c/ leite condensado e coco",Vegetarian,BRC0839B,BRC0839B,"Tapioca, c/ leite condensado e coco",True,True,not specified by these keywords,True,False
+"Tapioca, sem manteiga, sem recheio",Regular|Vegan|Vegetarian,BRC0906B,BRC0906B,"Tapioca, sem manteiga, sem recheio",True,True,not specified by these keywords,True,False
+"Tomate, in natura",Regular|Vegan|Vegetarian,BRC0225C,BRC0035B,"Tomate, in natura",True,True,in natura,True,True
+"Tomate, molho, industrializado",Regular|Vegan|Vegetarian,BRC0100B,BRC0100B,"Tomate, molho, industrializado",True,True,not specified by these keywords,True,False
+"Tomate, refogado (c/ óleo de soja, cebola e alho), c/ sal",Vegan|Vegetarian,BRC0969B,BRC0969B,"Tomate, refogado (c/ óleo de soja, cebola e alho), c/ sal",True,True,refogado,True,False
+"Torrada, trigo, integral",Regular|Vegan|Vegetarian,BRC0485A,BRC0170A,"Torrada, trigo, integral",True,True,not specified by these keywords,True,True
+"Torrada, trigo, tradicional",Regular|Vegetarian,BRC0486A,BRC0169A,"Torrada, trigo, tradicional",True,True,not specified by these keywords,True,True
+"Trigo para quibe, cozido, s/ sal",Vegan,BRC0826B,BRC0405A,"Trigo para quibe, cozido, s/ sal",True,True,cozido,True,True
+"Uva, in natura",Regular|Vegan|Vegetarian,BRC0033C,BRC0033C,"Uva, in natura",True,True,in natura,True,False
+"Uva, passa, preta",Vegan|Vegetarian,BRC0169C,BRC0169C,"Uva, passa, preta",True,True,not specified by these keywords,True,False
+"Vagem, cozida, drenada, s/ óleo, c/ sal (média de diferentes amostras)",Regular|Vegan|Vegetarian,BRC0103T,BRC0103T,"Vagem, cozida, drenada, s/ óleo, c/ sal (média de diferentes amostras)",True,True,cozida,True,False
+"Vagem, refogada (c/ óleo, cebola e alho), c/ sal",Regular|Vegan|Vegetarian,BRC0111T,BRC0111T,"Vagem, refogada (c/ óleo, cebola e alho), c/ sal",True,True,refogada,True,False
+"Vitamina, leite de vaca integral c/ abacate, c/ açúcar",Vegetarian,BRC0079G,BRC0079G,"Vitamina, leite de vaca integral c/ abacate, c/ açúcar",True,True,not specified by these keywords,True,False
+"Vitamina, leite de vaca integral c/ banana, c/ açúcar",Regular|Vegetarian,BRC0073G,BRC0073G,"Vitamina, leite de vaca integral c/ banana, c/ açúcar",True,True,not specified by these keywords,True,False
+"Vitamina, leite de vaca integral c/ morango, c/ açúcar",Vegetarian,BRC0081G,BRC0081G,"Vitamina, leite de vaca integral c/ morango, c/ açúcar",True,True,not specified by these keywords,True,False
+"Óleo, soja",Vegan,BRC0048D,BRC0030D,"Óleo, soja",True,True,not specified by these keywords,True,True

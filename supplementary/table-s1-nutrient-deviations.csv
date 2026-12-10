@@ -1,0 +1,11 @@
+﻿profile,formulation,deficits,excesses
+Regular,GA-Food,"Vitamin A† (32.2%), Vitamin D† (31.4%), Vitamin E† (21.8%)","Sodium† (50.6%), Lipids† (16.8%), Energy (7.6%)"
+Regular,GA-Meal,"Vitamin D† (39.1%), Vitamin A† (21.2%), Vitamin E† (18.9%)","Sodium† (26.0%), Energy (3.6%), Lipids† (2.4%)"
+Regular,LP-Meal,"Vitamin A† (30.7%), Vitamin B6† (19.9%), Vitamin D† (18.6%)","Sodium† (15.6%), Carbohydrate (8.5%), Energy (6.8%)"
+Vegetarian,GA-Food,"Vitamin D† (70.0%), Vitamin E† (9.8%), Niacin† (9.2%)","Sodium† (23.4%), Carbohydrate (6.6%), Energy (3.9%)"
+Vegetarian,GA-Meal,"Vitamin D† (64.2%), Vitamin A† (4.6%)","Sodium† (17.3%), Carbohydrate (5.6%), Energy (3.6%)"
+Vegetarian,LP-Meal,"Vitamin D† (39.5%), Lipids (14.3%), Vitamin A† (12.8%)","Sodium† (18.3%), Lipids (11.4%), Energy (5.3%)"
+Vegan,GA-Food,"Vitamin D† (80.8%), Vitamin B12† (40.0%), Vitamin E† (23.4%)","Sodium† (26.0%), Lipids† (7.6%), Carbohydrate (2.4%)"
+Vegan,GA-Meal,"Vitamin D† (77.2%), Vitamin B12† (23.4%), Vitamin E† (22.3%)","Sodium† (13.2%), Carbohydrate (6.3%), Lipids (5.2%)"
+Vegan,LP-Meal,"Vitamin D† (73.7%), Vitamin A† (20.7%), Vitamin B12† (19.0%)","Sodium† (19.0%), Lipids (6.8%), Energy (3.7%)"
+Shared basket,LP-Food,"Vitamin B12 (0.1%), Vitamin E† (0.0889%), Calcium† (0.0267%)",None

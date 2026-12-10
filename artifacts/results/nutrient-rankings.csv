@@ -1,0 +1,1639 @@
+﻿collection,method,profile,plan,direction,nutrient,nutrient_en,target,days,complete_days,violating_days,mean_daily_violation,mean_daily_relative_violation_pct,maximum_relative_violation_pct,mean_plan_relative_violation_pct,rank
+selected,GA-Food,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,225.42,32.20285714285714,78.33357142857143,16.34331428571428,1
+selected,GA-Food,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,4,2,4.703,31.353333333333335,92.37333333333332,0.0,2
+selected,GA-Food,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,3.2643000000000004,21.762000000000004,56.46333333333334,5.602000000000006,3
+selected,GA-Food,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.23549999999999996,18.115384615384613,46.46153846153846,0.2692307692307567,4
+selected,GA-Food,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.16460000000000002,14.963636363636363,49.81818181818182,0.0,5
+selected,GA-Food,Regular,1,lower,Cálcio,Calcium,1000.0,5,5,2,128.1244,12.81244,45.77909999999999,0.0,6
+selected,GA-Food,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,4,1,0.11019999999999994,4.591666666666664,22.95833333333332,0.0,7
+selected,GA-Food,Regular,1,lower,Energia,Energy,1900.0,5,5,1,31.7,1.668421052631579,8.342105263157896,0.0,8
+selected,GA-Food,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,0.9629999999999995,0.4279999999999998,2.139999999999999,0.0,9
+selected,GA-Food,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Lipídios,Lipids,44.4,5,3,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Magnésio,Magnesium,310.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,upper,Sódio,Sodium,2000.0,5,1,3,1012.4754999999998,50.62377499999999,132.52362499999995,39.24794499999998,1
+selected,GA-Food,Regular,1,upper,Lipídios,Lipids,77.8,5,3,2,13.061000000000002,16.787917737789204,73.36889460154242,5.64370179948586,2
+selected,GA-Food,Regular,1,upper,Energia,Energy,2100.0,5,5,2,158.63000000000002,7.553809523809525,35.38333333333332,2.461428571428574,3
+selected,GA-Food,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,4,4,5.8638,39.092,82.71333333333334,27.16533333333333,1
+selected,GA-Meal,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,148.2692,21.18131428571429,57.432571428571435,0.0,2
+selected,GA-Meal,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,2.8423000000000003,18.948666666666668,60.553333333333335,16.000000000000004,3
+selected,GA-Meal,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,4,0.17609999999999995,13.546153846153842,42.07692307692308,11.692307692307686,4
+selected,GA-Meal,Regular,1,lower,Cálcio,Calcium,1000.0,5,5,2,98.99239999999995,9.899239999999994,33.728599999999986,0.0,5
+selected,GA-Meal,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.10660000000000003,9.690909090909093,48.45454545454546,0.0,6
+selected,GA-Meal,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.043400000000000015,3.9454545454545467,19.727272727272734,0.0,7
+selected,GA-Meal,Regular,1,lower,Energia,Energy,1900.0,5,5,1,69.25999999999999,3.6452631578947363,18.22631578947368,0.0,8
+selected,GA-Meal,Regular,1,lower,Lipídios,Lipids,44.4,5,3,1,1.3051000000000001,2.939414414414415,14.697072072072075,0.0,9
+selected,GA-Meal,Regular,1,lower,Proteína,Protein,58.4,5,5,1,1.2523999999999973,2.1445205479452008,10.722602739726005,0.0,10
+selected,GA-Meal,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,1,0.019999999999999928,0.8333333333333303,4.166666666666652,0.0,11
+selected,GA-Meal,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Regular,1,upper,Sódio,Sodium,2000.0,5,0,3,520.8680999999999,26.043404999999996,74.708725,20.674434999999995,1
+selected,GA-Meal,Regular,1,upper,Energia,Energy,2100.0,5,5,2,74.86999999999998,3.5652380952380938,9.06190476190477,0.0,2
+selected,GA-Meal,Regular,1,upper,Lipídios,Lipids,77.8,5,3,1,1.8330000000000013,2.3560411311054,11.780205655527002,0.0,3
+selected,GA-Meal,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,1.6374000000000024,0.5038153846153853,2.5190769230769265,0.0,4
+selected,GA-Meal,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,5,0.003269999999999662,0.13624999999998594,0.13624999999998594,0.13624999999998594,1
+selected,LP-Food,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,5,0.01334000000000124,0.0889333333333416,0.0889333333333416,0.0889333333333416,2
+selected,LP-Food,Regular,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.26657000000000153,0.026657000000000153,0.026657000000000153,0.026657000000000153,3
+selected,LP-Food,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Regular,1,upper,Sódio,Sodium,2000.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,214.8628,30.69468571428571,51.387142857142855,0.0,1
+selected,LP-Meal,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.2583999999999999,19.876923076923067,37.30769230769229,1.7230769230769212,2
+selected,LP-Meal,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,0,2,2.7872,18.58133333333333,52.25333333333333,0.0,3
+selected,LP-Meal,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.3047,8.698,29.646666666666672,0.0,4
+selected,LP-Meal,Regular,1,lower,Lipídios,Lipids,44.4,5,5,1,2.9066,6.546396396396397,32.73198198198199,0.0,5
+selected,LP-Meal,Regular,1,lower,Cálcio,Calcium,1000.0,5,2,2,58.503399999999985,5.850339999999998,15.322000000000005,0.0,6
+selected,LP-Meal,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.03300000000000001,3.0000000000000004,15.000000000000002,0.0,7
+selected,LP-Meal,Regular,1,lower,Energia,Energy,1900.0,5,5,1,53.040000000000006,2.7915789473684214,13.957894736842107,0.0,8
+selected,LP-Meal,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Magnésio,Magnesium,310.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Regular,1,upper,Sódio,Sodium,2000.0,5,0,4,311.28679999999986,15.564339999999993,22.979349999999975,14.444539999999982,1
+selected,LP-Meal,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,27.469400000000007,8.452123076923078,42.2606153846154,0.0,2
+selected,LP-Meal,Regular,1,upper,Energia,Energy,2100.0,5,5,4,143.82000000000008,6.848571428571432,31.19047619047619,2.4180952380952476,3
+selected,LP-Meal,Regular,1,upper,Lipídios,Lipids,77.8,5,5,3,0.37920000000000587,0.4874035989717299,1.70179948586118,0.0,4
+selected,LP-Meal,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,1,5,10.4938,69.95866666666667,97.75999999999999,69.95866666666667,1
+selected,GA-Food,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.4675999999999998,9.783999999999999,47.23333333333333,0.0,2
+selected,GA-Food,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,1,1.2836,9.168571428571429,45.84285714285715,0.0,3
+selected,GA-Food,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.1068,8.215384615384615,41.07692307692308,0.0,4
+selected,GA-Food,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.09720000000000004,4.050000000000002,20.25000000000001,0.0,5
+selected,GA-Food,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,2,41.7900000000001,2.1994736842105316,9.747368421052647,0.0,6
+selected,GA-Food,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.006399999999999961,0.5818181818181782,2.9090909090908914,0.0,7
+selected,GA-Food,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,1,4,468.6051999999999,23.430259999999993,72.56987499999998,18.551019999999994,1
+selected,GA-Food,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,21.581399999999995,6.640430769230767,33.20215384615384,0.0,2
+selected,GA-Food,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,1,81.26000000000003,3.869523809523811,19.347619047619055,0.0,3
+selected,GA-Food,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,2,5,9.6288,64.192,77.14666666666666,64.192,1
+selected,GA-Meal,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,32.140999999999984,4.591571428571426,12.130857142857135,0.0,2
+selected,GA-Meal,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,3,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,2,3,346.44909999999993,17.322454999999998,37.448549999999976,13.740654999999991,1
+selected,GA-Meal,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,18.27679999999999,5.6236307692307665,17.61046153846155,0.0,2
+selected,GA-Meal,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,3,74.60999999999994,3.5528571428571403,8.0,0.9447619047619117,3
+selected,GA-Meal,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,5,0.003269999999999662,0.13624999999998594,0.13624999999998594,0.13624999999998594,1
+selected,LP-Food,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,5,0.01334000000000124,0.0889333333333416,0.0889333333333416,0.0889333333333416,2
+selected,LP-Food,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.26657000000000153,0.026657000000000153,0.026657000000000153,0.026657000000000153,3
+selected,LP-Food,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,4,5,5.9186,39.45733333333333,72.74666666666666,39.45733333333333,1
+selected,LP-Meal,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,3,6.370600000000001,14.348198198198203,31.509009009009016,0.0,2
+selected,LP-Meal,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,89.28639999999999,12.755199999999999,28.635714285714286,12.323771428571424,3
+selected,LP-Meal,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,0.8578000000000003,5.718666666666668,21.739999999999995,0.6026666666666832,4
+selected,LP-Meal,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,2,27.479999999999972,1.4463157894736827,5.5578947368421,0.0,5
+selected,LP-Meal,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,3,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,2,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,0,4,366.0010000000002,18.30005000000001,36.31295000000003,18.027800000000003,1
+selected,LP-Meal,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,2,8.874,11.40616966580977,28.515424164524422,0.0,2
+selected,LP-Meal,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,3,110.97999999999983,5.284761904761897,11.792857142857125,0.16666666666666666,3
+selected,LP-Meal,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,7.3629999999999995,2.2655384615384615,11.327692307692308,0.0,4
+selected,LP-Meal,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,4,5,12.113,80.75333333333333,99.8,80.75333333333333,1
+selected,GA-Food,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,3,2,0.96,40.0,100.0,0.0,2
+selected,GA-Food,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,3.5049,23.366,56.67333333333334,0.0,3
+selected,GA-Food,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.20640000000000003,18.763636363636365,60.90909090909091,0.0,4
+selected,GA-Food,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.23550000000000001,18.115384615384617,41.0,0.0,5
+selected,GA-Food,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,78.5318,11.218828571428572,56.094142857142856,0.0,6
+selected,GA-Food,Vegan,1,lower,Cálcio,Calcium,1000.0,5,4,2,99.89460000000001,9.989460000000001,27.741900000000008,0.0,7
+selected,GA-Food,Vegan,1,lower,Niacina,Niacin,14.0,5,0,2,0.6351999999999997,4.537142857142855,15.857142857142849,0.0,8
+selected,GA-Food,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.03399999999999999,3.09090909090909,15.454545454545446,0.0,9
+selected,GA-Food,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,2,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Lipídios,Lipids,44.4,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Magnésio,Magnesium,310.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,1,0,0.0,0.0,0.0,0.0,0
+selected,GA-Food,Vegan,1,upper,Sódio,Sodium,2000.0,5,0,4,519.2638,25.963189999999997,73.4528,15.389085,1
+selected,GA-Food,Vegan,1,upper,Lipídios,Lipids,77.8,5,4,3,5.9136,7.601028277634962,20.39331619537277,0.0,2
+selected,GA-Food,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,7.813,2.404,12.02,0.0,3
+selected,GA-Food,Vegan,1,upper,Energia,Energy,2100.0,5,5,2,50.139999999999965,2.387619047619046,6.62857142857142,0.0,4
+selected,GA-Food,Vegan,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,1,5,11.5852,77.23466666666667,98.33333333333333,77.23466666666667,1
+selected,GA-Meal,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,2,2,0.5616,23.4,67.0,0.0,2
+selected,GA-Meal,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,4,3.3451999999999993,22.30133333333333,60.160000000000004,0.09199999999999875,3
+selected,GA-Meal,Vegan,1,lower,Cálcio,Calcium,1000.0,5,3,2,184.19459999999998,18.41946,48.200199999999995,0.0,4
+selected,GA-Meal,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.185,14.23076923076923,71.15384615384615,0.0,5
+selected,GA-Meal,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,2,2,93.50419999999997,13.357742857142853,60.73942857142856,0.0,6
+selected,GA-Meal,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.09060000000000008,8.236363636363643,34.45454545454546,0.0,7
+selected,GA-Meal,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,12.5404,5.573511111111111,27.867555555555555,0.0,8
+selected,GA-Meal,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,1,1.2031999999999996,2.7099099099099093,13.549549549549546,0.0,9
+selected,GA-Meal,Vegan,1,lower,Niacina,Niacin,14.0,5,0,1,0.33279999999999993,2.377142857142857,11.885714285714284,0.0,10
+selected,GA-Meal,Vegan,1,lower,Energia,Energy,1900.0,5,5,1,34.94000000000001,1.8389473684210533,9.194736842105264,0.0,11
+selected,GA-Meal,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,2,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,lower,Magnésio,Magnesium,310.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,lower,Proteína,Protein,58.4,5,4,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,GA-Meal,Vegan,1,upper,Sódio,Sodium,2000.0,5,0,3,264.3781000000001,13.218905000000005,27.874500000000012,11.22789500000001,1
+selected,GA-Meal,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,3,20.585999999999956,6.334153846153833,13.802461538461522,0.0,2
+selected,GA-Meal,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,2,4.0132,5.158354755784062,21.76735218508998,0.0,3
+selected,GA-Meal,Vegan,1,upper,Energia,Energy,2100.0,5,5,1,54.7,2.604761904761905,13.023809523809524,0.0,4
+selected,GA-Meal,Vegan,1,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,5,0.003269999999999662,0.13624999999998594,0.13624999999998594,0.13624999999998594,1
+selected,LP-Food,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,5,0.01334000000000124,0.0889333333333416,0.0889333333333416,0.0889333333333416,2
+selected,LP-Food,Vegan,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.26657000000000153,0.026657000000000153,0.026657000000000153,0.026657000000000153,3
+selected,LP-Food,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Food,Vegan,1,upper,Sódio,Sodium,2000.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,0,5,11.055,73.7,99.83333333333333,73.7,1
+selected,LP-Meal,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,144.86479999999997,20.694971428571424,55.04371428571428,20.611428571428565,2
+selected,LP-Meal,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,0,2,0.45599999999999996,19.0,47.49999999999999,0.0,3
+selected,LP-Meal,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.9174,12.782666666666668,32.78,0.0,4
+selected,LP-Meal,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.138,12.545454545454545,34.77272727272727,0.0,5
+selected,LP-Meal,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.13120000000000004,10.092307692307696,29.692307692307697,0.0,6
+selected,LP-Meal,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.072,6.545454545454544,32.72727272727273,0.0,7
+selected,LP-Meal,Vegan,1,lower,Niacina,Niacin,14.0,5,0,1,0.5431000000000005,3.8792857142857176,19.39642857142859,0.0,8
+selected,LP-Meal,Vegan,1,lower,Cálcio,Calcium,1000.0,5,0,2,12.558000000000016,1.2558000000000016,3.857000000000005,0.0,9
+selected,LP-Meal,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Magnésio,Magnesium,310.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+selected,LP-Meal,Vegan,1,upper,Sódio,Sodium,2000.0,5,0,4,379.36400000000003,18.9682,25.5125,17.63562999999999,1
+selected,LP-Meal,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,1,5.306800000000001,6.821079691516711,34.105398457583554,0.0,2
+selected,LP-Meal,Vegan,1,upper,Energia,Energy,2100.0,5,5,1,76.89000000000006,3.661428571428574,18.30714285714287,1.8704761904762,3
+selected,LP-Meal,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,2.9847999999999955,0.9183999999999987,4.591999999999993,0.0,4
+selected,LP-Meal,Vegan,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,3,3,5.2726,35.150666666666666,64.4,1.5800000000000125,1
+replication,GA-Food,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,34.0532,15.134755555555554,36.626666666666665,0.0,2
+replication,GA-Food,Regular,1,lower,Niacina,Niacin,14.0,5,0,1,1.4764,10.545714285714284,52.72857142857142,0.0,3
+replication,GA-Food,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,3,1.4239999999999995,9.49333333333333,39.69999999999998,0.0,4
+replication,GA-Food,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,1,2.1087999999999996,8.435199999999998,42.175999999999995,0.0,5
+replication,GA-Food,Regular,1,lower,Cálcio,Calcium,1000.0,5,5,2,78.80220000000001,7.880220000000001,33.163199999999996,0.0,6
+replication,GA-Food,Regular,1,lower,Lipídios,Lipids,44.4,5,5,1,3.0909999999999997,6.961711711711711,34.80855855855855,0.0,7
+replication,GA-Food,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.07959999999999993,6.123076923076918,16.69230769230768,0.0,8
+replication,GA-Food,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,2,0.04870000000000008,4.427272727272734,14.86363636363637,0.0,9
+replication,GA-Food,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.04680000000000002,4.254545454545457,10.909090909090917,0.0,10
+replication,GA-Food,Regular,1,lower,Energia,Energy,1900.0,5,5,2,53.73999999999997,2.828421052631577,8.821052631578944,0.0,11
+replication,GA-Food,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,1,6.637799999999993,2.1412258064516108,10.706129032258053,0.0,12
+replication,GA-Food,Regular,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,1,upper,Sódio,Sodium,2000.0,5,2,3,627.924,31.396199999999997,91.35000000000002,22.99930999999999,1
+replication,GA-Food,Regular,1,upper,Lipídios,Lipids,77.8,5,5,3,7.5194000000000045,9.665038560411318,36.29562982005142,0.0,2
+replication,GA-Food,Regular,1,upper,Energia,Energy,2100.0,5,5,1,33.379999999999924,1.5895238095238058,7.94761904761903,0.0,3
+replication,GA-Food,Regular,1,upper,Proteína,Protein,175.0,5,5,1,0.8942000000000008,0.510971428571429,2.554857142857145,0.0,4
+replication,GA-Food,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,0.4453999999999951,0.13704615384615235,0.6852307692307616,0.0,5
+replication,GA-Food,Regular,2,lower,Vitamina D,Vitamin D,15.0,5,5,3,3.5176000000000007,23.45066666666667,68.1,6.289333333333336,1
+replication,GA-Food,Regular,2,lower,Vitamina C,Vitamin C,75.0,5,1,1,8.9714,11.961866666666666,59.80933333333333,0.0,2
+replication,GA-Food,Regular,2,lower,Vitamina B6,Vitamin B6,1.3,5,1,2,0.1402,10.784615384615384,49.923076923076934,0.0,3
+replication,GA-Food,Regular,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,66.15400000000001,9.45057142857143,47.25285714285715,0.0,4
+replication,GA-Food,Regular,2,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.08399999999999999,7.636363636363634,33.27272727272728,0.0,5
+replication,GA-Food,Regular,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,0.7711000000000009,5.1406666666666725,19.89333333333335,0.0,6
+replication,GA-Food,Regular,2,lower,Cálcio,Calcium,1000.0,5,5,1,45.53260000000002,4.553260000000002,22.766300000000015,0.0,7
+replication,GA-Food,Regular,2,lower,Fibra alimentar,Fiber,25.0,5,4,3,0.9769000000000012,3.907600000000005,8.468000000000004,0.0,8
+replication,GA-Food,Regular,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,7.669599999999997,3.40871111111111,11.066666666666668,0.0,9
+replication,GA-Food,Regular,2,lower,Energia,Energy,1900.0,5,5,2,59.35999999999994,3.1242105263157867,8.342105263157883,0.9494736842105244,10
+replication,GA-Food,Regular,2,lower,Tiamina,Thiamin,1.1,5,0,1,0.031300000000000036,2.8454545454545483,14.227272727272744,0.0,11
+replication,GA-Food,Regular,2,lower,Magnésio,Magnesium,310.0,5,5,1,2.0953999999999953,0.6759354838709662,3.379677419354831,0.0,12
+replication,GA-Food,Regular,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,lower,Vitamina B12,Vitamin B12,2.4,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,upper,Sódio,Sodium,2000.0,5,0,2,169.64179999999996,8.482089999999998,35.59004999999998,1.8892200000000003,1
+replication,GA-Food,Regular,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,3,lower,Vitamina D,Vitamin D,15.0,5,4,3,6.0573999999999995,40.38266666666666,90.85333333333332,0.46400000000000813,1
+replication,GA-Food,Regular,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.2487,19.130769230769232,82.5,0.0,2
+replication,GA-Food,Regular,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,131.95080000000002,18.850114285714287,86.721,0.0,3
+replication,GA-Food,Regular,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,35.0364,15.571733333333333,42.741777777777784,0.0,4
+replication,GA-Food,Regular,3,lower,Fibra alimentar,Fiber,25.0,5,4,2,3.8639,15.455599999999999,43.790000000000006,0.0,5
+replication,GA-Food,Regular,3,lower,Niacina,Niacin,14.0,5,0,1,1.6631999999999998,11.879999999999999,59.39999999999999,0.0,6
+replication,GA-Food,Regular,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,1.6615999999999995,11.07733333333333,31.899999999999977,0.0,7
+replication,GA-Food,Regular,3,lower,Vitamina B12,Vitamin B12,2.4,5,5,1,0.23899999999999996,9.958333333333332,49.791666666666664,0.0,8
+replication,GA-Food,Regular,3,lower,Cálcio,Calcium,1000.0,5,3,2,56.872800000000026,5.687280000000002,16.054300000000012,0.0,9
+replication,GA-Food,Regular,3,lower,Energia,Energy,1900.0,5,5,3,89.37999999999997,4.704210526315787,12.610526315789482,1.5836842105263116,10
+replication,GA-Food,Regular,3,lower,Magnésio,Magnesium,310.0,5,5,1,11.232,3.6232258064516123,18.116129032258065,0.0,11
+replication,GA-Food,Regular,3,lower,Proteína,Protein,58.4,5,5,1,1.4069999999999978,2.409246575342462,12.046232876712311,0.0,12
+replication,GA-Food,Regular,3,lower,Tiamina,Thiamin,1.1,5,0,1,0.007299999999999996,0.6636363636363631,3.3181818181818157,0.0,13
+replication,GA-Food,Regular,3,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,3,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,3,upper,Sódio,Sodium,2000.0,5,0,2,284.16189999999995,14.208094999999998,48.05347499999998,2.1019649999999954,1
+replication,GA-Food,Regular,3,upper,Lipídios,Lipids,77.8,5,5,1,5.614400000000001,7.216452442159384,36.08226221079692,0.0,2
+replication,GA-Food,Regular,3,upper,Energia,Energy,2100.0,5,5,1,17.4,0.8285714285714285,4.142857142857143,0.0,3
+replication,GA-Food,Regular,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,3,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,lower,Vitamina D,Vitamin D,15.0,5,3,2,3.3495999999999997,22.330666666666666,68.49999999999999,3.650666666666673,1
+replication,GA-Food,Regular,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.26289999999999997,20.22307692307692,83.65384615384615,0.0,2
+replication,GA-Food,Regular,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,2.1750000000000007,14.500000000000004,42.17333333333335,2.284000000000006,3
+replication,GA-Food,Regular,4,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.14340000000000003,13.036363636363639,65.18181818181817,0.0,4
+replication,GA-Food,Regular,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,28.903400000000012,12.84595555555556,35.44888888888891,0.0,5
+replication,GA-Food,Regular,4,lower,Energia,Energy,1900.0,5,5,1,171.25,9.013157894736842,45.06578947368421,0.0,6
+replication,GA-Food,Regular,4,lower,Lipídios,Lipids,44.4,5,5,1,3.2065999999999995,7.222072072072072,36.11036036036035,0.0,7
+replication,GA-Food,Regular,4,lower,Cálcio,Calcium,1000.0,5,5,1,68.77059999999999,6.877059999999998,34.385299999999994,0.0,8
+replication,GA-Food,Regular,4,lower,Tiamina,Thiamin,1.1,5,0,1,0.0719,6.536363636363636,32.68181818181818,0.0,9
+replication,GA-Food,Regular,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,20.141600000000018,2.8773714285714314,14.386857142857155,0.0,10
+replication,GA-Food,Regular,4,lower,Magnésio,Magnesium,310.0,5,5,1,0.09659999999998944,0.03116129032257724,0.1558064516128862,0.0,11
+replication,GA-Food,Regular,4,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,upper,Sódio,Sodium,2000.0,5,0,3,340.2782,17.01391,46.12617499999999,4.637374999999997,1
+replication,GA-Food,Regular,4,upper,Lipídios,Lipids,77.8,5,5,2,8.270200000000003,10.630077120822625,33.88946015424165,0.0,2
+replication,GA-Food,Regular,4,upper,Energia,Energy,2100.0,5,5,3,56.05,2.669047619047619,7.2714285714285625,0.0,3
+replication,GA-Food,Regular,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,3.2961,21.974,61.473333333333336,1.7146666666666615,1
+replication,GA-Food,Regular,5,lower,Vitamina D,Vitamin D,15.0,5,4,2,3.0463999999999998,20.30933333333333,56.5,0.0,2
+replication,GA-Food,Regular,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.1909,14.684615384615384,49.61538461538461,0.0,3
+replication,GA-Food,Regular,5,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.14440000000000003,13.127272727272729,65.63636363636364,0.0,4
+replication,GA-Food,Regular,5,lower,Cálcio,Calcium,1000.0,5,5,1,114.98499999999999,11.498499999999998,57.49249999999999,0.0,5
+replication,GA-Food,Regular,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,62.61060000000001,8.944371428571431,44.721857142857154,0.0,6
+replication,GA-Food,Regular,5,lower,Fibra alimentar,Fiber,25.0,5,5,1,1.8639999999999997,7.4559999999999995,37.279999999999994,0.0,7
+replication,GA-Food,Regular,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,15.480400000000003,6.88017777777778,34.40088888888889,0.0,8
+replication,GA-Food,Regular,5,lower,Tiamina,Thiamin,1.1,5,0,1,0.05920000000000003,5.3818181818181845,26.90909090909092,0.0,9
+replication,GA-Food,Regular,5,lower,Niacina,Niacin,14.0,5,0,1,0.5380000000000003,3.8428571428571447,19.214285714285722,0.0,10
+replication,GA-Food,Regular,5,lower,Energia,Energy,1900.0,5,5,3,53.98000000000002,2.841052631578948,7.857894736842104,0.0,11
+replication,GA-Food,Regular,5,lower,Magnésio,Magnesium,310.0,5,5,1,3.2789999999999964,1.0577419354838697,5.288709677419349,0.0,12
+replication,GA-Food,Regular,5,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,upper,Sódio,Sodium,2000.0,5,0,3,280.44179999999994,14.022089999999997,40.981500000000004,3.919875000000002,1
+replication,GA-Food,Regular,5,upper,Lipídios,Lipids,77.8,5,5,3,6.808600000000007,8.751413881748082,17.102827763496162,0.0,2
+replication,GA-Food,Regular,5,upper,Energia,Energy,2100.0,5,5,1,44.01999999999998,2.0961904761904755,10.480952380952377,0.0,3
+replication,GA-Food,Regular,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,5,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Vitamina D,Vitamin D,15.0,5,3,3,3.7065999999999995,24.710666666666665,48.79999999999999,8.338666666666677,1
+replication,GA-Food,Regular,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,3.140000000000001,20.93333333333334,48.92,1.2786666666666708,2
+replication,GA-Food,Regular,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.26380000000000003,20.292307692307695,51.46153846153847,0.0,3
+replication,GA-Food,Regular,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,19.184000000000008,8.526222222222225,27.286666666666683,1.2304000000000062,4
+replication,GA-Food,Regular,6,lower,Riboflavina,Riboflavin,1.1,5,1,1,0.06919999999999997,6.290909090909088,31.45454545454544,0.0,5
+replication,GA-Food,Regular,6,lower,Energia,Energy,1900.0,5,5,2,81.19000000000001,4.273157894736842,19.363157894736847,0.0,6
+replication,GA-Food,Regular,6,lower,Tiamina,Thiamin,1.1,5,0,1,0.03860000000000001,3.5090909090909097,17.545454545454547,0.0,7
+replication,GA-Food,Regular,6,lower,Lipídios,Lipids,44.4,5,5,1,1.4936000000000007,3.3639639639639656,16.81981981981983,0.0,8
+replication,GA-Food,Regular,6,lower,Fibra alimentar,Fiber,25.0,5,5,1,0.6794000000000004,2.717600000000002,13.588000000000008,0.0,9
+replication,GA-Food,Regular,6,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,upper,Lipídios,Lipids,77.8,5,5,3,10.407000000000005,13.376606683804635,34.998714652956316,0.0,1
+replication,GA-Food,Regular,6,upper,Sódio,Sodium,2000.0,5,0,2,181.15720000000002,9.05786,35.847150000000006,0.0,2
+replication,GA-Food,Regular,6,upper,Energia,Energy,2100.0,5,5,1,29.940000000000055,1.4257142857142884,7.128571428571441,0.0,3
+replication,GA-Food,Regular,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,6,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,lower,Vitamina D,Vitamin D,15.0,5,3,3,3.8947999999999996,25.96533333333333,59.26,6.085333333333338,1
+replication,GA-Food,Regular,7,lower,Fibra alimentar,Fiber,25.0,5,4,2,4.734999999999999,18.939999999999998,62.132,0.0,2
+replication,GA-Food,Regular,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,93.7098,13.387114285714285,39.20914285714286,0.0,3
+replication,GA-Food,Regular,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.16679999999999998,12.830769230769228,37.84615384615385,0.0,4
+replication,GA-Food,Regular,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,1.7071999999999996,11.381333333333332,34.64666666666666,0.0,5
+replication,GA-Food,Regular,7,lower,Cálcio,Calcium,1000.0,5,3,1,94.06560000000002,9.40656,47.03280000000001,0.0,6
+replication,GA-Food,Regular,7,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.04850000000000003,4.409090909090912,22.045454545454557,0.0,7
+replication,GA-Food,Regular,7,lower,Tiamina,Thiamin,1.1,5,0,1,0.04119999999999997,3.745454545454543,18.727272727272712,0.0,8
+replication,GA-Food,Regular,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,5.879600000000011,2.61315555555556,7.81555555555556,0.0,9
+replication,GA-Food,Regular,7,lower,Lipídios,Lipids,44.4,5,5,1,0.9461999999999989,2.1310810810810787,10.655405405405393,0.0,10
+replication,GA-Food,Regular,7,lower,Energia,Energy,1900.0,5,5,1,39.51000000000003,2.079473684210528,10.397368421052642,0.0,11
+replication,GA-Food,Regular,7,lower,Magnésio,Magnesium,310.0,5,5,3,5.970399999999984,1.9259354838709626,6.947096774193531,0.0,12
+replication,GA-Food,Regular,7,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,upper,Sódio,Sodium,2000.0,5,1,3,162.0155999999999,8.100779999999995,25.01305,3.9884399999999913,1
+replication,GA-Food,Regular,7,upper,Lipídios,Lipids,77.8,5,5,2,1.3726000000000027,1.7642673521850936,8.76735218508999,0.0,2
+replication,GA-Food,Regular,7,upper,Energia,Energy,2100.0,5,5,1,8.140000000000054,0.38761904761905014,1.9380952380952512,0.0,3
+replication,GA-Food,Regular,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,7,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Vitamina D,Vitamin D,15.0,5,4,2,4.6063,30.708666666666666,84.0,0.0,1
+replication,GA-Food,Regular,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,134.2556,19.17937142857143,77.21942857142858,0.0,2
+replication,GA-Food,Regular,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.217,16.69230769230769,37.30769230769231,0.0,3
+replication,GA-Food,Regular,8,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.13400000000000006,12.181818181818185,47.90909090909091,0.0,4
+replication,GA-Food,Regular,8,lower,Cálcio,Calcium,1000.0,5,5,2,89.14239999999998,8.914239999999998,35.16070000000001,0.0,5
+replication,GA-Food,Regular,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,1.2497,8.331333333333333,28.26333333333333,0.0,6
+replication,GA-Food,Regular,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,13.190800000000001,5.862577777777778,18.720888888888897,0.0,7
+replication,GA-Food,Regular,8,lower,Energia,Energy,1900.0,5,5,2,98.62000000000003,5.190526315789476,14.100000000000003,1.4552631578947417,8
+replication,GA-Food,Regular,8,lower,Tiamina,Thiamin,1.1,5,0,1,0.039000000000000014,3.5454545454545463,17.727272727272734,0.0,9
+replication,GA-Food,Regular,8,lower,Fibra alimentar,Fiber,25.0,5,5,1,0.7730000000000004,3.0920000000000014,15.46000000000001,0.0,10
+replication,GA-Food,Regular,8,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,upper,Sódio,Sodium,2000.0,5,0,3,454.9695999999999,22.748479999999997,40.88504999999998,3.5076000000000023,1
+replication,GA-Food,Regular,8,upper,Lipídios,Lipids,77.8,5,5,2,4.912200000000001,6.3138817480719815,18.79562982005142,0.0,2
+replication,GA-Food,Regular,8,upper,Energia,Energy,2100.0,5,5,1,4.4,0.20952380952380956,1.0476190476190477,0.0,3
+replication,GA-Food,Regular,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,8,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,9,lower,Vitamina D,Vitamin D,15.0,5,5,3,4.6726,31.150666666666666,98.05999999999999,0.0,1
+replication,GA-Food,Regular,9,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.31120000000000003,28.290909090909093,86.63636363636364,0.0,2
+replication,GA-Food,Regular,9,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.3284,25.261538461538464,64.38461538461539,0.0,3
+replication,GA-Food,Regular,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,30.6594,13.6264,44.259555555555565,0.0,4
+replication,GA-Food,Regular,9,lower,Cálcio,Calcium,1000.0,5,4,2,126.6134,12.661340000000001,47.61559999999999,0.0,5
+replication,GA-Food,Regular,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,1.6817999999999997,11.211999999999998,46.99333333333333,0.0,6
+replication,GA-Food,Regular,9,lower,Fibra alimentar,Fiber,25.0,5,4,2,2.43,9.72,40.016,0.0,7
+replication,GA-Food,Regular,9,lower,Tiamina,Thiamin,1.1,5,0,1,0.09020000000000002,8.200000000000001,41.00000000000001,0.0,8
+replication,GA-Food,Regular,9,lower,Vitamina B12,Vitamin B12,2.4,5,4,1,0.18779999999999997,7.824999999999999,39.12499999999999,0.0,9
+replication,GA-Food,Regular,9,lower,Magnésio,Magnesium,310.0,5,5,2,9.514999999999986,3.069354838709673,7.767741935483848,0.0,10
+replication,GA-Food,Regular,9,lower,Proteína,Protein,58.4,5,5,1,1.7837999999999994,3.0544520547945195,15.272260273972597,0.0,11
+replication,GA-Food,Regular,9,lower,Energia,Energy,1900.0,5,5,2,53.67999999999993,2.825263157894733,7.478947368421048,0.0,12
+replication,GA-Food,Regular,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,5.408600000000002,0.772657142857143,3.8632857142857153,0.0,13
+replication,GA-Food,Regular,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,9,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,9,upper,Lipídios,Lipids,77.8,5,5,2,10.436999999999998,13.41516709511568,64.55269922879178,0.0,1
+replication,GA-Food,Regular,9,upper,Sódio,Sodium,2000.0,5,0,2,205.67580000000007,10.283790000000003,47.174600000000005,0.0,2
+replication,GA-Food,Regular,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,4.131799999999987,1.271323076923073,6.356615384615364,0.0,3
+replication,GA-Food,Regular,9,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,9,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,10,lower,Vitamina D,Vitamin D,15.0,5,4,2,4.7132,31.42133333333333,81.67333333333333,4.0146666666666775,1
+replication,GA-Food,Regular,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.21649999999999991,16.653846153846146,39.153846153846146,0.0,2
+replication,GA-Food,Regular,10,lower,Vitamina C,Vitamin C,75.0,5,2,1,10.827,14.436,72.18,0.0,3
+replication,GA-Food,Regular,10,lower,Cálcio,Calcium,1000.0,5,4,3,135.86820000000003,13.586820000000003,41.260400000000004,0.0,4
+replication,GA-Food,Regular,10,lower,Lipídios,Lipids,44.4,5,5,1,5.1786,11.663513513513514,58.31756756756757,0.0,5
+replication,GA-Food,Regular,10,lower,Fibra alimentar,Fiber,25.0,5,5,3,2.8446,11.3784,27.992000000000004,0.0,6
+replication,GA-Food,Regular,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,1.4826000000000001,9.884000000000002,30.066666666666666,0.0,7
+replication,GA-Food,Regular,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,20.727200000000003,9.21208888888889,34.124888888888904,0.0,8
+replication,GA-Food,Regular,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,63.980000000000004,9.14,45.7,0.0,9
+replication,GA-Food,Regular,10,lower,Tiamina,Thiamin,1.1,5,0,1,0.09940000000000002,9.036363636363637,45.18181818181819,0.0,10
+replication,GA-Food,Regular,10,lower,Energia,Energy,1900.0,5,5,2,108.0099999999999,5.684736842105258,19.142105263157873,0.0,11
+replication,GA-Food,Regular,10,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.05559999999999998,5.054545454545453,13.454545454545444,0.0,12
+replication,GA-Food,Regular,10,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.08779999999999992,3.65833333333333,18.291666666666654,0.0,13
+replication,GA-Food,Regular,10,lower,Magnésio,Magnesium,310.0,5,5,1,7.570799999999986,2.4421935483870922,12.21096774193546,0.0,14
+replication,GA-Food,Regular,10,lower,Proteína,Protein,58.4,5,5,1,1.037000000000002,1.7756849315068526,8.878424657534262,0.0,15
+replication,GA-Food,Regular,10,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Regular,10,upper,Sódio,Sodium,2000.0,5,1,4,674.426,33.7213,74.5195,29.35154,1
+replication,GA-Food,Regular,10,upper,Lipídios,Lipids,77.8,5,5,2,8.615200000000005,11.07352185089975,29.85732647814912,0.0,2
+replication,GA-Food,Regular,10,upper,Energia,Energy,2100.0,5,5,2,76.68000000000002,3.651428571428572,16.11904761904762,0.0,3
+replication,GA-Food,Regular,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,4.901999999999987,1.5083076923076884,7.541538461538442,0.0,4
+replication,GA-Food,Regular,10,upper,Proteína,Protein,175.0,5,5,1,0.973599999999999,0.5563428571428566,2.781714285714283,0.0,5
+replication,GA-Food,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,3,5,7.695,51.3,62.666666666666664,51.3,1
+replication,GA-Food,Vegan,1,lower,Cálcio,Calcium,1000.0,5,3,3,196.42900000000003,19.6429,63.742000000000004,16.84524000000001,2
+replication,GA-Food,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,2.8231,18.820666666666668,67.84666666666666,2.0780000000000123,3
+replication,GA-Food,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,123.58040000000003,17.65434285714286,40.4847142857143,0.0,4
+replication,GA-Food,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,1,8.725000000000001,11.633333333333335,58.16666666666668,0.0,5
+replication,GA-Food,Vegan,1,lower,Energia,Energy,1900.0,5,5,1,133.53000000000003,7.027894736842107,35.139473684210536,0.0,6
+replication,GA-Food,Vegan,1,lower,Proteína,Protein,58.4,5,4,1,3.8254000000000006,6.550342465753426,32.75171232876713,0.0,7
+replication,GA-Food,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,1,2.0984000000000007,4.726126126126128,23.63063063063064,0.0,8
+replication,GA-Food,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,4.390199999999993,1.951199999999997,7.451111111111105,0.0,9
+replication,GA-Food,Vegan,1,lower,Magnésio,Magnesium,310.0,5,5,1,3.223599999999999,1.039870967741935,5.1993548387096755,0.0,10
+replication,GA-Food,Vegan,1,lower,Niacina,Niacin,14.0,5,0,1,0.03520000000000003,0.25142857142857167,1.2571428571428582,0.0,11
+replication,GA-Food,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,1,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,1,upper,Sódio,Sodium,2000.0,5,1,2,254.17309999999998,12.708654999999998,51.96779999999999,0.0,1
+replication,GA-Food,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,2,9.101999999999999,11.699228791773777,44.11568123393317,0.0,2
+replication,GA-Food,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,19.50079999999998,6.000246153846148,22.895384615384586,0.0,3
+replication,GA-Food,Vegan,1,upper,Energia,Energy,2100.0,5,5,2,60.86999999999989,2.8985714285714232,7.678571428571429,0.0,4
+replication,GA-Food,Vegan,1,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Vitamina D,Vitamin D,15.0,5,5,5,8.132000000000001,54.213333333333345,100.0,54.213333333333345,1
+replication,GA-Food,Vegan,2,lower,Vitamina B12,Vitamin B12,2.4,5,3,2,0.72,30.0,100.0,0.0,2
+replication,GA-Food,Vegan,2,lower,Niacina,Niacin,14.0,5,0,1,1.7368999999999999,12.406428571428572,62.03214285714286,0.0,3
+replication,GA-Food,Vegan,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,78.833,11.261857142857144,56.309285714285714,0.0,4
+replication,GA-Food,Vegan,2,lower,Cálcio,Calcium,1000.0,5,4,3,94.12140000000002,9.412140000000003,21.232799999999994,0.0,5
+replication,GA-Food,Vegan,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,1.1284000000000005,7.5226666666666695,22.133333333333333,0.0,6
+replication,GA-Food,Vegan,2,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.0658,5.061538461538461,25.307692307692307,0.0,7
+replication,GA-Food,Vegan,2,lower,Proteína,Protein,58.4,5,5,2,2.9263999999999997,5.0109589041095886,17.71061643835616,0.0,8
+replication,GA-Food,Vegan,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,5.550799999999998,2.4670222222222216,12.335111111111107,0.0,9
+replication,GA-Food,Vegan,2,lower,Energia,Energy,1900.0,5,5,3,34.959999999999994,1.8399999999999999,5.971052631578949,0.0,10
+replication,GA-Food,Vegan,2,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,2,upper,Lipídios,Lipids,77.8,5,5,2,5.351600000000005,6.878663239074557,29.183804627249376,0.0,1
+replication,GA-Food,Vegan,2,upper,Sódio,Sodium,2000.0,5,0,3,129.93209999999993,6.496604999999997,19.886475000000022,0.0,2
+replication,GA-Food,Vegan,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,10.61339999999999,3.2656615384615355,16.32830769230768,0.0,3
+replication,GA-Food,Vegan,2,upper,Energia,Energy,2100.0,5,5,1,14.139999999999963,0.6733333333333316,3.366666666666658,0.0,4
+replication,GA-Food,Vegan,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.8,58.66666666666667,81.33333333333333,58.66666666666667,1
+replication,GA-Food,Vegan,3,lower,Cálcio,Calcium,1000.0,5,3,4,119.96859999999997,11.996859999999996,33.252199999999995,11.421359999999993,2
+replication,GA-Food,Vegan,3,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.24,10.0,50.0,0.0,3
+replication,GA-Food,Vegan,3,lower,Niacina,Niacin,14.0,5,0,1,1.0488,7.491428571428571,37.457142857142856,0.0,4
+replication,GA-Food,Vegan,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,0.9236000000000001,6.157333333333335,13.959999999999997,0.0,5
+replication,GA-Food,Vegan,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,33.33,4.761428571428572,23.807142857142853,0.0,6
+replication,GA-Food,Vegan,3,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.04280000000000004,3.890909090909094,19.45454545454547,0.0,7
+replication,GA-Food,Vegan,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,upper,Lipídios,Lipids,77.8,5,5,2,4.507200000000003,5.793316195372754,21.17609254498716,0.0,1
+replication,GA-Food,Vegan,3,upper,Sódio,Sodium,2000.0,5,0,2,91.51530000000002,4.575765000000001,15.091374999999992,0.0,2
+replication,GA-Food,Vegan,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,8.467800000000011,2.6054769230769264,13.027384615384632,0.0,3
+replication,GA-Food,Vegan,3,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,3,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Vitamina D,Vitamin D,15.0,5,4,5,8.816,58.77333333333333,81.13333333333334,58.77333333333333,1
+replication,GA-Food,Vegan,4,lower,Vitamina B12,Vitamin B12,2.4,5,3,2,0.46319999999999995,19.299999999999997,50.0,0.0,2
+replication,GA-Food,Vegan,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,1.6659,11.106,27.28666666666667,0.0,3
+replication,GA-Food,Vegan,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,69.61199999999997,9.944571428571425,27.97671428571428,0.0,4
+replication,GA-Food,Vegan,4,lower,Niacina,Niacin,14.0,5,0,1,1.2963,9.259285714285713,46.29642857142857,0.0,5
+replication,GA-Food,Vegan,4,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.07390000000000004,6.7181818181818205,33.5909090909091,0.0,6
+replication,GA-Food,Vegan,4,lower,Cálcio,Calcium,1000.0,5,5,3,50.97340000000008,5.097340000000008,9.540200000000015,2.5876800000000117,7
+replication,GA-Food,Vegan,4,lower,Energia,Energy,1900.0,5,5,3,66.87000000000012,3.5194736842105327,10.181578947368436,0.0,8
+replication,GA-Food,Vegan,4,lower,Proteína,Protein,58.4,5,5,2,0.8851999999999975,1.5157534246575302,4.003424657534236,0.0,9
+replication,GA-Food,Vegan,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,4,upper,Sódio,Sodium,2000.0,5,1,3,97.2286,4.86143,22.58577499999999,0.0,1
+replication,GA-Food,Vegan,4,upper,Lipídios,Lipids,77.8,5,5,2,2.8480000000000047,3.660668380462731,12.902313624678678,0.0,2
+replication,GA-Food,Vegan,4,upper,Energia,Energy,2100.0,5,5,2,68.51999999999998,3.262857142857142,11.43095238095239,0.0,3
+replication,GA-Food,Vegan,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,5.171199999999999,1.5911384615384612,7.955692307692306,0.0,4
+replication,GA-Food,Vegan,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,lower,Vitamina D,Vitamin D,15.0,5,3,4,9.07,60.46666666666667,100.0,58.06666666666668,1
+replication,GA-Food,Vegan,5,lower,Vitamina B12,Vitamin B12,2.4,5,5,2,0.7145999999999999,29.775,98.875,0.0,2
+replication,GA-Food,Vegan,5,lower,Niacina,Niacin,14.0,5,0,1,1.6994799999999999,12.139142857142856,60.69571428571428,0.0,3
+replication,GA-Food,Vegan,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,70.5656,10.0808,50.404,0.0,4
+replication,GA-Food,Vegan,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.1473200000000001,7.6488000000000005,34.326666666666675,0.0,5
+replication,GA-Food,Vegan,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.08886000000000002,6.835384615384617,34.17692307692309,0.0,6
+replication,GA-Food,Vegan,5,lower,Cálcio,Calcium,1000.0,5,4,2,62.96460000000002,6.2964600000000015,16.32300000000001,0.0,7
+replication,GA-Food,Vegan,5,lower,Proteína,Protein,58.4,5,5,2,2.5358000000000005,4.3421232876712335,10.96575342465754,0.0,8
+replication,GA-Food,Vegan,5,lower,Energia,Energy,1900.0,5,5,2,59.70000000000009,3.1421052631578994,9.15000000000002,0.0,9
+replication,GA-Food,Vegan,5,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.01823999999999999,1.658181818181817,8.290909090909084,0.0,10
+replication,GA-Food,Vegan,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,0.8312000000000068,0.36942222222222526,1.8471111111111265,0.0,11
+replication,GA-Food,Vegan,5,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,5,upper,Sódio,Sodium,2000.0,5,0,3,253.1138,12.65569,36.5567,0.0,1
+replication,GA-Food,Vegan,5,upper,Lipídios,Lipids,77.8,5,5,2,4.554519999999999,5.854138817480719,26.983033419023123,0.0,2
+replication,GA-Food,Vegan,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,17.170000000000005,5.283076923076925,15.143384615384617,0.0,3
+replication,GA-Food,Vegan,5,upper,Energia,Energy,2100.0,5,5,1,44.78199999999997,2.132476190476189,10.662380952380946,0.0,4
+replication,GA-Food,Vegan,5,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Vitamina D,Vitamin D,15.0,5,1,5,8.279200000000001,55.19466666666667,100.0,55.19466666666667,1
+replication,GA-Food,Vegan,6,lower,Vitamina B12,Vitamin B12,2.4,5,3,1,0.47459999999999997,19.775,98.875,0.0,2
+replication,GA-Food,Vegan,6,lower,Cálcio,Calcium,1000.0,5,2,4,108.37960000000005,10.837960000000004,19.712,8.743040000000008,3
+replication,GA-Food,Vegan,6,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.07369999999999999,6.699999999999998,33.49999999999999,0.0,4
+replication,GA-Food,Vegan,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.06100000000000001,4.692307692307693,23.461538461538463,0.0,5
+replication,GA-Food,Vegan,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,1,0.5045000000000002,3.3633333333333346,16.816666666666674,0.0,6
+replication,GA-Food,Vegan,6,lower,Proteína,Protein,58.4,5,5,1,1.5912999999999997,2.724828767123287,13.624143835616437,0.0,7
+replication,GA-Food,Vegan,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,4.718000000000006,0.6740000000000009,3.3700000000000045,0.0,8
+replication,GA-Food,Vegan,6,lower,Energia,Energy,1900.0,5,5,1,8.489999999999963,0.44684210526315593,2.23421052631578,0.0,9
+replication,GA-Food,Vegan,6,lower,Lipídios,Lipids,44.4,5,5,1,0.07450000000000045,0.16779279279279383,0.8389639639639691,0.0,10
+replication,GA-Food,Vegan,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,upper,Sódio,Sodium,2000.0,5,0,2,152.488,7.6244,24.79860000000001,0.7532800000000066,1
+replication,GA-Food,Vegan,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,6.849000000000001,2.107384615384616,10.536923076923078,0.0,2
+replication,GA-Food,Vegan,6,upper,Lipídios,Lipids,77.8,5,5,2,0.24540000000000362,0.31542416452442623,1.137532133676099,0.0,3
+replication,GA-Food,Vegan,6,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,6,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Vitamina D,Vitamin D,15.0,5,3,5,10.5,70.0,81.33333333333333,70.0,1
+replication,GA-Food,Vegan,7,lower,Cálcio,Calcium,1000.0,5,5,4,253.731,25.373099999999997,49.256299999999996,20.58077999999999,2
+replication,GA-Food,Vegan,7,lower,Vitamina B12,Vitamin B12,2.4,5,1,2,0.48,20.0,50.0,20.0,3
+replication,GA-Food,Vegan,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,82.27940000000001,11.7542,58.77100000000001,0.0,4
+replication,GA-Food,Vegan,7,lower,Proteína,Protein,58.4,5,4,2,2.282799999999999,3.9089041095890398,14.498287671232873,0.0,5
+replication,GA-Food,Vegan,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,5.358199999999999,2.381422222222222,11.907111111111108,0.0,6
+replication,GA-Food,Vegan,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,1,0.3519999999999996,2.346666666666664,11.73333333333332,0.0,7
+replication,GA-Food,Vegan,7,lower,Energia,Energy,1900.0,5,5,1,41.98999999999997,2.209999999999998,11.04999999999999,0.0,8
+replication,GA-Food,Vegan,7,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,7,upper,Sódio,Sodium,2000.0,5,3,2,291.47310000000004,14.573655000000002,51.95409999999999,7.472254999999995,1
+replication,GA-Food,Vegan,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,3,40.964800000000004,12.604553846153848,34.12676923076922,0.3201230769230698,2
+replication,GA-Food,Vegan,7,upper,Lipídios,Lipids,77.8,5,5,1,5.782400000000001,7.432390745501287,37.161953727506436,0.0,3
+replication,GA-Food,Vegan,7,upper,Energia,Energy,2100.0,5,5,2,73.31000000000003,3.490952380952382,15.347619047619057,0.0,4
+replication,GA-Food,Vegan,7,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.815000000000001,58.76666666666667,81.33333333333333,58.76666666666667,1
+replication,GA-Food,Vegan,8,lower,Vitamina B12,Vitamin B12,2.4,5,2,2,0.48,20.0,50.0,0.0,2
+replication,GA-Food,Vegan,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,2.1306,14.203999999999999,28.803333333333327,0.0,3
+replication,GA-Food,Vegan,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,91.1736,13.024799999999999,49.023285714285706,0.0,4
+replication,GA-Food,Vegan,8,lower,Cálcio,Calcium,1000.0,5,3,3,89.32200000000003,8.932200000000002,26.001000000000012,4.847680000000002,5
+replication,GA-Food,Vegan,8,lower,Proteína,Protein,58.4,5,5,1,2.193600000000001,3.7561643835616456,18.780821917808225,0.0,6
+replication,GA-Food,Vegan,8,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.03440000000000003,3.127272727272729,15.636363636363651,0.0,7
+replication,GA-Food,Vegan,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,3.848200000000003,1.7103111111111124,8.551555555555561,0.0,8
+replication,GA-Food,Vegan,8,lower,Niacina,Niacin,14.0,5,0,1,0.14470000000000027,1.0335714285714306,5.1678571428571525,0.0,9
+replication,GA-Food,Vegan,8,lower,Energia,Energy,1900.0,5,5,2,6.430000000000018,0.3384210526315799,0.9052631578947392,0.0,10
+replication,GA-Food,Vegan,8,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,8,upper,Sódio,Sodium,2000.0,5,2,2,252.17479999999995,12.608739999999997,40.2385,0.0,1
+replication,GA-Food,Vegan,8,upper,Lipídios,Lipids,77.8,5,5,1,5.724599999999998,7.358097686375319,36.7904884318766,0.0,2
+replication,GA-Food,Vegan,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,6.3980000000000015,1.968615384615385,9.843076923076925,0.0,3
+replication,GA-Food,Vegan,8,upper,Energia,Energy,2100.0,5,5,1,10.310000000000036,0.4909523809523827,2.4547619047619134,0.0,4
+replication,GA-Food,Vegan,8,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Vitamina D,Vitamin D,15.0,5,4,5,8.26,55.06666666666667,81.13333333333334,55.06666666666667,1
+replication,GA-Food,Vegan,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,111.618,15.94542857142857,59.45285714285714,0.0,2
+replication,GA-Food,Vegan,9,lower,Cálcio,Calcium,1000.0,5,3,3,123.80840000000008,12.380840000000008,25.795200000000012,6.612000000000012,3
+replication,GA-Food,Vegan,9,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.24,10.0,50.0,0.0,4
+replication,GA-Food,Vegan,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.1746000000000005,7.83066666666667,27.573333333333338,0.0,5
+replication,GA-Food,Vegan,9,lower,Energia,Energy,1900.0,5,5,2,56.26000000000008,2.961052631578952,10.64210526315791,0.0,6
+replication,GA-Food,Vegan,9,lower,Proteína,Protein,58.4,5,5,1,0.4088000000000022,0.7000000000000038,3.500000000000019,0.0,7
+replication,GA-Food,Vegan,9,lower,Niacina,Niacin,14.0,5,0,1,0.036299999999999596,0.2592857142857114,1.296428571428557,0.0,8
+replication,GA-Food,Vegan,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Vitamina B6,Vitamin B6,1.3,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,9,upper,Sódio,Sodium,2000.0,5,2,3,126.22439999999997,6.311219999999999,22.935424999999988,0.43347499999999856,1
+replication,GA-Food,Vegan,9,upper,Lipídios,Lipids,77.8,5,5,3,3.4943000000000013,4.4913881748071995,15.89845758354756,0.0,2
+replication,GA-Food,Vegan,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,6.879600000000005,2.1168000000000013,10.584000000000007,0.0,3
+replication,GA-Food,Vegan,9,upper,Energia,Energy,2100.0,5,5,2,26.71999999999998,1.2723809523809515,4.197619047619052,0.0,4
+replication,GA-Food,Vegan,9,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.142000000000001,54.28000000000001,81.33333333333333,54.28000000000001,1
+replication,GA-Food,Vegan,10,lower,Vitamina B12,Vitamin B12,2.4,5,5,2,0.4405,18.354166666666668,49.0625,0.0,2
+replication,GA-Food,Vegan,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,71.85,10.264285714285712,51.32142857142857,0.0,3
+replication,GA-Food,Vegan,10,lower,Proteína,Protein,58.4,5,4,3,5.012099999999995,8.582363013698622,20.37671232876711,0.0,4
+replication,GA-Food,Vegan,10,lower,Cálcio,Calcium,1000.0,5,3,2,76.03479999999999,7.6034799999999985,23.60690000000001,0.5446399999999926,5
+replication,GA-Food,Vegan,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,0.8797999999999998,5.865333333333331,21.91999999999999,0.0,6
+replication,GA-Food,Vegan,10,lower,Energia,Energy,1900.0,5,5,2,52.38000000000007,2.756842105263161,8.984210526315792,0.0,7
+replication,GA-Food,Vegan,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,1.1013999999999953,0.489511111111109,2.447555555555545,0.0,8
+replication,GA-Food,Vegan,10,lower,Lipídios,Lipids,44.4,5,5,1,0.16739999999999783,0.3770270270270221,1.8851351351351107,0.0,9
+replication,GA-Food,Vegan,10,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,upper,Sódio,Sodium,2000.0,5,0,2,157.61880000000002,7.880940000000002,21.39490000000001,0.0,1
+replication,GA-Food,Vegan,10,upper,Lipídios,Lipids,77.8,5,5,4,4.133200000000005,5.3125964010282845,13.138817480719824,0.0,2
+replication,GA-Food,Vegan,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,3.8243999999999914,1.1767384615384588,5.883692307692295,0.0,3
+replication,GA-Food,Vegan,10,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegan,10,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,3,4,2.125220000000001,14.16813333333334,40.79333333333333,8.79480000000001,1
+replication,GA-Food,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,1.0358000000000005,6.905333333333337,18.100000000000023,0.11066666666666929,2
+replication,GA-Food,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,3,43.592000000000006,2.2943157894736848,9.302631578947368,1.795894736842097,3
+replication,GA-Food,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,1,0.9629999999999995,2.168918918918918,10.84459459459459,0.0,4
+replication,GA-Food,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,1,2,172.8424,8.642119999999998,31.819999999999983,0.0,1
+replication,GA-Food,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,5.106399999999996,1.5711999999999988,7.855999999999994,0.0,2
+replication,GA-Food,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Vitamina D,Vitamin D,15.0,5,3,5,5.3876,35.91733333333333,58.333333333333336,35.91733333333334,1
+replication,GA-Food,Vegetarian,2,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.2258,17.369230769230768,86.84615384615385,0.0,2
+replication,GA-Food,Vegetarian,2,lower,Niacina,Niacin,14.0,5,0,1,1.5078,10.77,53.85000000000001,0.0,3
+replication,GA-Food,Vegetarian,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,1.2975999999999999,8.650666666666666,37.419999999999995,0.0,4
+replication,GA-Food,Vegetarian,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,17.5856,7.815822222222222,39.07911111111111,0.0,5
+replication,GA-Food,Vegetarian,2,lower,Tiamina,Thiamin,1.1,5,0,1,0.07120000000000001,6.4727272727272736,32.36363636363637,0.0,6
+replication,GA-Food,Vegetarian,2,lower,Cálcio,Calcium,1000.0,5,3,1,39.82799999999995,3.9827999999999952,19.913999999999973,0.0,7
+replication,GA-Food,Vegetarian,2,lower,Energia,Energy,1900.0,5,5,2,30.270000000000028,1.5931578947368434,7.547368421052636,0.0,8
+replication,GA-Food,Vegetarian,2,lower,Magnésio,Magnesium,310.0,5,5,1,2.804000000000008,0.9045161290322605,4.522580645161303,0.0,9
+replication,GA-Food,Vegetarian,2,lower,Fibra alimentar,Fiber,25.0,5,5,1,0.18719999999999998,0.7487999999999999,3.7439999999999998,0.0,10
+replication,GA-Food,Vegetarian,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,upper,Lipídios,Lipids,77.8,5,5,1,9.807799999999997,12.606426735218506,63.03213367609253,0.0,1
+replication,GA-Food,Vegetarian,2,upper,Sódio,Sodium,2000.0,5,0,3,190.69219999999987,9.534609999999994,31.277900000000002,0.21508999999999787,2
+replication,GA-Food,Vegetarian,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,3.94380000000001,1.2134769230769262,5.992923076923087,0.0,3
+replication,GA-Food,Vegetarian,2,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Vitamina D,Vitamin D,15.0,5,5,5,2.7620000000000005,18.413333333333338,36.5,18.413333333333338,1
+replication,GA-Food,Vegetarian,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,2,2.1437800000000005,14.29186666666667,48.83333333333333,0.0,2
+replication,GA-Food,Vegetarian,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.1264,9.723076923076924,48.61538461538461,0.0,3
+replication,GA-Food,Vegetarian,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,55.163799999999995,7.880542857142856,24.086428571428556,0.0,4
+replication,GA-Food,Vegetarian,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,10.5656,4.695822222222222,13.268444444444452,0.0,5
+replication,GA-Food,Vegetarian,3,lower,Energia,Energy,1900.0,5,5,3,26.98600000000001,1.4203157894736849,3.5894736842105286,0.0,6
+replication,GA-Food,Vegetarian,3,lower,Tiamina,Thiamin,1.1,5,2,1,0.002200000000000024,0.20000000000000215,1.0000000000000109,0.0,7
+replication,GA-Food,Vegetarian,3,lower,Cálcio,Calcium,1000.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,upper,Sódio,Sodium,2000.0,5,2,2,193.40019999999996,9.670009999999998,40.0837,0.0,1
+replication,GA-Food,Vegetarian,3,upper,Lipídios,Lipids,77.8,5,5,2,5.651000000000005,7.263496143958875,26.934447300771225,0.0,2
+replication,GA-Food,Vegetarian,3,upper,Energia,Energy,2100.0,5,5,1,7.680000000000018,0.3657142857142866,1.828571428571433,0.0,3
+replication,GA-Food,Vegetarian,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,3,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,4,2.7436999999999996,18.29133333333333,44.79999999999999,0.0,1
+replication,GA-Food,Vegetarian,4,lower,Vitamina D,Vitamin D,15.0,5,5,5,2.0754200000000003,13.836133333333335,28.780000000000005,13.836133333333342,2
+replication,GA-Food,Vegetarian,4,lower,Fibra alimentar,Fiber,25.0,5,4,2,2.7603,11.041199999999998,33.15599999999999,0.0,3
+replication,GA-Food,Vegetarian,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,16.109280000000002,7.159680000000001,21.935111111111116,0.5256355555555577,4
+replication,GA-Food,Vegetarian,4,lower,Cálcio,Calcium,1000.0,5,3,1,65.24399999999999,6.524399999999999,32.62199999999999,0.0,5
+replication,GA-Food,Vegetarian,4,lower,Vitamina C,Vitamin C,75.0,5,0,2,3.3659799999999978,4.48797333333333,19.41733333333333,0.0,6
+replication,GA-Food,Vegetarian,4,lower,Energia,Energy,1900.0,5,5,3,69.7520000000001,3.6711578947368473,9.542105263157904,3.024315789473684,7
+replication,GA-Food,Vegetarian,4,lower,Magnésio,Magnesium,310.0,5,5,1,6.7196000000000025,2.167612903225807,10.838064516129036,0.0,8
+replication,GA-Food,Vegetarian,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.01799999999999997,1.3846153846153824,6.923076923076912,0.0,9
+replication,GA-Food,Vegetarian,4,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,upper,Sódio,Sodium,2000.0,5,0,2,213.4576,10.672880000000001,51.78099999999999,4.557159999999999,1
+replication,GA-Food,Vegetarian,4,upper,Lipídios,Lipids,77.8,5,5,2,4.102880000000002,5.273624678663242,13.548843187660683,0.0,2
+replication,GA-Food,Vegetarian,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,lower,Vitamina D,Vitamin D,15.0,5,4,5,3.358700000000001,22.391333333333343,40.666666666666664,22.39133333333334,1
+replication,GA-Food,Vegetarian,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.20260000000000006,15.584615384615388,66.38461538461539,0.0,2
+replication,GA-Food,Vegetarian,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,2.1484,14.322666666666667,32.20666666666666,0.0,3
+replication,GA-Food,Vegetarian,5,lower,Fibra alimentar,Fiber,25.0,5,5,1,2.2526,9.0104,45.052,0.0,4
+replication,GA-Food,Vegetarian,5,lower,Niacina,Niacin,14.0,5,0,1,1.2510000000000001,8.935714285714287,44.67857142857144,0.0,5
+replication,GA-Food,Vegetarian,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,52.688,7.526857142857143,37.63428571428572,0.0,6
+replication,GA-Food,Vegetarian,5,lower,Magnésio,Magnesium,310.0,5,5,2,20.9274,6.750774193548386,26.955483870967743,0.0,7
+replication,GA-Food,Vegetarian,5,lower,Proteína,Protein,58.4,5,5,1,2.6054000000000004,4.461301369863014,22.30650684931507,0.0,8
+replication,GA-Food,Vegetarian,5,lower,Energia,Energy,1900.0,5,5,2,80.16999999999993,4.219473684210523,18.813157894736836,0.05210526315789522,9
+replication,GA-Food,Vegetarian,5,lower,Tiamina,Thiamin,1.1,5,1,1,0.02939999999999998,2.672727272727271,13.363636363636354,0.0,10
+replication,GA-Food,Vegetarian,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,4.992399999999998,2.2188444444444437,6.059111111111103,0.0,11
+replication,GA-Food,Vegetarian,5,lower,Lipídios,Lipids,44.4,5,5,1,0.2944000000000003,0.6630630630630636,3.3153153153153183,0.0,12
+replication,GA-Food,Vegetarian,5,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,upper,Lipídios,Lipids,77.8,5,5,2,4.700600000000003,6.041902313624683,26.74935732647816,0.0,1
+replication,GA-Food,Vegetarian,5,upper,Sódio,Sodium,2000.0,5,1,3,110.54419999999996,5.527209999999998,18.171749999999996,0.0,2
+replication,GA-Food,Vegetarian,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,2.0830000000000153,0.6409230769230816,3.2046153846154084,0.0,3
+replication,GA-Food,Vegetarian,5,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,5,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Vitamina D,Vitamin D,15.0,5,5,4,3.86942,25.796133333333334,51.99333333333334,22.265466666666665,1
+replication,GA-Food,Vegetarian,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.2517,19.36153846153846,71.23076923076924,0.0,2
+replication,GA-Food,Vegetarian,6,lower,Fibra alimentar,Fiber,25.0,5,4,2,2.460600000000001,9.842400000000003,39.536,0.0,3
+replication,GA-Food,Vegetarian,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,1.2063999999999997,8.042666666666666,36.186666666666646,0.0,4
+replication,GA-Food,Vegetarian,6,lower,Niacina,Niacin,14.0,5,0,1,0.8928,6.377142857142857,31.88571428571429,0.0,5
+replication,GA-Food,Vegetarian,6,lower,Tiamina,Thiamin,1.1,5,0,1,0.06290000000000004,5.718181818181821,28.59090909090911,0.0,6
+replication,GA-Food,Vegetarian,6,lower,Magnésio,Magnesium,310.0,5,5,2,17.469799999999992,5.635419354838707,26.089032258064517,0.0,7
+replication,GA-Food,Vegetarian,6,lower,Cálcio,Calcium,1000.0,5,5,1,18.167600000000014,1.8167600000000013,9.083800000000009,0.0,8
+replication,GA-Food,Vegetarian,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,0.6567999999999927,0.29191111111110785,1.4595555555555393,0.0,9
+replication,GA-Food,Vegetarian,6,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,upper,Sódio,Sodium,2000.0,5,0,2,107.70359999999974,5.385179999999987,16.695999999999955,0.0,1
+replication,GA-Food,Vegetarian,6,upper,Lipídios,Lipids,77.8,5,5,3,4.123080000000002,5.2995886889460175,10.961953727506414,0.0,2
+replication,GA-Food,Vegetarian,6,upper,Energia,Energy,2100.0,5,5,1,44.1,2.1,10.5,0.0,3
+replication,GA-Food,Vegetarian,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,6,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Vitamina D,Vitamin D,15.0,5,4,4,2.8566,19.043999999999997,33.279999999999994,18.57066666666667,1
+replication,GA-Food,Vegetarian,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,1.944200000000001,12.96133333333334,34.863333333333344,0.0,2
+replication,GA-Food,Vegetarian,7,lower,Niacina,Niacin,14.0,5,0,1,0.5742,4.101428571428571,20.50714285714286,0.0,3
+replication,GA-Food,Vegetarian,7,lower,Energia,Energy,1900.0,5,5,2,62.91999999999998,3.31157894736842,14.163157894736838,0.0,4
+replication,GA-Food,Vegetarian,7,lower,Fibra alimentar,Fiber,25.0,5,5,1,0.7734000000000009,3.0936000000000035,15.468000000000018,0.0,5
+replication,GA-Food,Vegetarian,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,4.629000000000002,2.057333333333334,7.525777777777774,0.0,6
+replication,GA-Food,Vegetarian,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.012599999999999945,0.9692307692307649,4.8461538461538245,0.0,7
+replication,GA-Food,Vegetarian,7,lower,Cálcio,Calcium,1000.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Vitamina B12,Vitamin B12,2.4,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,upper,Lipídios,Lipids,77.8,5,5,2,8.4278,10.832647814910025,28.447300771208237,0.0,1
+replication,GA-Food,Vegetarian,7,upper,Sódio,Sodium,2000.0,5,0,1,73.36940000000004,3.668470000000002,18.34235000000001,0.0,2
+replication,GA-Food,Vegetarian,7,upper,Energia,Energy,2100.0,5,5,1,16.519999999999982,0.7866666666666658,3.933333333333329,0.0,3
+replication,GA-Food,Vegetarian,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,7,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Vitamina D,Vitamin D,15.0,5,4,4,2.7264000000000004,18.176000000000002,41.3,13.00400000000001,1
+replication,GA-Food,Vegetarian,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,1.4224000000000008,9.48266666666667,25.060000000000013,0.0,2
+replication,GA-Food,Vegetarian,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,25.573800000000006,3.653400000000001,18.267000000000003,0.0,3
+replication,GA-Food,Vegetarian,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,1.6858000000000004,0.7492444444444446,3.7462222222222232,0.0,4
+replication,GA-Food,Vegetarian,8,lower,Energia,Energy,1900.0,5,5,1,1.85,0.09736842105263158,0.4868421052631579,0.0,5
+replication,GA-Food,Vegetarian,8,lower,Cálcio,Calcium,1000.0,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,8,upper,Sódio,Sodium,2000.0,5,0,3,120.51969999999983,6.0259849999999915,18.90644999999997,0.0,1
+replication,GA-Food,Vegetarian,8,upper,Lipídios,Lipids,77.8,5,5,2,3.776800000000006,4.854498714652964,14.217223650385632,0.0,2
+replication,GA-Food,Vegetarian,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,1.3259999999999992,0.4079999999999997,2.0399999999999987,0.0,3
+replication,GA-Food,Vegetarian,8,upper,Energia,Energy,2100.0,5,5,2,5.539999999999964,0.26380952380952205,0.6666666666666666,0.0,4
+replication,GA-Food,Vegetarian,8,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Vitamina D,Vitamin D,15.0,5,4,2,2.5074,16.716,47.54666666666666,10.689333333333337,1
+replication,GA-Food,Vegetarian,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,2,2.1774,14.516,41.873333333333335,0.0,2
+replication,GA-Food,Vegetarian,9,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.1478,11.369230769230768,56.84615384615385,0.0,3
+replication,GA-Food,Vegetarian,9,lower,Magnésio,Magnesium,310.0,5,5,1,15.382000000000005,4.9619354838709695,24.80967741935485,0.0,4
+replication,GA-Food,Vegetarian,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,7.445200000000005,3.30897777777778,8.946222222222218,0.0,5
+replication,GA-Food,Vegetarian,9,lower,Fibra alimentar,Fiber,25.0,5,5,1,0.806199999999999,3.224799999999996,16.12399999999998,0.0,6
+replication,GA-Food,Vegetarian,9,lower,Tiamina,Thiamin,1.1,5,0,1,0.03180000000000001,2.8909090909090915,14.454545454545455,0.0,7
+replication,GA-Food,Vegetarian,9,lower,Energia,Energy,1900.0,5,5,2,44.710000000000036,2.353157894736844,9.394736842105274,1.1689473684210545,8
+replication,GA-Food,Vegetarian,9,lower,Cálcio,Calcium,1000.0,5,2,1,22.85399999999995,2.285399999999995,11.426999999999975,0.0,9
+replication,GA-Food,Vegetarian,9,lower,Niacina,Niacin,14.0,5,0,1,0.23740000000000022,1.6957142857142873,8.478571428571437,0.0,10
+replication,GA-Food,Vegetarian,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,upper,Sódio,Sodium,2000.0,5,0,2,68.47699999999995,3.423849999999997,12.852749999999993,0.0,1
+replication,GA-Food,Vegetarian,9,upper,Lipídios,Lipids,77.8,5,5,1,0.6605999999999994,0.8491002570694081,4.24550128534704,0.0,2
+replication,GA-Food,Vegetarian,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,9,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,lower,Vitamina D,Vitamin D,15.0,5,5,4,5.689,37.92666666666666,69.74666666666667,29.800133333333335,1
+replication,GA-Food,Vegetarian,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.42800000000000005,32.92307692307693,65.15384615384616,0.0,2
+replication,GA-Food,Vegetarian,10,lower,Niacina,Niacin,14.0,5,0,2,2.3528,16.805714285714284,66.36428571428571,0.0,3
+replication,GA-Food,Vegetarian,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,1.4635600000000004,9.75706666666667,30.606666666666676,0.0,4
+replication,GA-Food,Vegetarian,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,14.4692,6.430755555555556,22.118222222222233,0.0,5
+replication,GA-Food,Vegetarian,10,lower,Vitamina C,Vitamin C,75.0,5,0,1,4.229800000000002,5.639733333333336,28.19866666666668,0.0,6
+replication,GA-Food,Vegetarian,10,lower,Fibra alimentar,Fiber,25.0,5,5,1,1.1423999999999992,4.569599999999997,22.847999999999985,0.0,7
+replication,GA-Food,Vegetarian,10,lower,Energia,Energy,1900.0,5,5,3,76.22400000000007,4.011789473684215,15.180000000000003,0.0,8
+replication,GA-Food,Vegetarian,10,lower,Magnésio,Magnesium,310.0,5,5,1,11.016000000000002,3.553548387096775,17.767741935483873,0.0,9
+replication,GA-Food,Vegetarian,10,lower,Tiamina,Thiamin,1.1,5,0,2,0.03652000000000002,3.3200000000000016,8.327272727272739,0.0,10
+replication,GA-Food,Vegetarian,10,lower,Cálcio,Calcium,1000.0,5,3,1,9.048599999999988,0.9048599999999988,4.524299999999994,0.0,11
+replication,GA-Food,Vegetarian,10,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,upper,Sódio,Sodium,2000.0,5,1,1,196.57610000000005,9.828805000000003,49.144025000000006,0.0,1
+replication,GA-Food,Vegetarian,10,upper,Lipídios,Lipids,77.8,5,5,2,2.088680000000005,2.6846786632390813,12.89203084832907,0.0,2
+replication,GA-Food,Vegetarian,10,upper,Energia,Energy,2100.0,5,5,1,45.45799999999999,2.1646666666666663,10.823333333333332,0.0,3
+replication,GA-Food,Vegetarian,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Food,Vegetarian,10,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,4,3,7.4323999999999995,49.54933333333333,86.56,2.546666666666676,1
+replication,GA-Meal,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.1982,15.246153846153845,73.07692307692308,1.0307692307692198,2
+replication,GA-Meal,Regular,1,lower,Niacina,Niacin,14.0,5,0,1,1.9810000000000003,14.150000000000002,70.75000000000001,0.0,3
+replication,GA-Meal,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,1.8049999999999997,12.033333333333331,42.32000000000001,0.173333333333332,4
+replication,GA-Meal,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,77.344,11.049142857142856,55.245714285714286,0.0,5
+replication,GA-Meal,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,2,2.5796,10.318400000000002,44.992,0.0,6
+replication,GA-Meal,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,4,1,0.24219999999999997,10.091666666666667,50.45833333333333,0.0,7
+replication,GA-Meal,Regular,1,lower,Lipídios,Lipids,44.4,5,5,2,3.915399999999999,8.818468468468467,29.231981981981974,0.0,8
+replication,GA-Meal,Regular,1,lower,Proteína,Protein,58.4,5,5,1,4.586200000000001,7.853082191780823,39.26541095890412,0.0,9
+replication,GA-Meal,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.05899999999999998,5.3636363636363615,26.81818181818181,0.0,10
+replication,GA-Meal,Regular,1,lower,Cálcio,Calcium,1000.0,5,3,3,45.44560000000001,4.5445600000000015,14.025500000000012,0.0,11
+replication,GA-Meal,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,8.665999999999997,3.8515555555555543,19.25777777777777,0.0,12
+replication,GA-Meal,Regular,1,lower,Energia,Energy,1900.0,5,5,2,64.02000000000002,3.369473684210528,12.85263157894737,0.0,13
+replication,GA-Meal,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,1,upper,Sódio,Sodium,2000.0,5,1,2,442.628,22.1314,67.4605,3.400430000000006,1
+replication,GA-Meal,Regular,1,upper,Lipídios,Lipids,77.8,5,5,2,8.434000000000001,10.840616966580978,31.804627249357328,0.0,2
+replication,GA-Meal,Regular,1,upper,Energia,Energy,2100.0,5,5,2,32.16000000000004,1.5314285714285734,6.785714285714286,0.0,3
+replication,GA-Meal,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Vitamina D,Vitamin D,15.0,5,5,3,4.6008,30.671999999999993,71.92666666666666,10.724000000000007,1
+replication,GA-Meal,Regular,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,27.771599999999996,12.342933333333331,32.956444444444436,1.9874666666666674,2
+replication,GA-Meal,Regular,2,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.1242,9.553846153846154,37.230769230769226,0.0,3
+replication,GA-Meal,Regular,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,48.25940000000001,6.8942000000000005,18.111428571428565,0.0,4
+replication,GA-Meal,Regular,2,lower,Fibra alimentar,Fiber,25.0,5,4,1,1.4985999999999997,5.994399999999998,29.971999999999994,0.0,5
+replication,GA-Meal,Regular,2,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.057399999999999986,5.218181818181816,10.999999999999998,0.0,6
+replication,GA-Meal,Regular,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,0.6194000000000003,4.129333333333335,18.460000000000015,0.0,7
+replication,GA-Meal,Regular,2,lower,Tiamina,Thiamin,1.1,5,0,1,0.0316,2.8727272727272726,14.363636363636365,0.0,8
+replication,GA-Meal,Regular,2,lower,Energia,Energy,1900.0,5,5,1,20.760000000000037,1.0926315789473704,5.4631578947368515,0.0,9
+replication,GA-Meal,Regular,2,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,lower,Vitamina C,Vitamin C,75.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,upper,Sódio,Sodium,2000.0,5,0,4,298.81940000000014,14.940970000000007,34.894500000000015,10.253920000000017,1
+replication,GA-Meal,Regular,2,upper,Lipídios,Lipids,77.8,5,5,2,4.921599999999998,6.325964010282774,23.41645244215939,0.0,2
+replication,GA-Meal,Regular,2,upper,Energia,Energy,2100.0,5,5,1,5.739999999999964,0.2733333333333316,1.366666666666658,0.0,3
+replication,GA-Meal,Regular,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Vitamina D,Vitamin D,15.0,5,4,2,4.0574,27.049333333333333,70.38000000000001,5.406000000000014,1
+replication,GA-Meal,Regular,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.3072,23.63076923076923,58.84615384615383,2.2153846153846106,2
+replication,GA-Meal,Regular,3,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.1248,11.345454545454544,31.909090909090903,0.0,3
+replication,GA-Meal,Regular,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,1.6042999999999996,10.69533333333333,28.01333333333332,0.0,4
+replication,GA-Meal,Regular,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,10.09480000000001,4.486577777777782,18.07466666666667,0.0,5
+replication,GA-Meal,Regular,3,lower,Tiamina,Thiamin,1.1,5,0,1,0.045699999999999984,4.1545454545454525,20.772727272727266,0.0,6
+replication,GA-Meal,Regular,3,lower,Energia,Energy,1900.0,5,5,1,30.529999999999973,1.6068421052631565,8.034210526315782,0.0,7
+replication,GA-Meal,Regular,3,lower,Cálcio,Calcium,1000.0,5,4,1,10.053999999999997,1.0053999999999996,5.026999999999998,0.0,8
+replication,GA-Meal,Regular,3,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,upper,Sódio,Sodium,2000.0,5,0,4,350.95379999999994,17.54769,60.685250000000025,14.667650000000004,1
+replication,GA-Meal,Regular,3,upper,Lipídios,Lipids,77.8,5,5,1,5.5840000000000005,7.17737789203085,35.886889460154244,0.0,2
+replication,GA-Meal,Regular,3,upper,Energia,Energy,2100.0,5,5,1,24.579999999999927,1.1704761904761871,5.852380952380935,0.0,3
+replication,GA-Meal,Regular,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,3,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,lower,Vitamina D,Vitamin D,15.0,5,2,3,5.9908,39.93866666666667,81.86,21.120000000000008,1
+replication,GA-Meal,Regular,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.27569999999999995,21.2076923076923,41.76923076923076,0.0,2
+replication,GA-Meal,Regular,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,2.5716,17.144000000000002,31.01333333333333,0.0,3
+replication,GA-Meal,Regular,4,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.1736,15.78181818181818,31.409090909090896,0.0,4
+replication,GA-Meal,Regular,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,31.59460000000002,14.042044444444455,35.50177777777778,3.2604444444444503,5
+replication,GA-Meal,Regular,4,lower,Fibra alimentar,Fiber,25.0,5,5,2,3.2819,13.1276,42.4,0.0,6
+replication,GA-Meal,Regular,4,lower,Energia,Energy,1900.0,5,5,4,188.93999999999997,9.944210526315787,18.460526315789473,0.0,7
+replication,GA-Meal,Regular,4,lower,Tiamina,Thiamin,1.1,5,0,2,0.0837,7.609090909090908,24.22727272727272,0.0,8
+replication,GA-Meal,Regular,4,lower,Cálcio,Calcium,1000.0,5,1,2,58.12079999999999,5.812079999999999,14.589699999999993,0.0,9
+replication,GA-Meal,Regular,4,lower,Magnésio,Magnesium,310.0,5,5,1,13.467000000000002,4.344193548387097,21.720967741935485,0.0,10
+replication,GA-Meal,Regular,4,lower,Lipídios,Lipids,44.4,5,5,2,1.397599999999997,3.1477477477477414,10.164414414414395,0.0,11
+replication,GA-Meal,Regular,4,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,upper,Lipídios,Lipids,77.8,5,5,1,14.998200000000006,19.27789203084834,96.38946015424169,0.0,1
+replication,GA-Meal,Regular,4,upper,Sódio,Sodium,2000.0,5,0,4,305.38380000000006,15.269190000000002,45.31175000000001,11.460220000000005,2
+replication,GA-Meal,Regular,4,upper,Energia,Energy,2100.0,5,5,1,187.58,8.932380952380953,44.66190476190477,0.0,3
+replication,GA-Meal,Regular,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Vitamina D,Vitamin D,15.0,5,3,3,4.514,30.093333333333337,69.06,12.320000000000004,1
+replication,GA-Meal,Regular,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.23160000000000003,17.815384615384616,76.15384615384615,0.0,2
+replication,GA-Meal,Regular,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,2.1122,14.081333333333333,32.099999999999994,1.5473333333333272,3
+replication,GA-Meal,Regular,5,lower,Tiamina,Thiamin,1.1,5,0,2,0.09020000000000003,8.200000000000003,25.818181818181817,0.0,4
+replication,GA-Meal,Regular,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,15.848000000000008,7.043555555555559,14.70755555555556,0.0,5
+replication,GA-Meal,Regular,5,lower,Fibra alimentar,Fiber,25.0,5,4,1,1.4827999999999997,5.931199999999999,29.65599999999999,0.0,6
+replication,GA-Meal,Regular,5,lower,Niacina,Niacin,14.0,5,0,1,0.4748000000000001,3.3914285714285723,16.957142857142863,0.0,7
+replication,GA-Meal,Regular,5,lower,Energia,Energy,1900.0,5,5,2,35.07999999999997,1.8463157894736826,6.842105263157895,0.0,8
+replication,GA-Meal,Regular,5,lower,Cálcio,Calcium,1000.0,5,3,2,16.732399999999984,1.6732399999999985,4.305899999999997,0.0,9
+replication,GA-Meal,Regular,5,lower,Lipídios,Lipids,44.4,5,5,1,0.3496000000000009,0.7873873873873896,3.9369369369369474,0.0,10
+replication,GA-Meal,Regular,5,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Vitamina B12,Vitamin B12,2.4,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,upper,Sódio,Sodium,2000.0,5,1,4,562.9058,28.14529,58.788599999999995,26.471550000000004,1
+replication,GA-Meal,Regular,5,upper,Lipídios,Lipids,77.8,5,5,3,5.566800000000003,7.155269922879182,31.516709511568138,0.0,2
+replication,GA-Meal,Regular,5,upper,Energia,Energy,2100.0,5,5,1,92.5,4.404761904761905,22.023809523809526,0.0,3
+replication,GA-Meal,Regular,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,5,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,lower,Vitamina D,Vitamin D,15.0,5,5,3,4.6428,30.952,79.6,0.0,1
+replication,GA-Meal,Regular,6,lower,Riboflavina,Riboflavin,1.1,5,1,3,0.20599999999999996,18.72727272727272,45.63636363636363,6.036363636363637,2
+replication,GA-Meal,Regular,6,lower,Cálcio,Calcium,1000.0,5,5,2,122.44999999999996,12.244999999999996,44.64849999999999,0.0,3
+replication,GA-Meal,Regular,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.15889999999999999,12.223076923076922,37.53846153846153,0.0,4
+replication,GA-Meal,Regular,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,84.14579999999998,12.020828571428568,40.41642857142857,0.0,5
+replication,GA-Meal,Regular,6,lower,Fibra alimentar,Fiber,25.0,5,5,3,1.9682000000000008,7.872800000000003,22.592000000000013,0.0,6
+replication,GA-Meal,Regular,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,0.9583999999999996,6.38933333333333,13.83333333333333,0.0,7
+replication,GA-Meal,Regular,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,13.470400000000001,5.986844444444445,29.934222222222225,0.0,8
+replication,GA-Meal,Regular,6,lower,Energia,Energy,1900.0,5,5,1,85.55999999999999,4.503157894736841,22.515789473684208,0.0,9
+replication,GA-Meal,Regular,6,lower,Lipídios,Lipids,44.4,5,5,1,1.2043999999999997,2.712612612612612,13.56306306306306,0.0,10
+replication,GA-Meal,Regular,6,lower,Tiamina,Thiamin,1.1,5,0,1,0.02429999999999999,2.2090909090909077,11.04545454545454,0.0,11
+replication,GA-Meal,Regular,6,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,upper,Sódio,Sodium,2000.0,5,1,4,603.3771999999999,30.16885999999999,70.0557,28.611159999999995,1
+replication,GA-Meal,Regular,6,upper,Lipídios,Lipids,77.8,5,5,3,11.627200000000006,14.94498714652957,34.38817480719797,0.0,2
+replication,GA-Meal,Regular,6,upper,Energia,Energy,2100.0,5,5,2,58.73999999999997,2.7971428571428554,12.585714285714271,0.0,3
+replication,GA-Meal,Regular,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,6,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,7,lower,Vitamina D,Vitamin D,15.0,5,4,4,5.9998000000000005,39.998666666666665,58.059999999999995,26.53600000000001,1
+replication,GA-Meal,Regular,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,2.7951999999999995,18.63466666666666,61.386666666666656,9.275333333333318,2
+replication,GA-Meal,Regular,7,lower,Fibra alimentar,Fiber,25.0,5,5,4,3.8333,15.3332,30.421999999999997,7.725200000000001,3
+replication,GA-Meal,Regular,7,lower,Cálcio,Calcium,1000.0,5,3,3,135.29099999999997,13.529099999999996,48.8218,0.0,4
+replication,GA-Meal,Regular,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,72.22199999999998,10.317428571428568,41.02085714285714,0.0,5
+replication,GA-Meal,Regular,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.11099999999999999,8.538461538461537,24.538461538461533,0.0,6
+replication,GA-Meal,Regular,7,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.081,7.363636363636362,36.81818181818181,0.0,7
+replication,GA-Meal,Regular,7,lower,Magnésio,Magnesium,310.0,5,5,1,19.597199999999997,6.321677419354838,31.608387096774187,0.0,8
+replication,GA-Meal,Regular,7,lower,Tiamina,Thiamin,1.1,5,0,2,0.06660000000000002,6.054545454545456,16.272727272727277,0.0,9
+replication,GA-Meal,Regular,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,10.303599999999994,4.5793777777777755,12.287999999999998,0.0,10
+replication,GA-Meal,Regular,7,lower,Energia,Energy,1900.0,5,5,1,81.76000000000003,4.303157894736844,21.51578947368422,0.0,11
+replication,GA-Meal,Regular,7,lower,Lipídios,Lipids,44.4,5,5,1,1.8503999999999992,4.167567567567565,20.837837837837828,0.0,12
+replication,GA-Meal,Regular,7,lower,Niacina,Niacin,14.0,5,0,1,0.2343,1.6735714285714285,8.367857142857144,0.0,13
+replication,GA-Meal,Regular,7,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,7,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,7,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,7,upper,Sódio,Sodium,2000.0,5,1,3,556.5775000000001,27.828875000000004,58.02637500000001,23.287145000000013,1
+replication,GA-Meal,Regular,7,upper,Lipídios,Lipids,77.8,5,5,1,16.176600000000004,20.792544987146535,103.96272493573268,0.0,2
+replication,GA-Meal,Regular,7,upper,Energia,Energy,2100.0,5,5,2,188.2,8.961904761904762,39.800000000000004,0.36571428571427794,3
+replication,GA-Meal,Regular,7,upper,Proteína,Protein,175.0,5,5,1,0.5358000000000004,0.3061714285714288,1.530857142857144,0.0,4
+replication,GA-Meal,Regular,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,lower,Vitamina D,Vitamin D,15.0,5,4,3,4.4104,29.40266666666667,80.56666666666666,6.176000000000006,1
+replication,GA-Meal,Regular,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,1.7730000000000004,11.820000000000002,27.39333333333333,0.0,2
+replication,GA-Meal,Regular,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.14479999999999998,11.138461538461536,55.692307692307686,0.0,3
+replication,GA-Meal,Regular,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,21.9198,9.742133333333333,23.20666666666668,0.0,4
+replication,GA-Meal,Regular,8,lower,Vitamina B12,Vitamin B12,2.4,5,5,1,0.16199999999999998,6.75,33.74999999999999,0.0,5
+replication,GA-Meal,Regular,8,lower,Magnésio,Magnesium,310.0,5,5,2,14.713999999999988,4.746451612903222,21.053225806451607,0.0,6
+replication,GA-Meal,Regular,8,lower,Fibra alimentar,Fiber,25.0,5,5,2,1.0144000000000006,4.0576000000000025,10.408000000000001,0.0,7
+replication,GA-Meal,Regular,8,lower,Energia,Energy,1900.0,5,5,2,44.99000000000001,2.3678947368421057,11.028947368421063,0.0,8
+replication,GA-Meal,Regular,8,lower,Lipídios,Lipids,44.4,5,5,1,0.6275999999999996,1.4135135135135126,7.067567567567564,0.0,9
+replication,GA-Meal,Regular,8,lower,Cálcio,Calcium,1000.0,5,4,2,13.514400000000023,1.3514400000000024,6.277000000000009,0.0,10
+replication,GA-Meal,Regular,8,lower,Proteína,Protein,58.4,5,5,1,0.7879999999999981,1.3493150684931474,6.746575342465738,0.0,11
+replication,GA-Meal,Regular,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,3.7766000000000077,0.5395142857142868,2.697571428571434,0.0,12
+replication,GA-Meal,Regular,8,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,upper,Sódio,Sodium,2000.0,5,0,4,416.9150000000001,20.845750000000002,47.67147500000001,13.030420000000003,1
+replication,GA-Meal,Regular,8,upper,Lipídios,Lipids,77.8,5,5,2,6.633000000000007,8.525706940874047,33.72622107969154,0.0,2
+replication,GA-Meal,Regular,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,4.556600000000003,1.40203076923077,7.010153846153851,0.0,3
+replication,GA-Meal,Regular,8,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,8,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,lower,Vitamina D,Vitamin D,15.0,5,4,3,6.8632,45.75466666666667,95.79333333333334,35.36933333333334,1
+replication,GA-Meal,Regular,9,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.2296,17.661538461538463,48.61538461538461,0.0,2
+replication,GA-Meal,Regular,9,lower,Cálcio,Calcium,1000.0,5,4,2,133.721,13.3721,41.951699999999995,0.0,3
+replication,GA-Meal,Regular,9,lower,Tiamina,Thiamin,1.1,5,0,3,0.12940000000000007,11.763636363636369,28.181818181818194,0.0,4
+replication,GA-Meal,Regular,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,23.64179999999999,10.507466666666662,27.88399999999999,0.0,5
+replication,GA-Meal,Regular,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,4,2,1.4962000000000006,9.974666666666671,41.32666666666667,6.155333333333341,6
+replication,GA-Meal,Regular,9,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.10870000000000002,9.881818181818183,49.409090909090914,0.0,7
+replication,GA-Meal,Regular,9,lower,Fibra alimentar,Fiber,25.0,5,4,2,0.8805,3.522,15.251999999999995,0.0,8
+replication,GA-Meal,Regular,9,lower,Magnésio,Magnesium,310.0,5,5,2,8.250800000000003,2.6615483870967753,8.752903225806456,0.0,9
+replication,GA-Meal,Regular,9,lower,Energia,Energy,1900.0,5,5,2,35.719999999999935,1.8799999999999966,9.221052631578937,0.0,10
+replication,GA-Meal,Regular,9,lower,Proteína,Protein,58.4,5,5,1,0.6659999999999983,1.1404109589041067,5.702054794520532,0.0,11
+replication,GA-Meal,Regular,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,9,upper,Sódio,Sodium,2000.0,5,1,3,506.8869000000001,25.344345000000004,56.62275,21.062744999999996,1
+replication,GA-Meal,Regular,9,upper,Proteína,Protein,175.0,5,5,1,8.693399999999997,4.967657142857141,24.838285714285707,0.0,2
+replication,GA-Meal,Regular,9,upper,Lipídios,Lipids,77.8,5,5,2,3.0992000000000046,3.983547557840623,13.024421593830347,0.0,3
+replication,GA-Meal,Regular,9,upper,Energia,Energy,2100.0,5,5,1,39.040000000000056,1.8590476190476217,9.295238095238108,0.0,4
+replication,GA-Meal,Regular,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,0.48500000000000226,0.14923076923076994,0.7461538461538496,0.0,5
+replication,GA-Meal,Regular,10,lower,Vitamina D,Vitamin D,15.0,5,4,3,4.1385,27.589999999999996,60.193333333333335,14.482,1
+replication,GA-Meal,Regular,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.2761,21.238461538461536,45.653846153846146,0.0,2
+replication,GA-Meal,Regular,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,1.6437000000000004,10.958000000000002,45.11666666666668,0.0,3
+replication,GA-Meal,Regular,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,22.205400000000004,9.869066666666669,35.63422222222222,4.794488888888888,4
+replication,GA-Meal,Regular,10,lower,Fibra alimentar,Fiber,25.0,5,5,3,2.021500000000001,8.086000000000004,24.274,0.0,5
+replication,GA-Meal,Regular,10,lower,Niacina,Niacin,14.0,5,0,1,1.0177999999999998,7.269999999999999,36.34999999999999,0.0,6
+replication,GA-Meal,Regular,10,lower,Energia,Energy,1900.0,5,5,2,119.66,6.297894736842105,29.518421052631574,0.0,7
+replication,GA-Meal,Regular,10,lower,Tiamina,Thiamin,1.1,5,0,2,0.046699999999999985,4.245454545454543,13.318181818181815,0.0,8
+replication,GA-Meal,Regular,10,lower,Lipídios,Lipids,44.4,5,5,1,1.2513999999999996,2.8184684684684678,14.092342342342338,0.0,9
+replication,GA-Meal,Regular,10,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.005400000000000071,0.49090909090909735,2.454545454545487,0.0,10
+replication,GA-Meal,Regular,10,lower,Cálcio,Calcium,1000.0,5,3,1,2.6771999999999707,0.26771999999999707,1.3385999999999854,0.0,11
+replication,GA-Meal,Regular,10,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,upper,Sódio,Sodium,2000.0,5,0,3,343.2888999999999,17.164444999999997,39.50137500000001,15.383694999999989,1
+replication,GA-Meal,Regular,10,upper,Lipídios,Lipids,77.8,5,5,1,8.9192,11.46426735218509,57.321336760925455,0.0,2
+replication,GA-Meal,Regular,10,upper,Energia,Energy,2100.0,5,5,1,62.440000000000055,2.973333333333336,14.866666666666681,0.0,3
+replication,GA-Meal,Regular,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Regular,10,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,5,5,9.385,62.56666666666667,81.33333333333333,62.56666666666668,1
+replication,GA-Meal,Vegan,1,lower,Cálcio,Calcium,1000.0,5,5,5,292.32000000000005,29.232000000000003,61.44200000000001,29.232000000000003,2
+replication,GA-Meal,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,171.6218,24.517400000000002,72.47142857142858,0.0,3
+replication,GA-Meal,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,2,0.45999999999999996,19.166666666666668,50.0,0.0,4
+replication,GA-Meal,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,1.489,9.926666666666668,48.60666666666667,0.0,5
+replication,GA-Meal,Vegan,1,lower,Proteína,Protein,58.4,5,4,3,5.322400000000002,9.11369863013699,26.97431506849315,0.0,6
+replication,GA-Meal,Vegan,1,lower,Energia,Energy,1900.0,5,5,3,111.8400000000001,5.88631578947369,15.16315789473685,0.0,7
+replication,GA-Meal,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,1,2.3920000000000003,5.387387387387388,26.936936936936938,0.0,8
+replication,GA-Meal,Vegan,1,lower,Niacina,Niacin,14.0,5,0,1,0.36339999999999967,2.5957142857142834,12.978571428571417,0.0,9
+replication,GA-Meal,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,2,11.194199999999999,14.388431876606683,36.10282776349614,0.0,1
+replication,GA-Meal,Vegan,1,upper,Sódio,Sodium,2000.0,5,2,3,141.17559999999995,7.058779999999997,24.196900000000007,0.0,2
+replication,GA-Meal,Vegan,1,upper,Energia,Energy,2100.0,5,5,2,48.34000000000005,2.3019047619047646,9.090476190476194,0.0,3
+replication,GA-Meal,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,1,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.280000000000001,55.20000000000001,62.666666666666664,55.20000000000001,1
+replication,GA-Meal,Vegan,2,lower,Cálcio,Calcium,1000.0,5,5,4,219.6520000000001,21.96520000000001,51.6413,20.569500000000016,2
+replication,GA-Meal,Vegan,2,lower,Proteína,Protein,58.4,5,5,2,5.356,9.17123287671233,44.92294520547945,0.0,3
+replication,GA-Meal,Vegan,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,57.571000000000005,8.224428571428572,28.44071428571429,0.0,4
+replication,GA-Meal,Vegan,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,1.0988,7.325333333333333,28.850000000000005,0.0,5
+replication,GA-Meal,Vegan,2,lower,Niacina,Niacin,14.0,5,0,1,0.6557999999999999,4.684285714285714,23.42142857142857,0.0,6
+replication,GA-Meal,Vegan,2,lower,Energia,Energy,1900.0,5,5,2,73.51000000000003,3.8689473684210545,9.926315789473692,0.9868421052631698,7
+replication,GA-Meal,Vegan,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,3.713999999999993,1.6506666666666636,8.253333333333318,0.0,8
+replication,GA-Meal,Vegan,2,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,upper,Sódio,Sodium,2000.0,5,1,2,159.6906,7.9845299999999995,39.34375,0.0,1
+replication,GA-Meal,Vegan,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,14.431799999999999,4.440553846153846,16.09692307692306,0.0,2
+replication,GA-Meal,Vegan,2,upper,Lipídios,Lipids,77.8,5,5,1,1.0762,1.3832904884318766,6.916452442159383,0.0,3
+replication,GA-Meal,Vegan,2,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.84,58.93333333333333,81.33333333333333,58.93333333333333,1
+replication,GA-Meal,Vegan,3,lower,Cálcio,Calcium,1000.0,5,3,5,297.8660000000001,29.78660000000001,44.73430000000001,29.78660000000001,2
+replication,GA-Meal,Vegan,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,192.382,27.48314285714286,49.535714285714285,0.0,3
+replication,GA-Meal,Vegan,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,2.6752000000000002,17.83466666666667,38.98333333333335,12.327333333333334,4
+replication,GA-Meal,Vegan,3,lower,Vitamina B12,Vitamin B12,2.4,5,5,1,0.24,10.0,50.0,0.0,5
+replication,GA-Meal,Vegan,3,lower,Proteína,Protein,58.4,5,4,1,1.9236000000000004,3.293835616438357,16.469178082191785,0.0,6
+replication,GA-Meal,Vegan,3,lower,Energia,Energy,1900.0,5,5,2,51.63000000000002,2.7173684210526323,12.881578947368421,0.0,7
+replication,GA-Meal,Vegan,3,lower,Lipídios,Lipids,44.4,5,5,1,0.7096000000000003,1.598198198198199,7.990990990990995,0.0,8
+replication,GA-Meal,Vegan,3,lower,Niacina,Niacin,14.0,5,0,1,0.04479999999999969,0.31999999999999773,1.5999999999999888,0.0,9
+replication,GA-Meal,Vegan,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,upper,Sódio,Sodium,2000.0,5,1,3,117.01260000000002,5.850630000000001,19.45525,0.0,1
+replication,GA-Meal,Vegan,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,9.384000000000004,2.8873846153846165,9.036923076923078,0.0,2
+replication,GA-Meal,Vegan,3,upper,Energia,Energy,2100.0,5,5,1,1.4899999999999636,0.07095238095237923,0.3547619047618961,0.0,3
+replication,GA-Meal,Vegan,3,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,3,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Vitamina D,Vitamin D,15.0,5,4,5,9.394,62.626666666666665,81.13333333333334,62.626666666666665,1
+replication,GA-Meal,Vegan,4,lower,Cálcio,Calcium,1000.0,5,4,5,213.09320000000002,21.309320000000003,26.384000000000004,21.309320000000003,2
+replication,GA-Meal,Vegan,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,134.8228,19.2604,62.598571428571425,0.0,3
+replication,GA-Meal,Vegan,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,2.1544,14.362666666666666,44.94666666666667,2.258666666666661,4
+replication,GA-Meal,Vegan,4,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.24,10.0,50.0,0.0,5
+replication,GA-Meal,Vegan,4,lower,Niacina,Niacin,14.0,5,0,2,0.7123999999999995,5.088571428571425,13.603571428571419,0.0,6
+replication,GA-Meal,Vegan,4,lower,Energia,Energy,1900.0,5,5,2,27.769999999999982,1.4615789473684202,6.421052631578948,0.0,7
+replication,GA-Meal,Vegan,4,lower,Proteína,Protein,58.4,5,5,1,0.6282000000000011,1.075684931506851,5.378424657534256,0.0,8
+replication,GA-Meal,Vegan,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,4,upper,Lipídios,Lipids,77.8,5,5,2,6.730400000000003,8.650899742930596,34.017994858611836,0.0,1
+replication,GA-Meal,Vegan,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,19.853200000000005,6.108676923076924,17.99938461538463,0.0,2
+replication,GA-Meal,Vegan,4,upper,Sódio,Sodium,2000.0,5,2,3,80.4342,4.02171,14.475,0.0,3
+replication,GA-Meal,Vegan,4,upper,Energia,Energy,2100.0,5,5,2,34.93000000000002,1.6633333333333344,7.252380952380961,0.0,4
+replication,GA-Meal,Vegan,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Vitamina D,Vitamin D,15.0,5,3,5,8.84,58.93333333333333,81.33333333333333,58.93333333333333,1
+replication,GA-Meal,Vegan,5,lower,Cálcio,Calcium,1000.0,5,4,4,137.47729999999999,13.747729999999997,29.972099999999998,11.862850000000002,2
+replication,GA-Meal,Vegan,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,1.6140000000000003,10.760000000000002,29.086666666666677,0.0,3
+replication,GA-Meal,Vegan,5,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.2346,9.775,48.87500000000001,0.0,4
+replication,GA-Meal,Vegan,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,2,21.59820000000004,3.085457142857149,14.16628571428573,0.0,5
+replication,GA-Meal,Vegan,5,lower,Niacina,Niacin,14.0,5,0,1,0.3849999999999998,2.7499999999999987,13.749999999999991,0.0,6
+replication,GA-Meal,Vegan,5,lower,Energia,Energy,1900.0,5,5,2,26.03000000000002,1.370000000000001,4.53684210526316,0.0,7
+replication,GA-Meal,Vegan,5,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.007900000000000063,0.7181818181818239,3.5909090909091193,0.0,8
+replication,GA-Meal,Vegan,5,lower,Proteína,Protein,58.4,5,3,1,0.30559999999999976,0.5232876712328763,2.6164383561643816,0.0,9
+replication,GA-Meal,Vegan,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,upper,Sódio,Sodium,2000.0,5,2,4,242.59520000000003,12.129760000000003,33.44875000000001,10.791509999999995,1
+replication,GA-Meal,Vegan,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,3,11.55100000000001,3.5541538461538495,10.226461538461535,0.0,2
+replication,GA-Meal,Vegan,5,upper,Energia,Energy,2100.0,5,5,1,3.699999999999909,0.17619047619047187,0.8809523809523593,0.0,3
+replication,GA-Meal,Vegan,5,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,5,upper,Proteína,Protein,175.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,lower,Vitamina D,Vitamin D,15.0,5,2,5,9.4,62.666666666666664,81.33333333333333,62.666666666666664,1
+replication,GA-Meal,Vegan,6,lower,Cálcio,Calcium,1000.0,5,4,4,262.671,26.2671,44.33430000000001,24.751800000000003,2
+replication,GA-Meal,Vegan,6,lower,Vitamina B12,Vitamin B12,2.4,5,4,2,0.48,20.0,50.0,0.0,3
+replication,GA-Meal,Vegan,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,111.8982,15.985457142857143,37.81285714285714,0.0,4
+replication,GA-Meal,Vegan,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,1.8890000000000005,12.593333333333335,45.63,0.0,5
+replication,GA-Meal,Vegan,6,lower,Proteína,Protein,58.4,5,4,1,5.222800000000001,8.943150684931508,44.71575342465754,0.0,6
+replication,GA-Meal,Vegan,6,lower,Niacina,Niacin,14.0,5,0,1,1.0632000000000001,7.594285714285716,37.971428571428575,0.0,7
+replication,GA-Meal,Vegan,6,lower,Energia,Energy,1900.0,5,5,3,140.22000000000003,7.380000000000002,14.473684210526315,0.18263157894736987,8
+replication,GA-Meal,Vegan,6,lower,Lipídios,Lipids,44.4,5,5,1,3.0721999999999996,6.9193693693693685,34.59684684684684,0.0,9
+replication,GA-Meal,Vegan,6,lower,Magnésio,Magnesium,310.0,5,5,1,3.578999999999996,1.154516129032257,5.772580645161285,0.0,10
+replication,GA-Meal,Vegan,6,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.006999999999999984,0.6363636363636349,3.181818181818174,0.0,11
+replication,GA-Meal,Vegan,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,6,upper,Sódio,Sodium,2000.0,5,0,1,228.25149999999994,11.412574999999997,57.062874999999984,0.0,1
+replication,GA-Meal,Vegan,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,10.84559999999999,3.3371076923076894,16.231692307692303,0.0,2
+replication,GA-Meal,Vegan,6,upper,Energia,Energy,2100.0,5,5,1,62.65999999999995,2.983809523809521,14.919047619047605,0.0,3
+replication,GA-Meal,Vegan,6,upper,Lipídios,Lipids,77.8,5,5,2,1.9138000000000033,2.4598971722365084,7.994858611825211,0.0,4
+replication,GA-Meal,Vegan,6,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Vitamina D,Vitamin D,15.0,5,4,5,7.680000000000001,51.20000000000001,62.666666666666664,51.20000000000001,1
+replication,GA-Meal,Vegan,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,3.6492999999999998,24.328666666666663,57.36666666666667,0.0,2
+replication,GA-Meal,Vegan,7,lower,Niacina,Niacin,14.0,5,0,2,1.1025999999999996,7.875714285714283,26.428571428571423,0.0,3
+replication,GA-Meal,Vegan,7,lower,Cálcio,Calcium,1000.0,5,4,2,57.349000000000025,5.734900000000002,16.7875,2.4353600000000144,4
+replication,GA-Meal,Vegan,7,lower,Lipídios,Lipids,44.4,5,5,2,2.308999999999999,5.2004504504504485,25.4572072072072,0.0,5
+replication,GA-Meal,Vegan,7,lower,Proteína,Protein,58.4,5,5,2,1.866000000000001,3.195205479452057,11.465753424657542,0.0,6
+replication,GA-Meal,Vegan,7,lower,Energia,Energy,1900.0,5,5,1,47.18000000000002,2.483157894736843,12.415789473684214,0.0,7
+replication,GA-Meal,Vegan,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,lower,Vitamina C,Vitamin C,75.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,upper,Sódio,Sodium,2000.0,5,0,2,212.6950999999999,10.634754999999995,46.30952499999999,5.2177500000000006,1
+replication,GA-Meal,Vegan,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,14.564600000000008,4.481415384615387,21.43384615384618,0.0,2
+replication,GA-Meal,Vegan,7,upper,Lipídios,Lipids,77.8,5,5,1,2.1099999999999994,2.7120822622107963,13.560411311053983,0.0,3
+replication,GA-Meal,Vegan,7,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,7,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Vitamina D,Vitamin D,15.0,5,2,5,9.388,62.586666666666666,99.6,62.58666666666668,1
+replication,GA-Meal,Vegan,8,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,0.48,20.0,100.0,0.0,2
+replication,GA-Meal,Vegan,8,lower,Cálcio,Calcium,1000.0,5,4,4,165.695,16.5695,29.179999999999996,15.393100000000004,3
+replication,GA-Meal,Vegan,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,0.8056000000000001,5.370666666666667,18.803333333333327,0.0,4
+replication,GA-Meal,Vegan,8,lower,Proteína,Protein,58.4,5,4,2,2.655399999999999,4.546917808219177,19.919520547945197,0.0,5
+replication,GA-Meal,Vegan,8,lower,Niacina,Niacin,14.0,5,0,1,0.6352,4.5371428571428565,22.685714285714287,0.0,6
+replication,GA-Meal,Vegan,8,lower,Energia,Energy,1900.0,5,5,2,66.65,3.507894736842106,9.942105263157886,0.0,7
+replication,GA-Meal,Vegan,8,lower,Lipídios,Lipids,44.4,5,5,1,1.3667999999999991,3.078378378378377,15.391891891891884,0.0,8
+replication,GA-Meal,Vegan,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Tiamina,Thiamin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,8,upper,Sódio,Sodium,2000.0,5,0,3,307.0728000000002,15.353640000000011,29.468000000000007,10.28715000000002,1
+replication,GA-Meal,Vegan,8,upper,Lipídios,Lipids,77.8,5,5,1,4.392799999999999,5.646272493573264,28.23136246786632,0.0,2
+replication,GA-Meal,Vegan,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,11.810800000000006,3.6340923076923097,13.669230769230792,0.0,3
+replication,GA-Meal,Vegan,8,upper,Energia,Energy,2100.0,5,5,1,19.43000000000011,0.9252380952381004,4.626190476190502,0.0,4
+replication,GA-Meal,Vegan,8,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Vitamina D,Vitamin D,15.0,5,2,5,8.8312,58.87466666666668,81.33333333333333,58.87466666666668,1
+replication,GA-Meal,Vegan,9,lower,Cálcio,Calcium,1000.0,5,4,5,309.778,30.977800000000002,46.003,30.977800000000002,2
+replication,GA-Meal,Vegan,9,lower,Vitamina B12,Vitamin B12,2.4,5,2,2,0.48,20.0,50.0,0.0,3
+replication,GA-Meal,Vegan,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,3,2.3082000000000003,15.388000000000002,51.24666666666667,0.0,4
+replication,GA-Meal,Vegan,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,107.2778,15.3254,51.655857142857144,0.0,5
+replication,GA-Meal,Vegan,9,lower,Niacina,Niacin,14.0,5,0,1,0.9362999999999999,6.687857142857142,33.43928571428571,0.0,6
+replication,GA-Meal,Vegan,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,12.166599999999999,5.407377777777777,27.03688888888889,0.0,7
+replication,GA-Meal,Vegan,9,lower,Riboflavina,Riboflavin,1.1,5,0,1,0.0349,3.172727272727273,15.863636363636362,0.0,8
+replication,GA-Meal,Vegan,9,lower,Energia,Energy,1900.0,5,5,3,51.65,2.718421052631579,9.457894736842096,1.8110526315789517,9
+replication,GA-Meal,Vegan,9,lower,Proteína,Protein,58.4,5,4,1,0.09499999999999745,0.16267123287670796,0.8133561643835397,0.0,10
+replication,GA-Meal,Vegan,9,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,upper,Sódio,Sodium,2000.0,5,2,2,139.25109999999995,6.962554999999997,31.487249999999992,2.3250049999999987,1
+replication,GA-Meal,Vegan,9,upper,Lipídios,Lipids,77.8,5,5,1,4.571600000000001,5.876092544987148,29.380462724935736,0.0,2
+replication,GA-Meal,Vegan,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,9,upper,Proteína,Protein,175.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Vitamina D,Vitamin D,15.0,5,2,5,9.382,62.54666666666666,99.8,62.546666666666674,1
+replication,GA-Meal,Vegan,10,lower,Vitamina B12,Vitamin B12,2.4,5,2,2,0.72,30.0,100.0,0.0,2
+replication,GA-Meal,Vegan,10,lower,Cálcio,Calcium,1000.0,5,4,5,197.77360000000004,19.777360000000005,23.97879999999999,19.777360000000012,3
+replication,GA-Meal,Vegan,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,112.5128,16.073257142857145,65.14442857142858,0.0,4
+replication,GA-Meal,Vegan,10,lower,Niacina,Niacin,14.0,5,0,2,1.7438000000000002,12.455714285714288,43.875,0.0,5
+replication,GA-Meal,Vegan,10,lower,Riboflavina,Riboflavin,1.1,5,0,2,0.0945,8.59090909090909,23.772727272727277,0.0,6
+replication,GA-Meal,Vegan,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.2557999999999996,8.371999999999996,24.386666666666663,0.8613333333333392,7
+replication,GA-Meal,Vegan,10,lower,Energia,Energy,1900.0,5,5,3,62.83000000000006,3.3068421052631614,9.371052631578957,0.0,8
+replication,GA-Meal,Vegan,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,3.780000000000001,1.6800000000000006,5.286666666666658,0.0,9
+replication,GA-Meal,Vegan,10,lower,Proteína,Protein,58.4,5,5,1,0.11820000000000022,0.20239726027397298,1.011986301369865,0.0,10
+replication,GA-Meal,Vegan,10,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegan,10,upper,Sódio,Sodium,2000.0,5,0,3,274.4525999999999,13.722629999999995,25.39949999999999,0.3860749999999939,1
+replication,GA-Meal,Vegan,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,9.359199999999998,2.879753846153845,14.39876923076923,0.0,2
+replication,GA-Meal,Vegan,10,upper,Energia,Energy,2100.0,5,5,1,56.819999999999894,2.7057142857142806,13.528571428571402,0.0,3
+replication,GA-Meal,Vegan,10,upper,Lipídios,Lipids,77.8,5,5,2,0.4362000000000023,0.5606683804627279,2.3573264781491043,0.0,4
+replication,GA-Meal,Vegan,10,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,3,5,5.6578,37.718666666666664,58.4,37.718666666666664,1
+replication,GA-Meal,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.1105,8.5,42.5,0.0,2
+replication,GA-Meal,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,1.0006999999999997,6.671333333333331,31.630000000000003,0.0,3
+replication,GA-Meal,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,1,0.061700000000000046,5.609090909090913,28.045454545454565,0.0,4
+replication,GA-Meal,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,4,1,42.45880000000002,4.245880000000002,21.22940000000001,0.0,5
+replication,GA-Meal,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,3,1,0.04799999999999995,1.9999999999999982,9.999999999999991,0.0,6
+replication,GA-Meal,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,5,1,5.166700000000003,1.6666774193548397,8.333387096774198,0.0,7
+replication,GA-Meal,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,1,0.4132000000000005,0.9306306306306318,4.653153153153159,0.0,8
+replication,GA-Meal,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,1,7.989999999999964,0.42052631578947175,2.1026315789473586,0.0,9
+replication,GA-Meal,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,0,2,119.13159999999989,5.956579999999994,27.04699999999998,0.023749999999995452,1
+replication,GA-Meal,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,15.084600000000012,4.641415384615388,23.20707692307694,0.0,2
+replication,GA-Meal,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,1,1.9098000000000013,2.4547557840616983,12.273778920308493,0.0,3
+replication,GA-Meal,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,1,16.020000000000074,0.7628571428571465,3.814285714285732,0.0,4
+replication,GA-Meal,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Vitamina D,Vitamin D,15.0,5,3,5,5.8138000000000005,38.75866666666668,55.03333333333334,38.75866666666668,1
+replication,GA-Meal,Vegetarian,2,lower,Vitamina A (RAE),Vitamin A,700.0,5,2,1,49.220400000000005,7.031485714285716,35.157428571428575,0.0,2
+replication,GA-Meal,Vegetarian,2,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.04170000000000003,3.2076923076923096,16.038461538461547,0.0,3
+replication,GA-Meal,Vegetarian,2,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,4,0.3256000000000004,2.170666666666669,5.240000000000009,1.011999999999998,4
+replication,GA-Meal,Vegetarian,2,lower,Energia,Energy,1900.0,5,5,1,18.150000000000045,0.9552631578947393,4.776315789473696,0.0,5
+replication,GA-Meal,Vegetarian,2,lower,Cálcio,Calcium,1000.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,upper,Sódio,Sodium,2000.0,5,2,3,185.70139999999984,9.285069999999992,20.632999999999992,5.600209999999993,1
+replication,GA-Meal,Vegetarian,2,upper,Lipídios,Lipids,77.8,5,5,2,0.6248000000000047,0.8030848329048903,2.656812339331647,0.0,2
+replication,GA-Meal,Vegetarian,2,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,2,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Vitamina D,Vitamin D,15.0,5,5,5,5.977399999999999,39.84933333333333,66.88000000000001,39.84933333333333,1
+replication,GA-Meal,Vegetarian,3,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.26680000000000004,20.523076923076925,69.07692307692308,0.0,2
+replication,GA-Meal,Vegetarian,3,lower,Niacina,Niacin,14.0,5,0,1,1.8010000000000002,12.864285714285716,64.32142857142858,0.0,3
+replication,GA-Meal,Vegetarian,3,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,1.5210000000000004,10.140000000000002,47.78000000000001,0.0,4
+replication,GA-Meal,Vegetarian,3,lower,Tiamina,Thiamin,1.1,5,0,1,0.1092,9.927272727272726,49.63636363636363,0.0,5
+replication,GA-Meal,Vegetarian,3,lower,Magnésio,Magnesium,310.0,5,5,1,15.042400000000004,4.852387096774195,24.261935483870975,0.0,6
+replication,GA-Meal,Vegetarian,3,lower,Fibra alimentar,Fiber,25.0,5,3,1,0.7599999999999995,3.039999999999998,15.199999999999989,0.0,7
+replication,GA-Meal,Vegetarian,3,lower,Cálcio,Calcium,1000.0,5,4,1,19.58299999999997,1.958299999999997,9.791499999999985,0.0,8
+replication,GA-Meal,Vegetarian,3,lower,Energia,Energy,1900.0,5,5,1,15.2,0.8,4.0,0.0,9
+replication,GA-Meal,Vegetarian,3,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,3,upper,Sódio,Sodium,2000.0,5,2,2,152.41060000000024,7.620530000000013,30.90640000000003,0.0,1
+replication,GA-Meal,Vegetarian,3,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,6.9798000000000116,2.147630769230773,6.925846153846175,0.0,2
+replication,GA-Meal,Vegetarian,3,upper,Energia,Energy,2100.0,5,5,1,6.919999999999982,0.32952380952380866,1.6476190476190433,0.0,3
+replication,GA-Meal,Vegetarian,3,upper,Lipídios,Lipids,77.8,5,5,1,0.072199999999998,0.09280205655526735,0.46401028277633677,0.0,4
+replication,GA-Meal,Vegetarian,3,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Vitamina D,Vitamin D,15.0,5,3,5,5.4155999999999995,36.104,59.96,36.104,1
+replication,GA-Meal,Vegetarian,4,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.198,15.23076923076923,76.15384615384615,0.0,2
+replication,GA-Meal,Vegetarian,4,lower,Carboidrato total,Carbohydrate,225.0,5,5,3,18.097799999999996,8.043466666666664,19.473333333333322,0.0,3
+replication,GA-Meal,Vegetarian,4,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,1,1.0917,7.278,36.38999999999999,0.0,4
+replication,GA-Meal,Vegetarian,4,lower,Energia,Energy,1900.0,5,5,2,76.62999999999992,4.0331578947368385,11.218421052631571,1.0784210526315674,5
+replication,GA-Meal,Vegetarian,4,lower,Niacina,Niacin,14.0,5,0,2,0.33659999999999995,2.404285714285714,9.950000000000005,0.0,6
+replication,GA-Meal,Vegetarian,4,lower,Tiamina,Thiamin,1.1,5,0,2,0.024700000000000034,2.2454545454545483,6.863636363636374,0.0,7
+replication,GA-Meal,Vegetarian,4,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,upper,Lipídios,Lipids,77.8,5,5,3,6.373200000000006,8.191773778920316,22.899742930591266,2.280976863753222,1
+replication,GA-Meal,Vegetarian,4,upper,Sódio,Sodium,2000.0,5,1,2,152.558,7.6278999999999995,20.788249999999994,0.0,2
+replication,GA-Meal,Vegetarian,4,upper,Energia,Energy,2100.0,5,5,1,4.519999999999982,0.21523809523809437,1.076190476190472,0.0,3
+replication,GA-Meal,Vegetarian,4,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,4,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,5,lower,Vitamina D,Vitamin D,15.0,5,4,5,4.463400000000001,29.756000000000007,73.06666666666666,29.756000000000004,1
+replication,GA-Meal,Vegetarian,5,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,2.7409000000000003,18.27266666666667,62.85,0.0,2
+replication,GA-Meal,Vegetarian,5,lower,Niacina,Niacin,14.0,5,0,2,1.8437999999999999,13.17,55.51428571428572,0.0,3
+replication,GA-Meal,Vegetarian,5,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,0.13060000000000005,10.04615384615385,46.15384615384616,0.0,4
+replication,GA-Meal,Vegetarian,5,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,44.081,6.297285714285715,31.486428571428576,0.0,5
+replication,GA-Meal,Vegetarian,5,lower,Energia,Energy,1900.0,5,5,3,114.34000000000006,6.017894736842108,21.152631578947382,0.3242105263157938,6
+replication,GA-Meal,Vegetarian,5,lower,Cálcio,Calcium,1000.0,5,5,1,56.62239999999999,5.662239999999999,28.311199999999996,0.0,7
+replication,GA-Meal,Vegetarian,5,lower,Vitamina B12,Vitamin B12,2.4,5,4,1,0.11239999999999997,4.683333333333332,23.41666666666666,0.0,8
+replication,GA-Meal,Vegetarian,5,lower,Magnésio,Magnesium,310.0,5,5,2,13.246399999999989,4.273032258064513,18.41032258064515,0.0,9
+replication,GA-Meal,Vegetarian,5,lower,Tiamina,Thiamin,1.1,5,0,2,0.04320000000000004,3.9272727272727304,15.909090909090912,0.0,10
+replication,GA-Meal,Vegetarian,5,lower,Proteína,Protein,58.4,5,5,1,1.9633999999999987,3.3619863013698605,16.809931506849306,0.0,11
+replication,GA-Meal,Vegetarian,5,lower,Fibra alimentar,Fiber,25.0,5,4,3,0.651100000000001,2.604400000000004,5.664000000000016,0.0,12
+replication,GA-Meal,Vegetarian,5,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,5.108799999999997,2.2705777777777767,11.35288888888888,0.0,13
+replication,GA-Meal,Vegetarian,5,lower,Lipídios,Lipids,44.4,5,5,1,0.7308000000000007,1.6459459459459476,8.229729729729737,0.0,14
+replication,GA-Meal,Vegetarian,5,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,5,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,5,upper,Sódio,Sodium,2000.0,5,1,3,190.74640000000008,9.537320000000003,27.84349999999999,2.7288400000000137,1
+replication,GA-Meal,Vegetarian,5,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,9.078000000000008,2.793230769230772,13.96615384615386,0.0,2
+replication,GA-Meal,Vegetarian,5,upper,Energia,Energy,2100.0,5,5,1,50.0,2.380952380952381,11.904761904761905,0.0,3
+replication,GA-Meal,Vegetarian,5,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,5,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Vitamina D,Vitamin D,15.0,5,2,5,6.2366,41.57733333333333,62.00666666666665,41.57733333333333,1
+replication,GA-Meal,Vegetarian,6,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,2.4004000000000003,16.002666666666666,51.266666666666666,2.9665333333333286,2
+replication,GA-Meal,Vegetarian,6,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.13540000000000002,10.415384615384617,52.07692307692308,0.0,3
+replication,GA-Meal,Vegetarian,6,lower,Niacina,Niacin,14.0,5,0,2,1.3032000000000004,9.308571428571431,37.5,0.0,4
+replication,GA-Meal,Vegetarian,6,lower,Tiamina,Thiamin,1.1,5,0,1,0.03359999999999996,3.054545454545451,15.272727272727256,0.0,5
+replication,GA-Meal,Vegetarian,6,lower,Vitamina C,Vitamin C,75.0,5,0,1,2.1689999999999996,2.8919999999999995,14.46,0.0,6
+replication,GA-Meal,Vegetarian,6,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,3.692399999999998,1.6410666666666658,8.205333333333328,0.0,7
+replication,GA-Meal,Vegetarian,6,lower,Fibra alimentar,Fiber,25.0,5,4,1,0.2485999999999997,0.9943999999999988,4.971999999999994,0.0,8
+replication,GA-Meal,Vegetarian,6,lower,Energia,Energy,1900.0,5,5,1,4.659999999999991,0.2452631578947364,1.2263157894736818,0.0,9
+replication,GA-Meal,Vegetarian,6,lower,Cálcio,Calcium,1000.0,5,3,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Riboflavina,Riboflavin,1.1,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,upper,Lipídios,Lipids,77.8,5,5,1,2.8162000000000007,3.6197943444730085,18.098971722365043,0.0,1
+replication,GA-Meal,Vegetarian,6,upper,Sódio,Sodium,2000.0,5,0,1,43.86659999999993,2.1933299999999964,10.966649999999982,0.0,2
+replication,GA-Meal,Vegetarian,6,upper,Energia,Energy,2100.0,5,5,1,20.59400000000005,0.9806666666666691,4.903333333333346,0.0,3
+replication,GA-Meal,Vegetarian,6,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,6,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Vitamina D,Vitamin D,15.0,5,2,3,2.674,17.826666666666664,37.1,15.919999999999998,1
+replication,GA-Meal,Vegetarian,7,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,75.01559999999999,10.716514285714284,39.067428571428565,0.0,2
+replication,GA-Meal,Vegetarian,7,lower,Fibra alimentar,Fiber,25.0,5,5,2,2.2285999999999997,8.914399999999999,43.1,0.0,3
+replication,GA-Meal,Vegetarian,7,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,2,1.0645600000000008,7.097066666666673,22.80000000000001,0.0,4
+replication,GA-Meal,Vegetarian,7,lower,Vitamina C,Vitamin C,75.0,5,0,1,4.216999999999999,5.622666666666665,28.113333333333326,0.0,5
+replication,GA-Meal,Vegetarian,7,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.049799999999999976,3.8307692307692287,19.153846153846143,0.0,6
+replication,GA-Meal,Vegetarian,7,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,6.579000000000008,2.9240000000000035,8.77333333333335,0.0,7
+replication,GA-Meal,Vegetarian,7,lower,Energia,Energy,1900.0,5,5,1,44.219999999999985,2.3273684210526304,11.636842105263154,0.0,8
+replication,GA-Meal,Vegetarian,7,lower,Magnésio,Magnesium,310.0,5,5,1,7.179999999999995,2.316129032258063,11.580645161290315,0.0,9
+replication,GA-Meal,Vegetarian,7,lower,Cálcio,Calcium,1000.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,upper,Sódio,Sodium,2000.0,5,2,3,214.90519999999998,10.745259999999998,28.951499999999985,5.716425000000004,1
+replication,GA-Meal,Vegetarian,7,upper,Lipídios,Lipids,77.8,5,5,3,4.6730000000000045,6.006426735218515,11.133676092544995,0.0,2
+replication,GA-Meal,Vegetarian,7,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,7,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,lower,Vitamina D,Vitamin D,15.0,5,5,5,4.587000000000001,30.580000000000002,55.38,30.58,1
+replication,GA-Meal,Vegetarian,8,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,3.3440000000000007,22.29333333333334,46.96,0.0,2
+replication,GA-Meal,Vegetarian,8,lower,Vitamina C,Vitamin C,75.0,5,0,1,8.506,11.341333333333333,56.70666666666666,0.0,3
+replication,GA-Meal,Vegetarian,8,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,24.7378,10.994577777777778,54.972888888888896,0.0,4
+replication,GA-Meal,Vegetarian,8,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.12999999999999998,9.999999999999998,49.999999999999986,0.0,5
+replication,GA-Meal,Vegetarian,8,lower,Fibra alimentar,Fiber,25.0,5,4,1,2.1528,8.6112,43.056,0.0,6
+replication,GA-Meal,Vegetarian,8,lower,Energia,Energy,1900.0,5,5,3,106.5900000000001,5.610000000000006,16.17894736842107,0.0,7
+replication,GA-Meal,Vegetarian,8,lower,Tiamina,Thiamin,1.1,5,0,1,0.04800000000000002,4.363636363636366,21.818181818181827,0.0,8
+replication,GA-Meal,Vegetarian,8,lower,Magnésio,Magnesium,310.0,5,5,2,10.58080000000001,3.413161290322584,11.52903225806452,0.0,9
+replication,GA-Meal,Vegetarian,8,lower,Proteína,Protein,58.4,5,5,1,0.8824000000000026,1.5109589041095937,7.554794520547968,0.0,10
+replication,GA-Meal,Vegetarian,8,lower,Niacina,Niacin,14.0,5,0,1,0.0988000000000003,0.705714285714288,3.5285714285714396,0.0,11
+replication,GA-Meal,Vegetarian,8,lower,Cálcio,Calcium,1000.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,8,upper,Sódio,Sodium,2000.0,5,1,4,165.08250000000015,8.254125000000007,18.233300000000032,5.639375000000018,1
+replication,GA-Meal,Vegetarian,8,upper,Lipídios,Lipids,77.8,5,5,1,4.502399999999997,5.787146529562978,28.93573264781489,0.0,2
+replication,GA-Meal,Vegetarian,8,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,9.615000000000009,2.9584615384615414,14.792307692307705,0.0,3
+replication,GA-Meal,Vegetarian,8,upper,Energia,Energy,2100.0,5,5,2,37.58000000000011,1.7895238095238148,7.421428571428589,0.0,4
+replication,GA-Meal,Vegetarian,8,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Vitamina D,Vitamin D,15.0,5,3,5,3.9348199999999998,26.23213333333333,40.75333333333333,26.232133333333334,1
+replication,GA-Meal,Vegetarian,9,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,1.5033999999999996,10.022666666666664,28.84,0.0,2
+replication,GA-Meal,Vegetarian,9,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.08759999999999998,6.738461538461537,33.692307692307686,0.0,3
+replication,GA-Meal,Vegetarian,9,lower,Cálcio,Calcium,1000.0,5,5,1,53.14499999999998,5.314499999999998,26.572499999999994,0.0,4
+replication,GA-Meal,Vegetarian,9,lower,Magnésio,Magnesium,310.0,5,5,1,10.291200000000003,3.319741935483872,16.59870967741936,0.0,5
+replication,GA-Meal,Vegetarian,9,lower,Energia,Energy,1900.0,5,5,2,49.15999999999999,2.587368421052631,7.478947368421048,0.0,6
+replication,GA-Meal,Vegetarian,9,lower,Carboidrato total,Carbohydrate,225.0,5,5,2,4.082080000000002,1.8142577777777786,7.381777777777782,0.0,7
+replication,GA-Meal,Vegetarian,9,lower,Niacina,Niacin,14.0,5,0,2,0.1083000000000002,0.77357142857143,3.146428571428585,0.0,8
+replication,GA-Meal,Vegetarian,9,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,1,1.8258000000000039,0.26082857142857196,1.30414285714286,0.0,9
+replication,GA-Meal,Vegetarian,9,lower,Fibra alimentar,Fiber,25.0,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,upper,Sódio,Sodium,2000.0,5,0,3,253.80569999999983,12.69028499999999,35.36199999999999,5.3836249999999835,1
+replication,GA-Meal,Vegetarian,9,upper,Lipídios,Lipids,77.8,5,5,2,3.234280000000001,4.1571722365038575,17.35398457583548,0.0,2
+replication,GA-Meal,Vegetarian,9,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,9,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,lower,Vitamina D,Vitamin D,15.0,5,5,5,4.550800000000001,30.33866666666667,41.38,30.33866666666667,1
+replication,GA-Meal,Vegetarian,10,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,2.6424,17.616,49.47333333333334,0.0,2
+replication,GA-Meal,Vegetarian,10,lower,Vitamina A (RAE),Vitamin A,700.0,5,2,2,57.7818,8.254542857142857,24.59057142857143,0.0,3
+replication,GA-Meal,Vegetarian,10,lower,Cálcio,Calcium,1000.0,5,4,1,50.82860000000003,5.082860000000004,25.414300000000015,0.0,4
+replication,GA-Meal,Vegetarian,10,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,0.0628,4.8307692307692305,24.15384615384615,0.0,5
+replication,GA-Meal,Vegetarian,10,lower,Fibra alimentar,Fiber,25.0,5,5,2,1.0176000000000003,4.070400000000001,11.231999999999998,0.0,6
+replication,GA-Meal,Vegetarian,10,lower,Niacina,Niacin,14.0,5,0,2,0.41679999999999956,2.977142857142854,12.57142857142857,0.0,7
+replication,GA-Meal,Vegetarian,10,lower,Carboidrato total,Carbohydrate,225.0,5,5,1,6.333200000000005,2.814755555555558,14.07377777777779,0.0,8
+replication,GA-Meal,Vegetarian,10,lower,Magnésio,Magnesium,310.0,5,5,1,6.85,2.2096774193548385,11.048387096774194,0.0,9
+replication,GA-Meal,Vegetarian,10,lower,Energia,Energy,1900.0,5,5,2,13.340000000000009,0.7021052631578952,3.4263157894736915,0.0,10
+replication,GA-Meal,Vegetarian,10,lower,Proteína,Protein,58.4,5,5,1,0.285799999999999,0.4893835616438339,2.4469178082191694,0.0,11
+replication,GA-Meal,Vegetarian,10,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,upper,Sódio,Sodium,2000.0,5,0,3,235.26979999999986,11.763489999999992,24.75549999999996,7.878205000000003,1
+replication,GA-Meal,Vegetarian,10,upper,Lipídios,Lipids,77.8,5,5,1,3.6400000000000063,4.678663239074559,23.393316195372794,0.0,2
+replication,GA-Meal,Vegetarian,10,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,GA-Meal,Vegetarian,10,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.5509999999999309,0.055099999999993085,0.055099999999993085,0.055099999999993085,1
+replication,LP-Food,Regular,1,lower,Proteína,Protein,58.4,5,5,5,0.023169999999986146,0.039674657534222856,0.039674657534222856,0.039674657534222856,2
+replication,LP-Food,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,5,5,0.0029999999999983373,0.019999999999988916,0.019999999999988916,0.019999999999988916,3
+replication,LP-Food,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Tiamina,Thiamin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Regular,1,upper,Sódio,Sodium,2000.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.4860999999999649,0.04860999999999649,0.04860999999999649,0.04860999999999649,1
+replication,LP-Food,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,5,5,0.005410000000001247,0.03606666666667498,0.03606666666667498,0.03606666666667498,2
+replication,LP-Food,Vegan,1,lower,Proteína,Protein,58.4,5,5,5,0.01319000000000159,0.022585616438358887,0.022585616438358887,0.022585616438358887,3
+replication,LP-Food,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Energia,Energy,1900.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Tiamina,Thiamin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,upper,Sódio,Sodium,2000.0,5,0,5,0.037000000000261934,0.0018500000000130968,0.0018500000000130968,0.0018500000000130968,1
+replication,LP-Food,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegan,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,0,5,0.22900000000004184,0.022900000000004184,0.022900000000004184,0.022900000000004184,1
+replication,LP-Food,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,5,0.012219999999992126,0.020924657534233095,0.020924657534233095,0.020924657534233095,2
+replication,LP-Food,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,5,0.2639999999998963,0.013894736842099806,0.013894736842099806,0.013894736842099806,3
+replication,LP-Food,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,5,0.0011900000000011346,0.007933333333340897,0.007933333333340897,0.007933333333340897,4
+replication,LP-Food,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,0,5,0.007000000000061846,0.0003500000000030923,0.0003500000000030923,0.0003500000000030923,1
+replication,LP-Food,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Food,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Vitamina D,Vitamin D,15.0,5,0,2,3.6806000000000005,24.537333333333336,67.89333333333335,0.0,1
+replication,LP-Meal,Regular,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,2.5220000000000002,16.813333333333336,50.46,0.0,2
+replication,LP-Meal,Regular,1,lower,Cálcio,Calcium,1000.0,5,4,2,103.03540000000001,10.303540000000002,31.442200000000003,0.0,3
+replication,LP-Meal,Regular,1,lower,Lipídios,Lipids,44.4,5,5,2,3.859399999999998,8.69234234234234,35.3018018018018,0.0,4
+replication,LP-Meal,Regular,1,lower,Energia,Energy,1900.0,5,5,2,118.40000000000005,6.2315789473684235,19.042105263157904,0.0,5
+replication,LP-Meal,Regular,1,lower,Magnésio,Magnesium,310.0,5,5,3,17.323000000000008,5.588064516129034,19.741935483870975,0.0,6
+replication,LP-Meal,Regular,1,lower,Riboflavina,Riboflavin,1.1,5,0,3,0.060000000000000074,5.45454545454546,9.545454545454552,0.0,7
+replication,LP-Meal,Regular,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,0.055200000000000006,4.246153846153846,10.384615384615385,0.0,8
+replication,LP-Meal,Regular,1,lower,Proteína,Protein,58.4,5,5,1,0.9706000000000004,1.6619863013698635,8.309931506849319,0.0,9
+replication,LP-Meal,Regular,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,upper,Lipídios,Lipids,77.8,5,5,3,20.69839999999999,26.60462724935731,47.867609254498696,4.471722365038559,1
+replication,LP-Meal,Regular,1,upper,Energia,Energy,2100.0,5,5,3,173.94000000000005,8.282857142857146,18.599999999999998,0.0,2
+replication,LP-Meal,Regular,1,upper,Sódio,Sodium,2000.0,5,0,4,124.75959999999995,6.237979999999998,8.923699999999986,2.58599999999999,3
+replication,LP-Meal,Regular,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Regular,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Vitamina D,Vitamin D,15.0,5,4,5,8.58,57.2,62.666666666666664,57.2,1
+replication,LP-Meal,Vegan,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,116.44519999999996,16.635028571428563,25.268142857142852,0.0,2
+replication,LP-Meal,Vegan,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,4,1.5783999999999998,10.522666666666664,37.67333333333333,1.6440000000000055,3
+replication,LP-Meal,Vegan,1,lower,Cálcio,Calcium,1000.0,5,5,1,57.372,5.7372,28.686,0.6392000000000053,4
+replication,LP-Meal,Vegan,1,lower,Proteína,Protein,58.4,5,5,3,2.0166000000000013,3.4530821917808243,6.422945205479449,0.6503424657534298,5
+replication,LP-Meal,Vegan,1,lower,Energia,Energy,1900.0,5,5,2,34.0,1.7894736842105263,4.473684210526316,0.0,6
+replication,LP-Meal,Vegan,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Magnésio,Magnesium,310.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegan,1,upper,Lipídios,Lipids,77.8,5,5,1,14.021399999999996,18.02236503856041,90.11182519280204,0.0,1
+replication,LP-Meal,Vegan,1,upper,Sódio,Sodium,2000.0,5,4,2,142.85,7.1425,20.27204999999999,0.5256200000000035,2
+replication,LP-Meal,Vegan,1,upper,Energia,Energy,2100.0,5,5,1,119.61999999999998,5.696190476190475,28.480952380952377,0.0,3
+replication,LP-Meal,Vegan,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,8.795600000000002,2.7063384615384622,13.53169230769231,0.0,4
+replication,LP-Meal,Vegan,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,106.77919999999999,15.254171428571427,24.25514285714285,0.0,1
+replication,LP-Meal,Vegetarian,1,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,1.2137999999999998,8.091999999999999,23.59999999999999,3.4359999999999977,2
+replication,LP-Meal,Vegetarian,1,lower,Vitamina D,Vitamin D,15.0,5,5,1,0.507,3.3800000000000003,16.9,0.0,3
+replication,LP-Meal,Vegetarian,1,lower,Magnésio,Magnesium,310.0,5,5,1,10.280000000000006,3.3161290322580665,16.580645161290334,2.3395483870967837,4
+replication,LP-Meal,Vegetarian,1,lower,Energia,Energy,1900.0,5,5,1,8.4,0.4421052631578947,2.210526315789474,0.0,5
+replication,LP-Meal,Vegetarian,1,lower,Cálcio,Calcium,1000.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Carboidrato total,Carbohydrate,225.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Fibra alimentar,Fiber,25.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Lipídios,Lipids,44.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Niacina,Niacin,14.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Proteína,Protein,58.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Riboflavina,Riboflavin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Tiamina,Thiamin,1.1,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Vitamina B12,Vitamin B12,2.4,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,lower,Vitamina C,Vitamin C,75.0,5,0,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,upper,Lipídios,Lipids,77.8,5,5,3,2.3148000000000026,2.975321336760929,4.958868894601548,0.0,1
+replication,LP-Meal,Vegetarian,1,upper,Energia,Energy,2100.0,5,5,3,60.65999999999995,2.888571428571426,4.81428571428571,0.23619047619047792,2
+replication,LP-Meal,Vegetarian,1,upper,Sódio,Sodium,2000.0,5,0,4,49.310400000000115,2.465520000000006,5.305650000000014,0.0,3
+replication,LP-Meal,Vegetarian,1,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0,0.0,0.0,0.0,0
+replication,LP-Meal,Vegetarian,1,upper,Proteína,Protein,175.0,5,5,0,0.0,0.0,0.0,0.0,0

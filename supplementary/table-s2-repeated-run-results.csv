@@ -1,0 +1,7 @@
+﻿formulation,profile,n,carbon_mean,carbon_sd,energy_mean,energy_sd,diversity_mean,diversity_sd
+GA-Food,Regular,10,3780.6,544.5,1920.6,37.5,53.4,4.1
+GA-Food,Vegetarian,10,2717.1,197.5,1935.7,71.3,56.0,4.1
+GA-Food,Vegan,10,1756.7,155.4,1966.5,35.3,59.7,4.9
+GA-Meal,Regular,10,4446.1,950.9,1980.5,56.0,54.2,4.4
+GA-Meal,Vegetarian,10,2739.0,175.7,1940.3,42.5,56.5,5.1
+GA-Meal,Vegan,10,1639.0,229.5,1931.3,49.1,57.9,4.7

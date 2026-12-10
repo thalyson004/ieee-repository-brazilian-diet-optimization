@@ -1,0 +1,109 @@
+﻿method,profile,direction,nutrient,nutrient_en,bound,days,complete_days,violating_days,mean_daily_relative_violation_pct
+Base,Regular,lower,Vitamina D,Vitamin D,15.0,250,63,248,80.61121333333334
+Base,Regular,lower,Vitamina A (RAE),Vitamin A,700.0,250,10,146,19.04358342857143
+Base,Regular,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,250,20,245,54.25413866666667
+Base,Regular,lower,Vitamina B6,Vitamin B6,1.3,250,0,237,49.54107692307693
+Base,Regular,lower,Vitamina B12,Vitamin B12,2.4,250,92,7,0.8031666666666667
+Base,Regular,upper,Sódio,Sodium,2000.0,250,11,151,13.8469795
+Base,Regular,upper,Lipídios,Lipids,77.8,250,167,41,5.258766066838047
+Base,Regular,upper,Energia,Energy,2100.0,250,250,42,2.317904761904761
+Base,Regular,upper,Carboidrato total,Carbohydrate,325.0,250,250,2,0.21782276923076907
+Base,Vegetarian,lower,Vitamina D,Vitamin D,15.0,250,88,250,81.47576
+Base,Vegetarian,lower,Vitamina A (RAE),Vitamin A,700.0,250,38,112,8.7359736
+Base,Vegetarian,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,250,30,220,41.830224
+Base,Vegetarian,lower,Vitamina B6,Vitamin B6,1.3,250,0,218,44.014584615384614
+Base,Vegetarian,lower,Vitamina B12,Vitamin B12,2.4,250,81,57,6.540483333333333
+Base,Vegetarian,upper,Sódio,Sodium,2000.0,250,31,192,20.034935099999995
+Base,Vegetarian,upper,Lipídios,Lipids,77.8,250,194,81,20.27167095115681
+Base,Vegetarian,upper,Energia,Energy,2100.0,250,250,72,6.806371428571427
+Base,Vegetarian,upper,Carboidrato total,Carbohydrate,325.0,250,250,20,2.3989606153846155
+Base,Vegan,lower,Vitamina D,Vitamin D,15.0,250,24,250,98.26064
+Base,Vegan,lower,Vitamina A (RAE),Vitamin A,700.0,250,29,166,32.09379857142857
+Base,Vegan,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,250,5,205,35.16071733333333
+Base,Vegan,lower,Vitamina B6,Vitamin B6,1.3,250,0,170,24.573999999999998
+Base,Vegan,lower,Vitamina B12,Vitamin B12,2.4,250,50,212,76.35983333333334
+Base,Vegan,upper,Sódio,Sodium,2000.0,250,1,68,4.6000984
+Base,Vegan,upper,Lipídios,Lipids,77.8,250,195,109,28.392118251928018
+Base,Vegan,upper,Energia,Energy,2100.0,250,250,121,14.588209523809523
+Base,Vegan,upper,Carboidrato total,Carbohydrate,325.0,250,250,100,10.562467692307692
+GA-Food,Regular,lower,Vitamina D,Vitamin D,15.0,5,4,2,31.353333333333335
+GA-Food,Regular,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,32.20285714285714
+GA-Food,Regular,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,3,21.761999999999997
+GA-Food,Regular,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,18.115384615384613
+GA-Food,Regular,lower,Vitamina B12,Vitamin B12,2.4,5,4,1,4.591666666666664
+GA-Food,Regular,upper,Sódio,Sodium,2000.0,5,1,3,50.62377499999999
+GA-Food,Regular,upper,Lipídios,Lipids,77.8,5,3,2,16.787917737789208
+GA-Food,Regular,upper,Energia,Energy,2100.0,5,5,2,7.553809523809525
+GA-Food,Regular,upper,Carboidrato total,Carbohydrate,325.0,5,5,0,0.0
+GA-Food,Vegetarian,lower,Vitamina D,Vitamin D,15.0,5,1,5,69.95866666666667
+GA-Food,Vegetarian,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,0,0.0
+GA-Food,Vegetarian,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,9.783999999999999
+GA-Food,Vegetarian,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,8.215384615384616
+GA-Food,Vegetarian,lower,Vitamina B12,Vitamin B12,2.4,5,2,1,4.0500000000000025
+GA-Food,Vegetarian,upper,Sódio,Sodium,2000.0,5,1,4,23.430259999999997
+GA-Food,Vegetarian,upper,Lipídios,Lipids,77.8,5,5,0,0.0
+GA-Food,Vegetarian,upper,Energia,Energy,2100.0,5,5,1,3.869523809523811
+GA-Food,Vegetarian,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,6.640430769230768
+GA-Food,Vegan,lower,Vitamina D,Vitamin D,15.0,5,4,5,80.75333333333333
+GA-Food,Vegan,lower,Vitamina A (RAE),Vitamin A,700.0,5,1,1,11.21882857142857
+GA-Food,Vegan,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,1,3,23.366000000000007
+GA-Food,Vegan,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,18.115384615384613
+GA-Food,Vegan,lower,Vitamina B12,Vitamin B12,2.4,5,3,2,40.0
+GA-Food,Vegan,upper,Sódio,Sodium,2000.0,5,0,4,25.963189999999997
+GA-Food,Vegan,upper,Lipídios,Lipids,77.8,5,4,3,7.601028277634962
+GA-Food,Vegan,upper,Energia,Energy,2100.0,5,5,2,2.387619047619046
+GA-Food,Vegan,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,2.404
+GA-Meal,Regular,lower,Vitamina D,Vitamin D,15.0,5,4,4,39.092
+GA-Meal,Regular,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,21.181314285714286
+GA-Meal,Regular,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,3,3,18.948666666666668
+GA-Meal,Regular,lower,Vitamina B6,Vitamin B6,1.3,5,0,4,13.546153846153839
+GA-Meal,Regular,lower,Vitamina B12,Vitamin B12,2.4,5,5,1,0.8333333333333304
+GA-Meal,Regular,upper,Sódio,Sodium,2000.0,5,0,3,26.043404999999996
+GA-Meal,Regular,upper,Lipídios,Lipids,77.8,5,3,1,2.3560411311054006
+GA-Meal,Regular,upper,Energia,Energy,2100.0,5,5,2,3.5652380952380947
+GA-Meal,Regular,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,0.5038153846153853
+GA-Meal,Vegetarian,lower,Vitamina D,Vitamin D,15.0,5,2,5,64.192
+GA-Meal,Vegetarian,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,2,4.591571428571426
+GA-Meal,Vegetarian,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,0,0.0
+GA-Meal,Vegetarian,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0
+GA-Meal,Vegetarian,lower,Vitamina B12,Vitamin B12,2.4,5,2,0,0.0
+GA-Meal,Vegetarian,upper,Sódio,Sodium,2000.0,5,2,3,17.322454999999998
+GA-Meal,Vegetarian,upper,Lipídios,Lipids,77.8,5,4,0,0.0
+GA-Meal,Vegetarian,upper,Energia,Energy,2100.0,5,5,3,3.5528571428571403
+GA-Meal,Vegetarian,upper,Carboidrato total,Carbohydrate,325.0,5,5,2,5.6236307692307665
+GA-Meal,Vegan,lower,Vitamina D,Vitamin D,15.0,5,1,5,77.23466666666667
+GA-Meal,Vegan,lower,Vitamina A (RAE),Vitamin A,700.0,5,2,2,13.357742857142853
+GA-Meal,Vegan,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,4,22.301333333333332
+GA-Meal,Vegan,lower,Vitamina B6,Vitamin B6,1.3,5,0,1,14.23076923076923
+GA-Meal,Vegan,lower,Vitamina B12,Vitamin B12,2.4,5,2,2,23.4
+GA-Meal,Vegan,upper,Sódio,Sodium,2000.0,5,0,3,13.218905000000003
+GA-Meal,Vegan,upper,Lipídios,Lipids,77.8,5,5,2,5.158354755784063
+GA-Meal,Vegan,upper,Energia,Energy,2100.0,5,5,1,2.604761904761905
+GA-Meal,Vegan,upper,Carboidrato total,Carbohydrate,325.0,5,5,3,6.334153846153832
+LP-Meal,Regular,lower,Vitamina D,Vitamin D,15.0,5,0,2,18.581333333333333
+LP-Meal,Regular,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,3,30.694685714285715
+LP-Meal,Regular,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,8.698
+LP-Meal,Regular,lower,Vitamina B6,Vitamin B6,1.3,5,0,3,19.87692307692307
+LP-Meal,Regular,lower,Vitamina B12,Vitamin B12,2.4,5,0,0,0.0
+LP-Meal,Regular,upper,Sódio,Sodium,2000.0,5,0,4,15.564339999999993
+LP-Meal,Regular,upper,Lipídios,Lipids,77.8,5,5,3,0.4874035989717299
+LP-Meal,Regular,upper,Energia,Energy,2100.0,5,5,4,6.8485714285714305
+LP-Meal,Regular,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,8.45212307692308
+LP-Meal,Vegetarian,lower,Vitamina D,Vitamin D,15.0,5,4,5,39.45733333333333
+LP-Meal,Vegetarian,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,12.755199999999999
+LP-Meal,Vegetarian,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,2,2,5.718666666666669
+LP-Meal,Vegetarian,lower,Vitamina B6,Vitamin B6,1.3,5,0,0,0.0
+LP-Meal,Vegetarian,lower,Vitamina B12,Vitamin B12,2.4,5,4,0,0.0
+LP-Meal,Vegetarian,upper,Sódio,Sodium,2000.0,5,0,4,18.300050000000013
+LP-Meal,Vegetarian,upper,Lipídios,Lipids,77.8,5,5,2,11.406169665809768
+LP-Meal,Vegetarian,upper,Energia,Energy,2100.0,5,5,3,5.284761904761896
+LP-Meal,Vegetarian,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,2.2655384615384615
+LP-Meal,Vegan,lower,Vitamina D,Vitamin D,15.0,5,0,5,73.7
+LP-Meal,Vegan,lower,Vitamina A (RAE),Vitamin A,700.0,5,0,4,20.694971428571424
+LP-Meal,Vegan,lower,Alfa-tocoferol (Vitamina E),Vitamin E,15.0,5,0,2,12.782666666666666
+LP-Meal,Vegan,lower,Vitamina B6,Vitamin B6,1.3,5,0,2,10.092307692307694
+LP-Meal,Vegan,lower,Vitamina B12,Vitamin B12,2.4,5,0,2,18.999999999999996
+LP-Meal,Vegan,upper,Sódio,Sodium,2000.0,5,0,4,18.968200000000003
+LP-Meal,Vegan,upper,Lipídios,Lipids,77.8,5,5,1,6.821079691516711
+LP-Meal,Vegan,upper,Energia,Energy,2100.0,5,5,1,3.661428571428574
+LP-Meal,Vegan,upper,Carboidrato total,Carbohydrate,325.0,5,5,1,0.9183999999999987

@@ -1,0 +1,126 @@
+{
+  "settings": {
+    "study": "controlled-whole-meal-selection-10s",
+    "profiles": [
+      "regular",
+      "vegetariana",
+      "vegana"
+    ],
+    "conditions": [
+      "mean",
+      "daily"
+    ],
+    "runs_per_profile_condition": 10,
+    "seed_base": 20261205,
+    "bootstrap_seed": 20261205,
+    "bootstrap_resamples": 2000,
+    "days": 5,
+    "ga_time_limit_seconds": 10,
+    "solver_time_limit_seconds": 10,
+    "regular_diagnosis_time_limit_seconds": 60,
+    "solver_relative_gap": 1e-06,
+    "maximum_exact_solves": 7,
+    "nutrient_penalty_factor": 10007,
+    "carbon_reference_gco2eq_per_day": 2000,
+    "target_configuration": "configs/study-nutrition-protocol.json",
+    "candidate_exclusions": "configs/profile-exclusions.json",
+    "ga_generation_cap": null,
+    "ga_stagnation_stop": false,
+    "history": "improvements and approximately 0.25-second checkpoints",
+    "timing": "preparation and export excluded from search; finish the current GA generation at deadline",
+    "campaign_relationship": "same seeds and initial populations as controlled-meals; separate follow-up, not independent additional replicas",
+    "missing_nutrient_handling": "retain original calculator behavior: absent fields contribute zero",
+    "public_release": "pending author review"
+  },
+  "ga_operator_settings": {
+    "population_size": 60,
+    "plateau_tolerance": 1e-06,
+    "max_stagnation_generations": null,
+    "max_generations": null,
+    "hypermutation_trigger": 15,
+    "elitism_rate": 0.05,
+    "shortage_weight_base": 50.0,
+    "nutritional_criterion_weight": 1.0,
+    "environmental_criterion_weight": 1.0,
+    "active_footprints": [
+      "carbon_footprint"
+    ],
+    "footprint_weights": {
+      "carbon_footprint": 1.0,
+      "water_footprint": 1.0,
+      "ecological_footprint": 1.0
+    },
+    "footprint_normalization_references": {
+      "carbon_footprint": 2000.0,
+      "water_footprint": 1500.0,
+      "ecological_footprint": 10.0
+    },
+    "footprint_normalization_functions": {
+      "carbon_footprint": "ratio",
+      "water_footprint": "ratio",
+      "ecological_footprint": "ratio"
+    },
+    "big_m_penalty": 10000.0,
+    "meal_energy_share_penalty_weight": 0.0,
+    "default_global_mutation_rate": 0.05,
+    "default_local_mutation_rate": 0.15,
+    "hyper_global_mutation_rate": 0.15,
+    "hyper_local_mutation_rate": 0.3,
+    "crossover_strategy": "by_meal",
+    "enable_crossover_repair": false,
+    "repair_max_attempts_per_day": 12,
+    "meal_energy_share_limits": {
+      "Café da Manhã": {
+        "min": 0.15,
+        "max": 0.25
+      },
+      "Lanche da Manhã": {
+        "min": 0.0,
+        "max": 0.1
+      },
+      "Almoço": {
+        "min": 0.25,
+        "max": 0.35
+      },
+      "Lanche da Tarde": {
+        "min": 0.0,
+        "max": 0.15
+      },
+      "Jantar": {
+        "min": 0.2,
+        "max": 0.3
+      },
+      "Ceia": {
+        "min": 0.0,
+        "max": 0.1
+      }
+    },
+    "constructive_expansion_top_w": 0,
+    "constructive_expansion_sample_k": 0,
+    "enable_global_mutation": true,
+    "enable_local_mutation": false,
+    "local_mutation_operations": [],
+    "seed_with_base_chromosomes": true,
+    "resolution_label": "ag-refeicoes"
+  },
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "highs": "1.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "started_utc": "2026-12-10T16:30:50.110998+00:00",
+  "source_sha256": {
+    "src\\diet_optimization\\experiments\\timed_meals.py": "c1ed4f0ca78a4deca8a8b7aab0fc12c1c3a97bbd4a046b23fbe5969e29df1de8",
+    "src\\diet_optimization\\optimization\\timed_meals.py": "f36d6fbdf7736ba1c34dd6a206ead70bbacc0aef2eaa035a7ad0d46476c427f4",
+    "src\\diet_optimization\\experiments\\controlled_meals.py": "a9f934d8b875bc5077befbeab2a69506be79c9953c252702953f85683297cc04",
+    "src\\diet_optimization\\optimization\\controlled_meals.py": "cb570b7b8439bc88336f093d05aa20de788108f94e8895b633226ff56f16c6e6",
+    "configs\\controlled-meals-10s.json": "1a6cfb8e1f36353d863c069bdea153556ac0ed89b4ed6bd14fc9b417d20b65bf",
+    "configs\\study-nutrition-protocol.json": "ae8bb836fe37beb9f98f81d56a7d8f7eb039a1b2b2bd7b6da9ba906f76faa105",
+    "configs\\profile-exclusions.json": "b396d183ad2f94bf2ac8e70b74beb793aa36bcc1f68315a3c40b5bb7c02f68e6"
+  },
+  "status": "complete",
+  "finished_utc": "2026-12-10T16:41:34.188709+00:00",
+  "ga_runs": 60,
+  "milp_references": 6,
+  "exact_solves": 7
+}

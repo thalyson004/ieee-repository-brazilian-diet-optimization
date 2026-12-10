@@ -1,0 +1,18 @@
+{
+  "solver_status": "optimal",
+  "one_day_incumbent": 0.04707490616966602,
+  "one_day_dual_bound": 0.04707490616966602,
+  "one_day_relative_gap": 0.0,
+  "best_saved_day": {
+    "collection": "prior-control",
+    "method": "MILP",
+    "condition": "daily",
+    "analysis": "comparison",
+    "run": 1,
+    "seed": null,
+    "day": 1,
+    "normalized_nutrient_deviation": 0.04707490616966587
+  },
+  "strict_daily_infeasibility_previously_certified": true,
+  "scope": "unchanged fixed regular-profile meals and recorded coefficients"
+}

@@ -1,0 +1,3712 @@
+[
+  {
+    "method": "LP-relaxation",
+    "condition": "mean",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 0,
+    "status": "optimal",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 0.0487278000000515,
+    "solver_objective": 0.9833533898206697,
+    "dual_bound": null,
+    "relative_gap": null,
+    "nodes": null,
+    "maximum_normalized_constraint_residual": 4.440892098500626e-16,
+    "maximum_integrality_residual": 0.3350835976583506,
+    "profile": "regular",
+    "analysis": "strict-mean-continuous"
+  },
+  {
+    "method": "MILP",
+    "condition": "mean",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 1,
+    "status": "limit_reached",
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "duration_seconds": 60.02530470000056,
+    "solver_objective": 1.0099999999999927,
+    "dual_bound": 1.0071336897894625,
+    "relative_gap": 0.0028379309015150577,
+    "nodes": 91319.0,
+    "maximum_normalized_constraint_residual": 1.9806378759312793e-13,
+    "maximum_integrality_residual": 1.9806378759312793e-13,
+    "choices": [
+      88,
+      68,
+      31,
+      117,
+      151,
+      58,
+      88,
+      68,
+      89,
+      105,
+      151,
+      32,
+      71,
+      89,
+      128,
+      122,
+      151,
+      58,
+      71,
+      16,
+      128,
+      122,
+      151,
+      58,
+      88,
+      68,
+      128,
+      117,
+      151,
+      58
+    ],
+    "objective": 1.01,
+    "normalized_nutrient_deviation": 0.0,
+    "mean_normalized_nutrient_deviation": 0.0,
+    "daily_normalized_nutrient_deviation": 1.601584837306028,
+    "weighted_nutrient_penalty": 0.0,
+    "carbon_gco2eq_per_day": 2020.0,
+    "unique_foods": 26,
+    "mean_bounds_satisfied": 21,
+    "daily_bounds_satisfied": 73,
+    "mean_all_bounds_satisfied": true,
+    "days_all_bounds_satisfied": 0,
+    "all_days_all_bounds_satisfied": false,
+    "maximum_relative_daily_violation": 0.7762666666666667,
+    "daily_nutrients": [
+      {
+        "Energia": 1584.3999999999999,
+        "Carboidrato total": 291.43,
+        "Proteína": 74.404,
+        "Lipídios": 25.227,
+        "Fibra alimentar": 54.723,
+        "Vitamina A (RAE)": 3082.08,
+        "Vitamina C": 415.08000000000004,
+        "Vitamina D": 3.356,
+        "Alfa-tocoferol (Vitamina E)": 9.987,
+        "Tiamina": 0.994,
+        "Riboflavina": 0.555,
+        "Niacina": 27.584000000000003,
+        "Vitamina B6": 0.8190000000000002,
+        "Vitamina B12": 12.128,
+        "Cálcio": 404.204,
+        "Magnésio": 337.28499999999997,
+        "Sódio": 1469.2269999999999
+      },
+      {
+        "Energia": 1672.8999999999999,
+        "Carboidrato total": 293.358,
+        "Proteína": 71.96400000000001,
+        "Lipídios": 31.494999999999997,
+        "Fibra alimentar": 37.711000000000006,
+        "Vitamina A (RAE)": 1636.696,
+        "Vitamina C": 210.09500000000003,
+        "Vitamina D": 4.864000000000001,
+        "Alfa-tocoferol (Vitamina E)": 5.906999999999999,
+        "Tiamina": 1.177,
+        "Riboflavina": 2.407,
+        "Niacina": 29.487000000000002,
+        "Vitamina B6": 2.119,
+        "Vitamina B12": 2.9650000000000003,
+        "Cálcio": 650.695,
+        "Magnésio": 295.145,
+        "Sódio": 1827.3700000000001
+      },
+      {
+        "Energia": 2260.7,
+        "Carboidrato total": 278.54499999999996,
+        "Proteína": 65.23700000000001,
+        "Lipídios": 105.967,
+        "Fibra alimentar": 33.776,
+        "Vitamina A (RAE)": 1987.15,
+        "Vitamina C": 366.77,
+        "Vitamina D": 22.534999999999997,
+        "Alfa-tocoferol (Vitamina E)": 19.224,
+        "Tiamina": 1.479,
+        "Riboflavina": 0.995,
+        "Niacina": 22.565,
+        "Vitamina B6": 1.1360000000000001,
+        "Vitamina B12": 16.075,
+        "Cálcio": 1390.575,
+        "Magnésio": 271.41999999999996,
+        "Sódio": 2176.218
+      },
+      {
+        "Energia": 2337.1,
+        "Carboidrato total": 291.60499999999996,
+        "Proteína": 68.31700000000001,
+        "Lipídios": 107.707,
+        "Fibra alimentar": 35.724000000000004,
+        "Vitamina A (RAE)": 1987.15,
+        "Vitamina C": 367.04,
+        "Vitamina D": 22.534999999999997,
+        "Alfa-tocoferol (Vitamina E)": 19.224,
+        "Tiamina": 1.589,
+        "Riboflavina": 1.001,
+        "Niacina": 23.459000000000003,
+        "Vitamina B6": 1.1360000000000001,
+        "Vitamina B12": 16.075,
+        "Cálcio": 1400.1550000000002,
+        "Magnésio": 295.02,
+        "Sódio": 2177.1440000000002
+      },
+      {
+        "Energia": 2584.1,
+        "Carboidrato total": 325.955,
+        "Proteína": 75.709,
+        "Lipídios": 118.288,
+        "Fibra alimentar": 43.598,
+        "Vitamina A (RAE)": 1997.77,
+        "Vitamina C": 389.05500000000006,
+        "Vitamina D": 22.534999999999997,
+        "Alfa-tocoferol (Vitamina E)": 21.174,
+        "Tiamina": 1.7089999999999999,
+        "Riboflavina": 1.0099999999999998,
+        "Niacina": 25.946,
+        "Vitamina B6": 1.2940000000000003,
+        "Vitamina B12": 16.075,
+        "Cálcio": 1418.9700000000003,
+        "Magnésio": 351.495,
+        "Sódio": 2178.342
+      }
+    ],
+    "mean_nutrients": {
+      "Energia": 2087.84,
+      "Carboidrato total": 296.17859999999996,
+      "Proteína": 71.12620000000001,
+      "Lipídios": 77.73679999999999,
+      "Fibra alimentar": 41.10640000000001,
+      "Vitamina A (RAE)": 2138.1692,
+      "Vitamina C": 349.60800000000006,
+      "Vitamina D": 15.164999999999997,
+      "Alfa-tocoferol (Vitamina E)": 15.103199999999998,
+      "Tiamina": 1.3896000000000002,
+      "Riboflavina": 1.1936,
+      "Niacina": 25.808200000000006,
+      "Vitamina B6": 1.3008000000000002,
+      "Vitamina B12": 12.663599999999999,
+      "Cálcio": 1052.9198000000001,
+      "Magnésio": 310.073,
+      "Sódio": 1965.6601999999998
+    },
+    "bound_deviations": [
+      {
+        "nutrient": "Energia",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.1661052631578948
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.4318243243243243
+      },
+      {
+        "nutrient": "Fibra alimentar",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina A (RAE)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina C",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina D",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.7762666666666667
+      },
+      {
+        "nutrient": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.6062
+      },
+      {
+        "nutrient": "Tiamina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.09636363636363644
+      },
+      {
+        "nutrient": "Riboflavina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 4,
+        "maximum_relative_daily_violation": 0.4954545454545454
+      },
+      {
+        "nutrient": "Niacina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B6",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 4,
+        "maximum_relative_daily_violation": 0.3699999999999999
+      },
+      {
+        "nutrient": "Vitamina B12",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Cálcio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.5957960000000001
+      },
+      {
+        "nutrient": "Magnésio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.12445161290322594
+      },
+      {
+        "nutrient": "Energia",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.2305238095238095
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.0029384615384614897
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.5204113110539846
+      },
+      {
+        "nutrient": "Sódio",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.08917100000000006
+      }
+    ],
+    "menu": {
+      "1": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, de amido de milho (maisena)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Bebida, café, infusão 10%, s/ açúcar",
+            "quantidade": "150"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Amendoim, grão, cru",
+            "quantidade": "20"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, atum, assado/grelhado, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Maçã, c/ casca, in natura",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "30"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Cebola, branca, assada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "2": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, de amido de milho (maisena)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Bebida, café, infusão 10%, s/ açúcar",
+            "quantidade": "150"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Amendoim, grão, cru",
+            "quantidade": "20"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Grão de bico, cozido, dreando, s/ óleo, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Carne, frango, coxa, s/ pele, cozida, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Beterraba, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Iogurte, natural",
+            "quantidade": "170"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Cebola, branca, assada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Biscoito, arroz",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "3": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, de amido de milho (maisena)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Bebida, café, infusão 10%, s/ açúcar",
+            "quantidade": "150"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Maçã, c/ casca, in natura",
+            "quantidade": "130"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Baba de moça",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "15"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [],
+        "Jantar": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Cebola, branca, assada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "4": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, de amido de milho (maisena)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Bebida, café, infusão 10%, s/ açúcar",
+            "quantidade": "150"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Maçã, c/ casca, in natura",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "20"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Baba de moça",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "15"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [],
+        "Jantar": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Cebola, branca, assada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "5": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, de amido de milho (maisena)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Bebida, café, infusão 10%, s/ açúcar",
+            "quantidade": "150"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Amendoim, grão, cru",
+            "quantidade": "20"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Baba de moça",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "15"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Maçã, c/ casca, in natura",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "30"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Cebola, branca, assada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Abobrinha, italiana, c/ casca, refogada (c/ óleo, cebola e alho), c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "200"
+          }
+        ]
+      }
+    },
+    "profile": "regular",
+    "analysis": "strict-mean-integer"
+  },
+  {
+    "method": "MILP",
+    "condition": "daily",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 2,
+    "status": "infeasible",
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "duration_seconds": 11.182913600001484,
+    "solver_objective": null,
+    "dual_bound": null,
+    "relative_gap": null,
+    "nodes": null,
+    "profile": "regular",
+    "analysis": "strict-daily-integer"
+  },
+  {
+    "method": "MILP",
+    "condition": "daily",
+    "strict": false,
+    "nutrition_only": true,
+    "status_code": 1,
+    "status": "limit_reached",
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "duration_seconds": 60.046519600000465,
+    "solver_objective": 0.06256264591655251,
+    "dual_bound": 0.0,
+    "relative_gap": 1.0,
+    "nodes": 2919.0,
+    "maximum_normalized_constraint_residual": 2.220446049250313e-16,
+    "maximum_integrality_residual": 1.1102230246251565e-16,
+    "choices": [
+      74,
+      101,
+      22,
+      6,
+      131,
+      32,
+      74,
+      93,
+      22,
+      116,
+      131,
+      32,
+      74,
+      79,
+      22,
+      6,
+      131,
+      32,
+      74,
+      103,
+      22,
+      69,
+      131,
+      40,
+      74,
+      29,
+      22,
+      15,
+      131,
+      52
+    ],
+    "objective": 627.7883376869294,
+    "normalized_nutrient_deviation": 0.06256264591655135,
+    "mean_normalized_nutrient_deviation": 0.052945200000000116,
+    "daily_normalized_nutrient_deviation": 0.06256264591655135,
+    "weighted_nutrient_penalty": 626.0643976869294,
+    "carbon_gco2eq_per_day": 3447.88,
+    "unique_foods": 25,
+    "mean_bounds_satisfied": 20,
+    "daily_bounds_satisfied": 95,
+    "mean_all_bounds_satisfied": false,
+    "days_all_bounds_satisfied": 0,
+    "all_days_all_bounds_satisfied": false,
+    "maximum_relative_daily_violation": 0.08491800000000012,
+    "daily_nutrients": [
+      {
+        "Energia": 1996.1000000000001,
+        "Carboidrato total": 239.285,
+        "Proteína": 96.444,
+        "Lipídios": 78.86300000000001,
+        "Fibra alimentar": 28.843999999999998,
+        "Vitamina A (RAE)": 723.088,
+        "Vitamina C": 283.814,
+        "Vitamina D": 16.45,
+        "Alfa-tocoferol (Vitamina E)": 17.203,
+        "Tiamina": 1.2640000000000002,
+        "Riboflavina": 1.602,
+        "Niacina": 20.446,
+        "Vitamina B6": 1.359,
+        "Vitamina B12": 16.764,
+        "Cálcio": 1383.477,
+        "Magnésio": 408.34,
+        "Sódio": 2091.4809999999998
+      },
+      {
+        "Energia": 2042.6000000000001,
+        "Carboidrato total": 256.145,
+        "Proteína": 100.846,
+        "Lipídios": 74.72900000000001,
+        "Fibra alimentar": 29.329,
+        "Vitamina A (RAE)": 719.7879999999999,
+        "Vitamina C": 240.804,
+        "Vitamina D": 16.45,
+        "Alfa-tocoferol (Vitamina E)": 15.292,
+        "Tiamina": 1.5310000000000001,
+        "Riboflavina": 1.63,
+        "Niacina": 20.6,
+        "Vitamina B6": 1.297,
+        "Vitamina B12": 16.804000000000002,
+        "Cálcio": 1424.929,
+        "Magnésio": 433.1,
+        "Sódio": 2104.466
+      },
+      {
+        "Energia": 1974.6000000000001,
+        "Carboidrato total": 234.185,
+        "Proteína": 96.194,
+        "Lipídios": 78.763,
+        "Fibra alimentar": 28.328999999999997,
+        "Vitamina A (RAE)": 693.588,
+        "Vitamina C": 243.114,
+        "Vitamina D": 16.45,
+        "Alfa-tocoferol (Vitamina E)": 17.087999999999997,
+        "Tiamina": 1.249,
+        "Riboflavina": 1.582,
+        "Niacina": 19.936,
+        "Vitamina B6": 1.359,
+        "Vitamina B12": 16.764,
+        "Cálcio": 1375.977,
+        "Magnésio": 400.24,
+        "Sódio": 2090.6759999999995
+      },
+      {
+        "Energia": 2013.6,
+        "Carboidrato total": 249.00500000000002,
+        "Proteína": 94.30200000000002,
+        "Lipídios": 78.623,
+        "Fibra alimentar": 33.235,
+        "Vitamina A (RAE)": 757.688,
+        "Vitamina C": 247.95399999999998,
+        "Vitamina D": 16.45,
+        "Alfa-tocoferol (Vitamina E)": 15.573999999999998,
+        "Tiamina": 1.234,
+        "Riboflavina": 1.1280000000000001,
+        "Niacina": 15.687,
+        "Vitamina B6": 1.4140000000000001,
+        "Vitamina B12": 16.764,
+        "Cálcio": 1440.2330000000002,
+        "Magnésio": 418.14,
+        "Sódio": 2072.993
+      },
+      {
+        "Energia": 2086.3,
+        "Carboidrato total": 273.28499999999997,
+        "Proteína": 101.08400000000002,
+        "Lipídios": 71.824,
+        "Fibra alimentar": 29.108,
+        "Vitamina A (RAE)": 789.9279999999999,
+        "Vitamina C": 139.424,
+        "Vitamina D": 16.45,
+        "Alfa-tocoferol (Vitamina E)": 15.291,
+        "Tiamina": 1.4090000000000003,
+        "Riboflavina": 1.108,
+        "Niacina": 18.7,
+        "Vitamina B6": 1.4589999999999999,
+        "Vitamina B12": 17.823999999999998,
+        "Cálcio": 1634.01,
+        "Magnésio": 403.69500000000005,
+        "Sódio": 2169.8360000000002
+      }
+    ],
+    "mean_nutrients": {
+      "Energia": 2022.64,
+      "Carboidrato total": 250.381,
+      "Proteína": 97.77400000000002,
+      "Lipídios": 76.56040000000002,
+      "Fibra alimentar": 29.769,
+      "Vitamina A (RAE)": 736.816,
+      "Vitamina C": 231.02200000000002,
+      "Vitamina D": 16.45,
+      "Alfa-tocoferol (Vitamina E)": 16.089599999999997,
+      "Tiamina": 1.3374000000000001,
+      "Riboflavina": 1.4100000000000001,
+      "Niacina": 19.073800000000002,
+      "Vitamina B6": 1.3776,
+      "Vitamina B12": 16.983999999999998,
+      "Cálcio": 1451.7252,
+      "Magnésio": 412.7030000000001,
+      "Sódio": 2105.8904
+    },
+    "bound_deviations": [
+      {
+        "nutrient": "Energia",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Fibra alimentar",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina A (RAE)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.00916000000000005
+      },
+      {
+        "nutrient": "Vitamina C",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina D",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Tiamina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Riboflavina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Niacina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B6",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.002307692307692395
+      },
+      {
+        "nutrient": "Vitamina B12",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Cálcio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Magnésio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Energia",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.013663239074550342
+      },
+      {
+        "nutrient": "Sódio",
+        "side": "upper",
+        "mean_relative_violation": 0.052945200000000116,
+        "violating_days": 5,
+        "maximum_relative_daily_violation": 0.08491800000000012
+      }
+    ],
+    "menu": {
+      "1": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Queijo, ricota, light",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Kiwi, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "200"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Iogurte, frutas, diet",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Amendoim, grão, cru",
+            "quantidade": "20"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "10"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Biscoito, arroz",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "2": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Queijo, ricota, light",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Kiwi, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Iogurte, frutas, diet",
+            "quantidade": "170"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "30"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "10"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Biscoito, arroz",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "3": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Queijo, ricota, light",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Kiwi, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Iogurte, frutas, diet",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Amendoim, grão, cru",
+            "quantidade": "20"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "10"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Biscoito, arroz",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "4": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Queijo, ricota, light",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Kiwi, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Banana, da terra, assada, s/ adição de ingredientes",
+            "quantidade": "120"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Iogurte, frutas, diet",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Morango, in natura",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Chia, semente, seca",
+            "quantidade": "10"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "10"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Abacate, polpa, in natura",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Bebida, chá, infusão, s/ açúcar (média de várias ervas)",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "5": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Queijo, ricota, light",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Kiwi, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Iogurte, frutas, diet",
+            "quantidade": "170"
+          },
+          {
+            "alimento": "Aveia, crua (média de diferentes tipos)",
+            "quantidade": "20"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Peixe, água doce, filé, grelhado/assado, s/ óleo, s/ sal (média de 7 espécies)",
+            "quantidade": "130"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "60"
+          },
+          {
+            "alimento": "Cenoura, s/ casca, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, desnatado, fluído (média de diferentes amostras)",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Pera, in natura",
+            "quantidade": "130"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Arroz, polido, cozido, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Peixe, água salgada, sardinha, filé, conserva, em óleo",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Alface, crua",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Azeite, oliva",
+            "quantidade": "10"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Banana, da terra, assada, s/ adição de ingredientes",
+            "quantidade": "120"
+          }
+        ]
+      }
+    },
+    "profile": "regular",
+    "analysis": "daily-minimum-normalized-nutrient-deviation"
+  },
+  {
+    "method": "LP-relaxation",
+    "condition": "mean",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 0,
+    "status": "optimal",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 0.04216679999990447,
+    "solver_objective": 1.087415108054049,
+    "dual_bound": null,
+    "relative_gap": null,
+    "nodes": null,
+    "maximum_normalized_constraint_residual": 2.220446049250313e-16,
+    "maximum_integrality_residual": 0.4399013069898502,
+    "profile": "vegetariana",
+    "analysis": "strict-mean-continuous"
+  },
+  {
+    "method": "MILP",
+    "condition": "mean",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 0,
+    "status": "optimal",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 1.9090424999994866,
+    "solver_objective": 1.101825,
+    "dual_bound": 1.1018249999999998,
+    "relative_gap": 0.0,
+    "nodes": 205.0,
+    "maximum_normalized_constraint_residual": 0.0,
+    "maximum_integrality_residual": 0.0,
+    "choices": [
+      62,
+      25,
+      93,
+      46,
+      29,
+      23,
+      62,
+      25,
+      127,
+      19,
+      29,
+      17,
+      62,
+      25,
+      138,
+      19,
+      29,
+      17,
+      62,
+      25,
+      127,
+      8,
+      29,
+      23,
+      62,
+      25,
+      38,
+      46,
+      29,
+      17
+    ],
+    "objective": 1.101825,
+    "normalized_nutrient_deviation": 0.0,
+    "mean_normalized_nutrient_deviation": 0.0,
+    "daily_normalized_nutrient_deviation": 0.22648711653536777,
+    "weighted_nutrient_penalty": 0.0,
+    "carbon_gco2eq_per_day": 2203.65,
+    "unique_foods": 24,
+    "mean_bounds_satisfied": 21,
+    "daily_bounds_satisfied": 89,
+    "mean_all_bounds_satisfied": true,
+    "days_all_bounds_satisfied": 0,
+    "all_days_all_bounds_satisfied": false,
+    "maximum_relative_daily_violation": 0.2425342857142857,
+    "daily_nutrients": [
+      {
+        "Energia": 2027.4,
+        "Carboidrato total": 274.50000000000006,
+        "Proteína": 77.35099999999998,
+        "Lipídios": 74.918,
+        "Fibra alimentar": 38.111,
+        "Vitamina A (RAE)": 735.35,
+        "Vitamina C": 201.48499999999999,
+        "Vitamina D": 16.06,
+        "Alfa-tocoferol (Vitamina E)": 14.171000000000001,
+        "Tiamina": 1.673,
+        "Riboflavina": 3.541,
+        "Niacina": 23.974999999999998,
+        "Vitamina B6": 1.8250000000000002,
+        "Vitamina B12": 7.085,
+        "Cálcio": 1389.265,
+        "Magnésio": 311.5350000000001,
+        "Sódio": 2098.348
+      },
+      {
+        "Energia": 2205.4,
+        "Carboidrato total": 301.14500000000004,
+        "Proteína": 86.326,
+        "Lipídios": 78.883,
+        "Fibra alimentar": 38.156,
+        "Vitamina A (RAE)": 848.667,
+        "Vitamina C": 164.64000000000001,
+        "Vitamina D": 15.205000000000002,
+        "Alfa-tocoferol (Vitamina E)": 17.517,
+        "Tiamina": 2.0685000000000002,
+        "Riboflavina": 3.782,
+        "Niacina": 24.644999999999996,
+        "Vitamina B6": 2.2720000000000002,
+        "Vitamina B12": 6.74,
+        "Cálcio": 1282.3200000000002,
+        "Magnésio": 382.02,
+        "Sódio": 2169.688
+      },
+      {
+        "Energia": 2155.9,
+        "Carboidrato total": 294.93,
+        "Proteína": 83.821,
+        "Lipídios": 76.593,
+        "Fibra alimentar": 35.638,
+        "Vitamina A (RAE)": 530.226,
+        "Vitamina C": 159.484,
+        "Vitamina D": 15.205000000000002,
+        "Alfa-tocoferol (Vitamina E)": 15.045,
+        "Tiamina": 2.0035,
+        "Riboflavina": 3.684,
+        "Niacina": 26.705999999999996,
+        "Vitamina B6": 2.097,
+        "Vitamina B12": 6.74,
+        "Cálcio": 1238.755,
+        "Magnésio": 291.59999999999997,
+        "Sódio": 2147.663
+      },
+      {
+        "Energia": 2151.8,
+        "Carboidrato total": 290.31500000000005,
+        "Proteína": 87.29599999999999,
+        "Lipídios": 77.703,
+        "Fibra alimentar": 39.483,
+        "Vitamina A (RAE)": 861.5670000000001,
+        "Vitamina C": 157.44000000000003,
+        "Vitamina D": 15.469000000000001,
+        "Alfa-tocoferol (Vitamina E)": 14.496,
+        "Tiamina": 2.091,
+        "Riboflavina": 3.786,
+        "Niacina": 27.032999999999994,
+        "Vitamina B6": 2.0620000000000003,
+        "Vitamina B12": 6.9,
+        "Cálcio": 1349.19,
+        "Magnésio": 364.1,
+        "Sódio": 2031.538
+      },
+      {
+        "Energia": 1950.1999999999998,
+        "Carboidrato total": 288.408,
+        "Proteína": 67.452,
+        "Lipídios": 64.14500000000001,
+        "Fibra alimentar": 36.293,
+        "Vitamina A (RAE)": 538.494,
+        "Vitamina C": 196.307,
+        "Vitamina D": 13.32,
+        "Alfa-tocoferol (Vitamina E)": 14.357999999999999,
+        "Tiamina": 1.7395,
+        "Riboflavina": 3.299,
+        "Niacina": 24.904999999999998,
+        "Vitamina B6": 1.7930000000000001,
+        "Vitamina B12": 5.875,
+        "Cálcio": 1326.68,
+        "Magnésio": 304.686,
+        "Sódio": 1542.6080000000002
+      }
+    ],
+    "mean_nutrients": {
+      "Energia": 2098.1400000000003,
+      "Carboidrato total": 289.85960000000006,
+      "Proteína": 80.44919999999999,
+      "Lipídios": 74.44839999999999,
+      "Fibra alimentar": 37.5362,
+      "Vitamina A (RAE)": 702.8608,
+      "Vitamina C": 175.87120000000002,
+      "Vitamina D": 15.0518,
+      "Alfa-tocoferol (Vitamina E)": 15.1174,
+      "Tiamina": 1.9151,
+      "Riboflavina": 3.6184000000000003,
+      "Niacina": 25.452799999999996,
+      "Vitamina B6": 2.0098,
+      "Vitamina B12": 6.667999999999999,
+      "Cálcio": 1317.2420000000002,
+      "Magnésio": 330.7882,
+      "Sódio": 1997.9690000000003
+    },
+    "bound_deviations": [
+      {
+        "nutrient": "Energia",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Fibra alimentar",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina A (RAE)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.2425342857142857
+      },
+      {
+        "nutrient": "Vitamina C",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina D",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.11199999999999997
+      },
+      {
+        "nutrient": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.05526666666666659
+      },
+      {
+        "nutrient": "Tiamina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Riboflavina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Niacina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B6",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B12",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Cálcio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Magnésio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 2,
+        "maximum_relative_daily_violation": 0.05935483870967753
+      },
+      {
+        "nutrient": "Energia",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 3,
+        "maximum_relative_daily_violation": 0.05019047619047624
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 1,
+        "maximum_relative_daily_violation": 0.013920308483290468
+      },
+      {
+        "nutrient": "Sódio",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 4,
+        "maximum_relative_daily_violation": 0.08484400000000004
+      }
+    ],
+    "menu": {
+      "1": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Arroz, integral, cozido, c/ óleo, cebolha e alho, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, carioca, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "2": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Abóbora, pescoço, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, c/ chocolate",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Torrada, trigo, integral",
+            "quantidade": "20"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "15"
+          }
+        ]
+      },
+      "3": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Macarrão, trigo, integral, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, c/ chocolate",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Torrada, trigo, integral",
+            "quantidade": "20"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "15"
+          }
+        ]
+      },
+      "4": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Abóbora, pescoço, s/ casca, s/ semente, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Cereais, granola, caseira",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "5": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Arroz com brócolis, c/ arroz polido, c/ sal",
+            "quantidade": "180"
+          },
+          {
+            "alimento": "Ervilha, grão, seca, partida, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Couve-flor, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Rabanete, c/ casca, cru",
+            "quantidade": "30"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "15"
+          }
+        ]
+      }
+    },
+    "profile": "vegetariana",
+    "analysis": "strict-mean-integer"
+  },
+  {
+    "method": "MILP",
+    "condition": "daily",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 0,
+    "status": "optimal",
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 2.2550343000002613,
+    "solver_objective": 1.1906499999999998,
+    "dual_bound": 1.1906499999999998,
+    "relative_gap": 0.0,
+    "nodes": 0.0,
+    "maximum_normalized_constraint_residual": 9.992007221626409e-15,
+    "maximum_integrality_residual": 9.992007221626409e-15,
+    "choices": [
+      62,
+      25,
+      131,
+      46,
+      29,
+      50,
+      62,
+      25,
+      131,
+      46,
+      29,
+      50,
+      62,
+      25,
+      131,
+      46,
+      29,
+      50,
+      62,
+      25,
+      131,
+      46,
+      29,
+      50,
+      62,
+      25,
+      131,
+      46,
+      29,
+      50
+    ],
+    "objective": 1.19065,
+    "normalized_nutrient_deviation": 0.0,
+    "mean_normalized_nutrient_deviation": 0.0,
+    "daily_normalized_nutrient_deviation": 0.0,
+    "weighted_nutrient_penalty": 0.0,
+    "carbon_gco2eq_per_day": 2381.3,
+    "unique_foods": 14,
+    "mean_bounds_satisfied": 21,
+    "daily_bounds_satisfied": 105,
+    "mean_all_bounds_satisfied": true,
+    "days_all_bounds_satisfied": 5,
+    "all_days_all_bounds_satisfied": true,
+    "maximum_relative_daily_violation": 0.0,
+    "daily_nutrients": [
+      {
+        "Energia": 2028.2000000000003,
+        "Carboidrato total": 282.16200000000003,
+        "Proteína": 75.684,
+        "Lipídios": 72.625,
+        "Fibra alimentar": 39.95,
+        "Vitamina A (RAE)": 1650.766,
+        "Vitamina C": 236.18,
+        "Vitamina D": 15.120000000000001,
+        "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+        "Tiamina": 1.7760000000000002,
+        "Riboflavina": 3.507,
+        "Niacina": 28.804999999999996,
+        "Vitamina B6": 1.7950000000000004,
+        "Vitamina B12": 6.805000000000001,
+        "Cálcio": 1414.06,
+        "Magnésio": 314.155,
+        "Sódio": 1991.248
+      },
+      {
+        "Energia": 2028.2000000000003,
+        "Carboidrato total": 282.16200000000003,
+        "Proteína": 75.684,
+        "Lipídios": 72.625,
+        "Fibra alimentar": 39.95,
+        "Vitamina A (RAE)": 1650.766,
+        "Vitamina C": 236.18,
+        "Vitamina D": 15.120000000000001,
+        "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+        "Tiamina": 1.7760000000000002,
+        "Riboflavina": 3.507,
+        "Niacina": 28.804999999999996,
+        "Vitamina B6": 1.7950000000000004,
+        "Vitamina B12": 6.805000000000001,
+        "Cálcio": 1414.06,
+        "Magnésio": 314.155,
+        "Sódio": 1991.248
+      },
+      {
+        "Energia": 2028.2000000000003,
+        "Carboidrato total": 282.16200000000003,
+        "Proteína": 75.684,
+        "Lipídios": 72.625,
+        "Fibra alimentar": 39.95,
+        "Vitamina A (RAE)": 1650.766,
+        "Vitamina C": 236.18,
+        "Vitamina D": 15.120000000000001,
+        "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+        "Tiamina": 1.7760000000000002,
+        "Riboflavina": 3.507,
+        "Niacina": 28.804999999999996,
+        "Vitamina B6": 1.7950000000000004,
+        "Vitamina B12": 6.805000000000001,
+        "Cálcio": 1414.06,
+        "Magnésio": 314.155,
+        "Sódio": 1991.248
+      },
+      {
+        "Energia": 2028.2000000000003,
+        "Carboidrato total": 282.16200000000003,
+        "Proteína": 75.684,
+        "Lipídios": 72.625,
+        "Fibra alimentar": 39.95,
+        "Vitamina A (RAE)": 1650.766,
+        "Vitamina C": 236.18,
+        "Vitamina D": 15.120000000000001,
+        "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+        "Tiamina": 1.7760000000000002,
+        "Riboflavina": 3.507,
+        "Niacina": 28.804999999999996,
+        "Vitamina B6": 1.7950000000000004,
+        "Vitamina B12": 6.805000000000001,
+        "Cálcio": 1414.06,
+        "Magnésio": 314.155,
+        "Sódio": 1991.248
+      },
+      {
+        "Energia": 2028.2000000000003,
+        "Carboidrato total": 282.16200000000003,
+        "Proteína": 75.684,
+        "Lipídios": 72.625,
+        "Fibra alimentar": 39.95,
+        "Vitamina A (RAE)": 1650.766,
+        "Vitamina C": 236.18,
+        "Vitamina D": 15.120000000000001,
+        "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+        "Tiamina": 1.7760000000000002,
+        "Riboflavina": 3.507,
+        "Niacina": 28.804999999999996,
+        "Vitamina B6": 1.7950000000000004,
+        "Vitamina B12": 6.805000000000001,
+        "Cálcio": 1414.06,
+        "Magnésio": 314.155,
+        "Sódio": 1991.248
+      }
+    ],
+    "mean_nutrients": {
+      "Energia": 2028.2000000000003,
+      "Carboidrato total": 282.16200000000003,
+      "Proteína": 75.684,
+      "Lipídios": 72.625,
+      "Fibra alimentar": 39.95,
+      "Vitamina A (RAE)": 1650.766,
+      "Vitamina C": 236.18,
+      "Vitamina D": 15.120000000000001,
+      "Alfa-tocoferol (Vitamina E)": 18.538999999999998,
+      "Tiamina": 1.7760000000000002,
+      "Riboflavina": 3.507,
+      "Niacina": 28.804999999999996,
+      "Vitamina B6": 1.7950000000000004,
+      "Vitamina B12": 6.8050000000000015,
+      "Cálcio": 1414.06,
+      "Magnésio": 314.155,
+      "Sódio": 1991.248
+    },
+    "bound_deviations": [
+      {
+        "nutrient": "Energia",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Fibra alimentar",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina A (RAE)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina C",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina D",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Tiamina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Riboflavina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Niacina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B6",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B12",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Cálcio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Magnésio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Energia",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Sódio",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      }
+    ],
+    "menu": {
+      "1": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, cozido, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "2": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, cozido, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "3": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, cozido, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "4": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, cozido, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "20"
+          }
+        ]
+      },
+      "5": {
+        "Café da Manhã": [
+          {
+            "alimento": "Mingau, farinha de cereais, c/ leite integral",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Goiaba, inteira, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Pequi, polpa, maduro, cru",
+            "quantidade": "50"
+          },
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "30"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Batata, doce, s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Lentilha, cozida, drenada, c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, cozido, c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Brócolos, flor, cozido, drenado, s/ óleo, c/ sal",
+            "quantidade": "80"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "250"
+          },
+          {
+            "alimento": "Banana, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Tapioca, sem manteiga, sem recheio",
+            "quantidade": "80"
+          },
+          {
+            "alimento": "Ovo, galinha, inteiro, frito (c/ óleo de soja), c/ sal",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tomate, in natura",
+            "quantidade": "100"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Leite, vaca, integral, fluído",
+            "quantidade": "200"
+          },
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "20"
+          }
+        ]
+      }
+    },
+    "profile": "vegetariana",
+    "analysis": "strict-daily-integer"
+  },
+  {
+    "method": "LP-relaxation",
+    "condition": "mean",
+    "strict": true,
+    "nutrition_only": false,
+    "status_code": 2,
+    "status": "infeasible",
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "duration_seconds": 0.03362139999990177,
+    "solver_objective": null,
+    "dual_bound": null,
+    "relative_gap": null,
+    "nodes": null,
+    "profile": "vegana",
+    "analysis": "strict-mean-continuous"
+  },
+  {
+    "profile": "vegana",
+    "analysis": "strict-mean-integer",
+    "status": "infeasible_by_relaxation",
+    "reason": "The feasible set is a subset of strict-mean-continuous, certified infeasible."
+  },
+  {
+    "profile": "vegana",
+    "analysis": "strict-daily-integer",
+    "status": "infeasible_by_relaxation",
+    "reason": "The feasible set is a subset of strict-mean-continuous, certified infeasible."
+  },
+  {
+    "method": "MILP",
+    "condition": "daily",
+    "strict": false,
+    "nutrition_only": true,
+    "status_code": 1,
+    "status": "limit_reached",
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "duration_seconds": 60.02930990000095,
+    "solver_objective": 0.6955259035087719,
+    "dual_bound": 0.6353066768584165,
+    "relative_gap": 0.08658085392156199,
+    "nodes": 3033.0,
+    "maximum_normalized_constraint_residual": 1.1102230246251565e-16,
+    "maximum_integrality_residual": 0.0,
+    "choices": [
+      86,
+      76,
+      43,
+      76,
+      17,
+      23,
+      86,
+      76,
+      43,
+      76,
+      17,
+      23,
+      86,
+      76,
+      43,
+      76,
+      17,
+      23,
+      86,
+      76,
+      43,
+      76,
+      17,
+      23,
+      86,
+      76,
+      43,
+      76,
+      17,
+      23
+    ],
+    "objective": 6960.978716412281,
+    "normalized_nutrient_deviation": 0.695525903508772,
+    "mean_normalized_nutrient_deviation": 0.695525903508772,
+    "daily_normalized_nutrient_deviation": 0.695525903508772,
+    "weighted_nutrient_penalty": 6960.127716412281,
+    "carbon_gco2eq_per_day": 1702.0,
+    "unique_foods": 17,
+    "mean_bounds_satisfied": 18,
+    "daily_bounds_satisfied": 90,
+    "mean_all_bounds_satisfied": false,
+    "days_all_bounds_satisfied": 0,
+    "all_days_all_bounds_satisfied": false,
+    "maximum_relative_daily_violation": 0.6266666666666666,
+    "daily_nutrients": [
+      {
+        "Energia": 1845.1,
+        "Carboidrato total": 305.40999999999997,
+        "Proteína": 70.158,
+        "Lipídios": 50.433,
+        "Fibra alimentar": 50.373,
+        "Vitamina A (RAE)": 813.8490000000002,
+        "Vitamina C": 289.51300000000003,
+        "Vitamina D": 5.6000000000000005,
+        "Alfa-tocoferol (Vitamina E)": 15.278999999999998,
+        "Tiamina": 2.202,
+        "Riboflavina": 2.54,
+        "Niacina": 15.638,
+        "Vitamina B6": 2.518,
+        "Vitamina B12": 2.4000000000000004,
+        "Cálcio": 1003.3699999999999,
+        "Magnésio": 575.9680000000001,
+        "Sódio": 2079.929
+      },
+      {
+        "Energia": 1845.1,
+        "Carboidrato total": 305.40999999999997,
+        "Proteína": 70.158,
+        "Lipídios": 50.433,
+        "Fibra alimentar": 50.373,
+        "Vitamina A (RAE)": 813.8490000000002,
+        "Vitamina C": 289.51300000000003,
+        "Vitamina D": 5.6000000000000005,
+        "Alfa-tocoferol (Vitamina E)": 15.278999999999998,
+        "Tiamina": 2.202,
+        "Riboflavina": 2.54,
+        "Niacina": 15.638,
+        "Vitamina B6": 2.518,
+        "Vitamina B12": 2.4000000000000004,
+        "Cálcio": 1003.3699999999999,
+        "Magnésio": 575.9680000000001,
+        "Sódio": 2079.929
+      },
+      {
+        "Energia": 1845.1,
+        "Carboidrato total": 305.40999999999997,
+        "Proteína": 70.158,
+        "Lipídios": 50.433,
+        "Fibra alimentar": 50.373,
+        "Vitamina A (RAE)": 813.8490000000002,
+        "Vitamina C": 289.51300000000003,
+        "Vitamina D": 5.6000000000000005,
+        "Alfa-tocoferol (Vitamina E)": 15.278999999999998,
+        "Tiamina": 2.202,
+        "Riboflavina": 2.54,
+        "Niacina": 15.638,
+        "Vitamina B6": 2.518,
+        "Vitamina B12": 2.4000000000000004,
+        "Cálcio": 1003.3699999999999,
+        "Magnésio": 575.9680000000001,
+        "Sódio": 2079.929
+      },
+      {
+        "Energia": 1845.1,
+        "Carboidrato total": 305.40999999999997,
+        "Proteína": 70.158,
+        "Lipídios": 50.433,
+        "Fibra alimentar": 50.373,
+        "Vitamina A (RAE)": 813.8490000000002,
+        "Vitamina C": 289.51300000000003,
+        "Vitamina D": 5.6000000000000005,
+        "Alfa-tocoferol (Vitamina E)": 15.278999999999998,
+        "Tiamina": 2.202,
+        "Riboflavina": 2.54,
+        "Niacina": 15.638,
+        "Vitamina B6": 2.518,
+        "Vitamina B12": 2.4000000000000004,
+        "Cálcio": 1003.3699999999999,
+        "Magnésio": 575.9680000000001,
+        "Sódio": 2079.929
+      },
+      {
+        "Energia": 1845.1,
+        "Carboidrato total": 305.40999999999997,
+        "Proteína": 70.158,
+        "Lipídios": 50.433,
+        "Fibra alimentar": 50.373,
+        "Vitamina A (RAE)": 813.8490000000002,
+        "Vitamina C": 289.51300000000003,
+        "Vitamina D": 5.6000000000000005,
+        "Alfa-tocoferol (Vitamina E)": 15.278999999999998,
+        "Tiamina": 2.202,
+        "Riboflavina": 2.54,
+        "Niacina": 15.638,
+        "Vitamina B6": 2.518,
+        "Vitamina B12": 2.4000000000000004,
+        "Cálcio": 1003.3699999999999,
+        "Magnésio": 575.9680000000001,
+        "Sódio": 2079.929
+      }
+    ],
+    "mean_nutrients": {
+      "Energia": 1845.1,
+      "Carboidrato total": 305.40999999999997,
+      "Proteína": 70.158,
+      "Lipídios": 50.433,
+      "Fibra alimentar": 50.373,
+      "Vitamina A (RAE)": 813.8490000000002,
+      "Vitamina C": 289.51300000000003,
+      "Vitamina D": 5.6000000000000005,
+      "Alfa-tocoferol (Vitamina E)": 15.279,
+      "Tiamina": 2.202,
+      "Riboflavina": 2.54,
+      "Niacina": 15.638,
+      "Vitamina B6": 2.518,
+      "Vitamina B12": 2.4000000000000004,
+      "Cálcio": 1003.3699999999999,
+      "Magnésio": 575.9680000000001,
+      "Sódio": 2079.929
+    },
+    "bound_deviations": [
+      {
+        "nutrient": "Energia",
+        "side": "lower",
+        "mean_relative_violation": 0.02889473684210531,
+        "violating_days": 5,
+        "maximum_relative_daily_violation": 0.02889473684210531
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Fibra alimentar",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina A (RAE)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina C",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina D",
+        "side": "lower",
+        "mean_relative_violation": 0.6266666666666666,
+        "violating_days": 5,
+        "maximum_relative_daily_violation": 0.6266666666666666
+      },
+      {
+        "nutrient": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Tiamina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Riboflavina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Niacina",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B6",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Vitamina B12",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Cálcio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Magnésio",
+        "side": "lower",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Energia",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Carboidrato total",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Proteína",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Lipídios",
+        "side": "upper",
+        "mean_relative_violation": 0.0,
+        "violating_days": 0,
+        "maximum_relative_daily_violation": 0.0
+      },
+      {
+        "nutrient": "Sódio",
+        "side": "upper",
+        "mean_relative_violation": 0.03996450000000004,
+        "violating_days": 5,
+        "maximum_relative_daily_violation": 0.03996450000000004
+      }
+    ],
+    "menu": {
+      "1": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tahini (pasta de gergelim)",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Coco, água",
+            "quantidade": "250"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Soja, tofu",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Couve, crua",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Beterraba, s/ casca, crua",
+            "quantidade": "60"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Soja, extrato, bebida, natural (média de diferentes amostras)",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "2": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tahini (pasta de gergelim)",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Coco, água",
+            "quantidade": "250"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Soja, tofu",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Couve, crua",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Beterraba, s/ casca, crua",
+            "quantidade": "60"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Soja, extrato, bebida, natural (média de diferentes amostras)",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "3": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tahini (pasta de gergelim)",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Coco, água",
+            "quantidade": "250"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Soja, tofu",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Couve, crua",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Beterraba, s/ casca, crua",
+            "quantidade": "60"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Soja, extrato, bebida, natural (média de diferentes amostras)",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "4": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tahini (pasta de gergelim)",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Coco, água",
+            "quantidade": "250"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Soja, tofu",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Couve, crua",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Beterraba, s/ casca, crua",
+            "quantidade": "60"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Soja, extrato, bebida, natural (média de diferentes amostras)",
+            "quantidade": "200"
+          }
+        ]
+      },
+      "5": {
+        "Café da Manhã": [
+          {
+            "alimento": "Pão, trigo, integral, forma (média de diferentes marcas)",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Tahini (pasta de gergelim)",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Bebida, chá, preto, infusão 5%, s/ açúcar",
+            "quantidade": "200"
+          }
+        ],
+        "Lanche da Manhã": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Coco, água",
+            "quantidade": "250"
+          }
+        ],
+        "Almoço": [
+          {
+            "alimento": "Mandioca (aipim, macaxeira), s/ casca, cozida, drenada, s/ óleo, c/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, fradinho, cozido (50% grão e 50% caldo), c/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Soja, tofu",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Couve, crua",
+            "quantidade": "100"
+          },
+          {
+            "alimento": "Beterraba, s/ casca, crua",
+            "quantidade": "60"
+          }
+        ],
+        "Lanche da Tarde": [
+          {
+            "alimento": "Amêndoa, torrada, c/ sal",
+            "quantidade": "30"
+          },
+          {
+            "alimento": "Mamão, Papaia, polpa, in natura",
+            "quantidade": "150"
+          }
+        ],
+        "Jantar": [
+          {
+            "alimento": "Quinoa, grão, cozida, s/ óleo, s/ sal",
+            "quantidade": "150"
+          },
+          {
+            "alimento": "Feijão, guandu, grão, seco, cozido (50% grão e 50% caldo), s/ óleo, cebola e alho, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Abóbora, moranga, s/ casca, s/ semente, assada, s/ óleo, c/ sal",
+            "quantidade": "120"
+          },
+          {
+            "alimento": "Acelga, crua",
+            "quantidade": "50"
+          }
+        ],
+        "Ceia": [
+          {
+            "alimento": "Cereal matinal, milho",
+            "quantidade": "40"
+          },
+          {
+            "alimento": "Soja, extrato, bebida, natural (média de diferentes amostras)",
+            "quantidade": "200"
+          }
+        ]
+      }
+    },
+    "profile": "vegana",
+    "analysis": "daily-minimum-normalized-nutrient-deviation"
+  }
+]

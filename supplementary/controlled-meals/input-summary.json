@@ -1,0 +1,582 @@
+[
+  {
+    "profile": "regular",
+    "base_plans": 50,
+    "seedable_base_plans": 50,
+    "excluded_occurrences": 0,
+    "excluded_food_names": [],
+    "candidates_by_slot": {
+      "Café da Manhã": 130,
+      "Lanche da Manhã": 105,
+      "Almoço": 158,
+      "Lanche da Tarde": 123,
+      "Jantar": 155,
+      "Ceia": 64
+    },
+    "unique_food_names": 187,
+    "unmatched_food_names": [
+      "Pimentão, cru"
+    ],
+    "missing_field_counts": {
+      "Energia": 1,
+      "Carboidrato total": 1,
+      "Proteína": 1,
+      "Lipídios": 1,
+      "Fibra alimentar": 4,
+      "Vitamina A (RAE)": 29,
+      "Vitamina C": 29,
+      "Vitamina D": 5,
+      "Alfa-tocoferol (Vitamina E)": 12,
+      "Tiamina": 41,
+      "Riboflavina": 57,
+      "Niacina": 77,
+      "Vitamina B6": 54,
+      "Vitamina B12": 4,
+      "Cálcio": 2,
+      "Magnésio": 1,
+      "Sódio": 14
+    },
+    "recorded_zero_counts": {
+      "Energia": 0,
+      "Carboidrato total": 20,
+      "Proteína": 5,
+      "Lipídios": 3,
+      "Fibra alimentar": 48,
+      "Vitamina A (RAE)": 27,
+      "Vitamina C": 44,
+      "Vitamina D": 127,
+      "Alfa-tocoferol (Vitamina E)": 7,
+      "Tiamina": 5,
+      "Riboflavina": 13,
+      "Niacina": 16,
+      "Vitamina B6": 17,
+      "Vitamina B12": 111,
+      "Cálcio": 1,
+      "Magnésio": 1,
+      "Sódio": 1
+    },
+    "nutrient_bounds": [
+      {
+        "name": "Energia",
+        "side": "lower",
+        "limit": 1900.0,
+        "normalizer": 1900.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "lower",
+        "limit": 225.0,
+        "normalizer": 225.0
+      },
+      {
+        "name": "Proteína",
+        "side": "lower",
+        "limit": 58.4,
+        "normalizer": 58.4
+      },
+      {
+        "name": "Lipídios",
+        "side": "lower",
+        "limit": 44.4,
+        "normalizer": 44.4
+      },
+      {
+        "name": "Fibra alimentar",
+        "side": "lower",
+        "limit": 25.0,
+        "normalizer": 25.0
+      },
+      {
+        "name": "Vitamina A (RAE)",
+        "side": "lower",
+        "limit": 700.0,
+        "normalizer": 700.0
+      },
+      {
+        "name": "Vitamina C",
+        "side": "lower",
+        "limit": 75.0,
+        "normalizer": 75.0
+      },
+      {
+        "name": "Vitamina D",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Tiamina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Riboflavina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Niacina",
+        "side": "lower",
+        "limit": 14.0,
+        "normalizer": 14.0
+      },
+      {
+        "name": "Vitamina B6",
+        "side": "lower",
+        "limit": 1.3,
+        "normalizer": 1.3
+      },
+      {
+        "name": "Vitamina B12",
+        "side": "lower",
+        "limit": 2.4,
+        "normalizer": 2.4
+      },
+      {
+        "name": "Cálcio",
+        "side": "lower",
+        "limit": 1000.0,
+        "normalizer": 1000.0
+      },
+      {
+        "name": "Magnésio",
+        "side": "lower",
+        "limit": 310.0,
+        "normalizer": 310.0
+      },
+      {
+        "name": "Energia",
+        "side": "upper",
+        "limit": 2100.0,
+        "normalizer": 2100.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "upper",
+        "limit": 325.0,
+        "normalizer": 325.0
+      },
+      {
+        "name": "Proteína",
+        "side": "upper",
+        "limit": 175.0,
+        "normalizer": 175.0
+      },
+      {
+        "name": "Lipídios",
+        "side": "upper",
+        "limit": 77.8,
+        "normalizer": 77.8
+      },
+      {
+        "name": "Sódio",
+        "side": "upper",
+        "limit": 2000.0,
+        "normalizer": 2000.0
+      }
+    ],
+    "source_hashes": {
+      "diets": "ab720c3beaf7348e2a15e645cf5cc712601be4bfa4deec046d7f55e3758e7e4f",
+      "tbca_map": "aa01989a953b70d91d97c52d5f8ed3cecb92a53b7eab39be87fd077d816e6a94",
+      "tbca_db": "e97bcbb744f42e40e3e53e872201b82a67384a23b170db8fabd7f89d60990c50",
+      "footprint_map": "5cf5853c4e396ee8bff7d13db696a9ce12fac2b65cd9135de095b1ab030c61af"
+    },
+    "conformity_interpretation": "calculated using recorded coefficients; missing fields contribute zero; recorded zeros are not evidence of complete composition coverage",
+    "niacin_units": "recorded mg, not verified niacin equivalents"
+  },
+  {
+    "profile": "vegetariana",
+    "base_plans": 50,
+    "seedable_base_plans": 50,
+    "excluded_occurrences": 10,
+    "excluded_food_names": [
+      "Omelete, frios, c/ sal"
+    ],
+    "candidates_by_slot": {
+      "Café da Manhã": 114,
+      "Lanche da Manhã": 107,
+      "Almoço": 139,
+      "Lanche da Tarde": 127,
+      "Jantar": 129,
+      "Ceia": 80
+    },
+    "unique_food_names": 206,
+    "unmatched_food_names": [],
+    "missing_field_counts": {
+      "Energia": 0,
+      "Carboidrato total": 0,
+      "Proteína": 0,
+      "Lipídios": 0,
+      "Fibra alimentar": 4,
+      "Vitamina A (RAE)": 16,
+      "Vitamina C": 33,
+      "Vitamina D": 8,
+      "Alfa-tocoferol (Vitamina E)": 16,
+      "Tiamina": 46,
+      "Riboflavina": 56,
+      "Niacina": 94,
+      "Vitamina B6": 55,
+      "Vitamina B12": 5,
+      "Cálcio": 1,
+      "Magnésio": 0,
+      "Sódio": 14
+    },
+    "recorded_zero_counts": {
+      "Energia": 0,
+      "Carboidrato total": 2,
+      "Proteína": 6,
+      "Lipídios": 5,
+      "Fibra alimentar": 32,
+      "Vitamina A (RAE)": 31,
+      "Vitamina C": 35,
+      "Vitamina D": 157,
+      "Alfa-tocoferol (Vitamina E)": 12,
+      "Tiamina": 5,
+      "Riboflavina": 15,
+      "Niacina": 19,
+      "Vitamina B6": 20,
+      "Vitamina B12": 143,
+      "Cálcio": 1,
+      "Magnésio": 1,
+      "Sódio": 1
+    },
+    "nutrient_bounds": [
+      {
+        "name": "Energia",
+        "side": "lower",
+        "limit": 1900.0,
+        "normalizer": 1900.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "lower",
+        "limit": 225.0,
+        "normalizer": 225.0
+      },
+      {
+        "name": "Proteína",
+        "side": "lower",
+        "limit": 58.4,
+        "normalizer": 58.4
+      },
+      {
+        "name": "Lipídios",
+        "side": "lower",
+        "limit": 44.4,
+        "normalizer": 44.4
+      },
+      {
+        "name": "Fibra alimentar",
+        "side": "lower",
+        "limit": 25.0,
+        "normalizer": 25.0
+      },
+      {
+        "name": "Vitamina A (RAE)",
+        "side": "lower",
+        "limit": 700.0,
+        "normalizer": 700.0
+      },
+      {
+        "name": "Vitamina C",
+        "side": "lower",
+        "limit": 75.0,
+        "normalizer": 75.0
+      },
+      {
+        "name": "Vitamina D",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Tiamina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Riboflavina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Niacina",
+        "side": "lower",
+        "limit": 14.0,
+        "normalizer": 14.0
+      },
+      {
+        "name": "Vitamina B6",
+        "side": "lower",
+        "limit": 1.3,
+        "normalizer": 1.3
+      },
+      {
+        "name": "Vitamina B12",
+        "side": "lower",
+        "limit": 2.4,
+        "normalizer": 2.4
+      },
+      {
+        "name": "Cálcio",
+        "side": "lower",
+        "limit": 1000.0,
+        "normalizer": 1000.0
+      },
+      {
+        "name": "Magnésio",
+        "side": "lower",
+        "limit": 310.0,
+        "normalizer": 310.0
+      },
+      {
+        "name": "Energia",
+        "side": "upper",
+        "limit": 2100.0,
+        "normalizer": 2100.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "upper",
+        "limit": 325.0,
+        "normalizer": 325.0
+      },
+      {
+        "name": "Proteína",
+        "side": "upper",
+        "limit": 175.0,
+        "normalizer": 175.0
+      },
+      {
+        "name": "Lipídios",
+        "side": "upper",
+        "limit": 77.8,
+        "normalizer": 77.8
+      },
+      {
+        "name": "Sódio",
+        "side": "upper",
+        "limit": 2000.0,
+        "normalizer": 2000.0
+      }
+    ],
+    "source_hashes": {
+      "diets": "584eb2d63403ed6f1d41dcc494f453e68260be190ab6539308bb1f5baa66bb93",
+      "tbca_map": "aa01989a953b70d91d97c52d5f8ed3cecb92a53b7eab39be87fd077d816e6a94",
+      "tbca_db": "e97bcbb744f42e40e3e53e872201b82a67384a23b170db8fabd7f89d60990c50",
+      "footprint_map": "5cf5853c4e396ee8bff7d13db696a9ce12fac2b65cd9135de095b1ab030c61af"
+    },
+    "conformity_interpretation": "calculated using recorded coefficients; missing fields contribute zero; recorded zeros are not evidence of complete composition coverage",
+    "niacin_units": "recorded mg, not verified niacin equivalents"
+  },
+  {
+    "profile": "vegana",
+    "base_plans": 50,
+    "seedable_base_plans": 50,
+    "excluded_occurrences": 5,
+    "excluded_food_names": [
+      "Feijão, preto, cozido (50% grão e 50% caldo), c/ carne de boi, músculo, s/ gordura, c/ óleo, cebola e alho, c/ sal",
+      "Leite, vaca, c/ chocolate"
+    ],
+    "candidates_by_slot": {
+      "Café da Manhã": 139,
+      "Lanche da Manhã": 100,
+      "Almoço": 123,
+      "Lanche da Tarde": 123,
+      "Jantar": 123,
+      "Ceia": 76
+    },
+    "unique_food_names": 155,
+    "unmatched_food_names": [],
+    "missing_field_counts": {
+      "Energia": 0,
+      "Carboidrato total": 0,
+      "Proteína": 1,
+      "Lipídios": 0,
+      "Fibra alimentar": 0,
+      "Vitamina A (RAE)": 16,
+      "Vitamina C": 21,
+      "Vitamina D": 4,
+      "Alfa-tocoferol (Vitamina E)": 15,
+      "Tiamina": 35,
+      "Riboflavina": 57,
+      "Niacina": 82,
+      "Vitamina B6": 30,
+      "Vitamina B12": 2,
+      "Cálcio": 1,
+      "Magnésio": 0,
+      "Sódio": 13
+    },
+    "recorded_zero_counts": {
+      "Energia": 0,
+      "Carboidrato total": 3,
+      "Proteína": 8,
+      "Lipídios": 6,
+      "Fibra alimentar": 9,
+      "Vitamina A (RAE)": 35,
+      "Vitamina C": 21,
+      "Vitamina D": 144,
+      "Alfa-tocoferol (Vitamina E)": 12,
+      "Tiamina": 5,
+      "Riboflavina": 13,
+      "Niacina": 14,
+      "Vitamina B6": 13,
+      "Vitamina B12": 147,
+      "Cálcio": 2,
+      "Magnésio": 2,
+      "Sódio": 3
+    },
+    "nutrient_bounds": [
+      {
+        "name": "Energia",
+        "side": "lower",
+        "limit": 1900.0,
+        "normalizer": 1900.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "lower",
+        "limit": 225.0,
+        "normalizer": 225.0
+      },
+      {
+        "name": "Proteína",
+        "side": "lower",
+        "limit": 58.4,
+        "normalizer": 58.4
+      },
+      {
+        "name": "Lipídios",
+        "side": "lower",
+        "limit": 44.4,
+        "normalizer": 44.4
+      },
+      {
+        "name": "Fibra alimentar",
+        "side": "lower",
+        "limit": 25.0,
+        "normalizer": 25.0
+      },
+      {
+        "name": "Vitamina A (RAE)",
+        "side": "lower",
+        "limit": 700.0,
+        "normalizer": 700.0
+      },
+      {
+        "name": "Vitamina C",
+        "side": "lower",
+        "limit": 75.0,
+        "normalizer": 75.0
+      },
+      {
+        "name": "Vitamina D",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Alfa-tocoferol (Vitamina E)",
+        "side": "lower",
+        "limit": 15.0,
+        "normalizer": 15.0
+      },
+      {
+        "name": "Tiamina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Riboflavina",
+        "side": "lower",
+        "limit": 1.1,
+        "normalizer": 1.1
+      },
+      {
+        "name": "Niacina",
+        "side": "lower",
+        "limit": 14.0,
+        "normalizer": 14.0
+      },
+      {
+        "name": "Vitamina B6",
+        "side": "lower",
+        "limit": 1.3,
+        "normalizer": 1.3
+      },
+      {
+        "name": "Vitamina B12",
+        "side": "lower",
+        "limit": 2.4,
+        "normalizer": 2.4
+      },
+      {
+        "name": "Cálcio",
+        "side": "lower",
+        "limit": 1000.0,
+        "normalizer": 1000.0
+      },
+      {
+        "name": "Magnésio",
+        "side": "lower",
+        "limit": 310.0,
+        "normalizer": 310.0
+      },
+      {
+        "name": "Energia",
+        "side": "upper",
+        "limit": 2100.0,
+        "normalizer": 2100.0
+      },
+      {
+        "name": "Carboidrato total",
+        "side": "upper",
+        "limit": 325.0,
+        "normalizer": 325.0
+      },
+      {
+        "name": "Proteína",
+        "side": "upper",
+        "limit": 175.0,
+        "normalizer": 175.0
+      },
+      {
+        "name": "Lipídios",
+        "side": "upper",
+        "limit": 77.8,
+        "normalizer": 77.8
+      },
+      {
+        "name": "Sódio",
+        "side": "upper",
+        "limit": 2000.0,
+        "normalizer": 2000.0
+      }
+    ],
+    "source_hashes": {
+      "diets": "f69ef277d6e14f72e6e084f5789bc7eab72452672058ee56d34c3146553be449",
+      "tbca_map": "aa01989a953b70d91d97c52d5f8ed3cecb92a53b7eab39be87fd077d816e6a94",
+      "tbca_db": "e97bcbb744f42e40e3e53e872201b82a67384a23b170db8fabd7f89d60990c50",
+      "footprint_map": "5cf5853c4e396ee8bff7d13db696a9ce12fac2b65cd9135de095b1ab030c61af"
+    },
+    "conformity_interpretation": "calculated using recorded coefficients; missing fields contribute zero; recorded zeros are not evidence of complete composition coverage",
+    "niacin_units": "recorded mg, not verified niacin equivalents"
+  }
+]

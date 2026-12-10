@@ -1,0 +1,1387 @@
+profile,method,condition,run,seed,nutrient,side,mean_relative_violation,violating_days,maximum_relative_daily_violation
+regular,MILP,mean,1,,Energia,lower,0.0,2,0.2702105263157895
+regular,MILP,mean,1,,Carboidrato total,lower,0.0,0,0.0
+regular,MILP,mean,1,,Proteína,lower,0.0,0,0.0
+regular,MILP,mean,1,,Lipídios,lower,0.0,2,0.5049549549549549
+regular,MILP,mean,1,,Fibra alimentar,lower,0.0,0,0.0
+regular,MILP,mean,1,,Vitamina A (RAE),lower,0.0,0,0.0
+regular,MILP,mean,1,,Vitamina C,lower,0.0,0,0.0
+regular,MILP,mean,1,,Vitamina D,lower,0.0,2,0.8714666666666666
+regular,MILP,mean,1,,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.5989333333333333
+regular,MILP,mean,1,,Tiamina,lower,0.0,1,0.28181818181818186
+regular,MILP,mean,1,,Riboflavina,lower,0.0,4,0.5036363636363637
+regular,MILP,mean,1,,Niacina,lower,0.0,0,0.0
+regular,MILP,mean,1,,Vitamina B6,lower,0.0,4,0.3899999999999999
+regular,MILP,mean,1,,Vitamina B12,lower,0.0,1,0.5266666666666666
+regular,MILP,mean,1,,Cálcio,lower,0.0,2,0.619331
+regular,MILP,mean,1,,Magnésio,lower,0.0,2,0.09033870967741935
+regular,MILP,mean,1,,Energia,upper,0.0,3,0.23809523809523808
+regular,MILP,mean,1,,Carboidrato total,upper,0.0,0,0.0
+regular,MILP,mean,1,,Proteína,upper,0.0,0,0.0
+regular,MILP,mean,1,,Lipídios,upper,0.0,3,0.5289203084832906
+regular,MILP,mean,1,,Sódio,upper,0.0,3,0.27599249999999986
+regular,GA,mean,1,20261205,Energia,lower,0.0,3,0.14399999999999996
+regular,GA,mean,1,20261205,Carboidrato total,lower,0.0,2,0.08128444444444438
+regular,GA,mean,1,20261205,Proteína,lower,0.0,0,0.0
+regular,GA,mean,1,20261205,Lipídios,lower,0.0,1,0.1700225225225225
+regular,GA,mean,1,20261205,Fibra alimentar,lower,0.0,1,0.2834399999999999
+regular,GA,mean,1,20261205,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,mean,1,20261205,Vitamina C,lower,0.0,1,0.057813333333333314
+regular,GA,mean,1,20261205,Vitamina D,lower,0.0,3,0.6456666666666666
+regular,GA,mean,1,20261205,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.5994666666666667
+regular,GA,mean,1,20261205,Tiamina,lower,0.0,3,0.13363636363636375
+regular,GA,mean,1,20261205,Riboflavina,lower,0.0,1,0.3163636363636364
+regular,GA,mean,1,20261205,Niacina,lower,0.0,0,0.0
+regular,GA,mean,1,20261205,Vitamina B6,lower,0.0,2,0.6953846153846155
+regular,GA,mean,1,20261205,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,1,20261205,Cálcio,lower,0.0,1,0.06525799999999993
+regular,GA,mean,1,20261205,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,1,20261205,Energia,upper,0.0,2,0.2968809523809523
+regular,GA,mean,1,20261205,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,1,20261205,Proteína,upper,0.0,0,0.0
+regular,GA,mean,1,20261205,Lipídios,upper,0.0,2,0.9621079691516712
+regular,GA,mean,1,20261205,Sódio,upper,0.0,3,0.2757025000000001
+regular,GA,mean,2,20261206,Energia,lower,0.0,2,0.05168421052631581
+regular,GA,mean,2,20261206,Carboidrato total,lower,0.0,2,0.06813333333333339
+regular,GA,mean,2,20261206,Proteína,lower,0.0,0,0.0
+regular,GA,mean,2,20261206,Lipídios,lower,0.0,0,0.0
+regular,GA,mean,2,20261206,Fibra alimentar,lower,0.0,1,0.23403999999999997
+regular,GA,mean,2,20261206,Vitamina A (RAE),lower,0.0,2,0.20652571428571442
+regular,GA,mean,2,20261206,Vitamina C,lower,0.0,1,0.10400000000000015
+regular,GA,mean,2,20261206,Vitamina D,lower,0.04178666666666686,3,0.7036
+regular,GA,mean,2,20261206,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.31526666666666664
+regular,GA,mean,2,20261206,Tiamina,lower,0.0,2,0.21863636363636366
+regular,GA,mean,2,20261206,Riboflavina,lower,0.0,2,0.21000000000000008
+regular,GA,mean,2,20261206,Niacina,lower,0.0,0,0.0
+regular,GA,mean,2,20261206,Vitamina B6,lower,0.0,1,0.6830769230769231
+regular,GA,mean,2,20261206,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,2,20261206,Cálcio,lower,0.0,1,0.1815
+regular,GA,mean,2,20261206,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,2,20261206,Energia,upper,0.0024285714285713854,2,0.3260000000000002
+regular,GA,mean,2,20261206,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,2,20261206,Proteína,upper,0.0,0,0.0
+regular,GA,mean,2,20261206,Lipídios,upper,0.004455012853470558,1,0.7483161953727507
+regular,GA,mean,2,20261206,Sódio,upper,0.017340199999999983,2,0.28716499999999995
+regular,GA,mean,3,20261207,Energia,lower,0.0,1,0.12326315789473687
+regular,GA,mean,3,20261207,Carboidrato total,lower,0.0,1,0.0698977777777778
+regular,GA,mean,3,20261207,Proteína,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Lipídios,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Fibra alimentar,lower,0.0,2,0.13664
+regular,GA,mean,3,20261207,Vitamina A (RAE),lower,0.0,3,0.47203285714285714
+regular,GA,mean,3,20261207,Vitamina C,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Vitamina D,lower,0.0002266666666666121,2,0.5624
+regular,GA,mean,3,20261207,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.08886666666666668
+regular,GA,mean,3,20261207,Tiamina,lower,0.0,2,0.3545454545454546
+regular,GA,mean,3,20261207,Riboflavina,lower,0.0,3,0.4181818181818182
+regular,GA,mean,3,20261207,Niacina,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Vitamina B6,lower,0.0,2,0.4284615384615385
+regular,GA,mean,3,20261207,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Cálcio,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,3,20261207,Energia,upper,0.0,2,0.09014285714285701
+regular,GA,mean,3,20261207,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,3,20261207,Proteína,upper,0.0,0,0.0
+regular,GA,mean,3,20261207,Lipídios,upper,0.0,4,0.23335475578406173
+regular,GA,mean,3,20261207,Sódio,upper,0.0,2,0.24989750000000005
+regular,GA,mean,4,20261208,Energia,lower,0.0,3,0.10115789473684202
+regular,GA,mean,4,20261208,Carboidrato total,lower,0.0,2,0.1271333333333334
+regular,GA,mean,4,20261208,Proteína,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Lipídios,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Fibra alimentar,lower,0.0,2,0.31540000000000007
+regular,GA,mean,4,20261208,Vitamina A (RAE),lower,0.0,2,0.09309000000000002
+regular,GA,mean,4,20261208,Vitamina C,lower,0.0,1,0.16425333333333328
+regular,GA,mean,4,20261208,Vitamina D,lower,0.021866666666666864,4,0.3992666666666667
+regular,GA,mean,4,20261208,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.15973333333333326
+regular,GA,mean,4,20261208,Tiamina,lower,0.0,3,0.07954545454545446
+regular,GA,mean,4,20261208,Riboflavina,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Niacina,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Vitamina B6,lower,0.0,1,0.5930769230769232
+regular,GA,mean,4,20261208,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Cálcio,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,4,20261208,Energia,upper,0.0,2,0.3749999999999998
+regular,GA,mean,4,20261208,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,4,20261208,Proteína,upper,0.0,0,0.0
+regular,GA,mean,4,20261208,Lipídios,upper,0.0,1,0.6963110539845757
+regular,GA,mean,4,20261208,Sódio,upper,0.016685600000000023,3,0.265107
+regular,GA,mean,5,20261209,Energia,lower,0.0,2,0.13389473684210532
+regular,GA,mean,5,20261209,Carboidrato total,lower,0.0,2,0.04035555555555561
+regular,GA,mean,5,20261209,Proteína,lower,0.0,0,0.0
+regular,GA,mean,5,20261209,Lipídios,lower,0.0,0,0.0
+regular,GA,mean,5,20261209,Fibra alimentar,lower,0.0,1,0.49456000000000006
+regular,GA,mean,5,20261209,Vitamina A (RAE),lower,0.0,3,0.5145500000000001
+regular,GA,mean,5,20261209,Vitamina C,lower,0.0,2,0.26592000000000005
+regular,GA,mean,5,20261209,Vitamina D,lower,0.009346666666666791,3,0.7146666666666666
+regular,GA,mean,5,20261209,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.5039333333333332
+regular,GA,mean,5,20261209,Tiamina,lower,0.0,3,0.21590909090909094
+regular,GA,mean,5,20261209,Riboflavina,lower,0.0,2,0.2127272727272728
+regular,GA,mean,5,20261209,Niacina,lower,0.0,0,0.0
+regular,GA,mean,5,20261209,Vitamina B6,lower,0.0,2,0.5407692307692308
+regular,GA,mean,5,20261209,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,5,20261209,Cálcio,lower,0.0,2,0.15551200000000007
+regular,GA,mean,5,20261209,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,5,20261209,Energia,upper,0.0,2,0.30404761904761907
+regular,GA,mean,5,20261209,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,5,20261209,Proteína,upper,0.0,0,0.0
+regular,GA,mean,5,20261209,Lipídios,upper,0.0,2,0.6707069408740359
+regular,GA,mean,5,20261209,Sódio,upper,0.0,2,0.27150749999999996
+regular,GA,mean,6,20261210,Energia,lower,0.0,2,0.13757894736842097
+regular,GA,mean,6,20261210,Carboidrato total,lower,0.0,1,0.008902222222222412
+regular,GA,mean,6,20261210,Proteína,lower,0.0,0,0.0
+regular,GA,mean,6,20261210,Lipídios,lower,0.0,0,0.0
+regular,GA,mean,6,20261210,Fibra alimentar,lower,0.0,1,0.3497999999999999
+regular,GA,mean,6,20261210,Vitamina A (RAE),lower,0.0,2,0.5591642857142857
+regular,GA,mean,6,20261210,Vitamina C,lower,0.0,1,0.05232000000000009
+regular,GA,mean,6,20261210,Vitamina D,lower,0.0,3,0.44279999999999997
+regular,GA,mean,6,20261210,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.19199999999999992
+regular,GA,mean,6,20261210,Tiamina,lower,0.0,1,0.22818181818181826
+regular,GA,mean,6,20261210,Riboflavina,lower,0.0,2,0.4
+regular,GA,mean,6,20261210,Niacina,lower,0.0,0,0.0
+regular,GA,mean,6,20261210,Vitamina B6,lower,0.0,3,0.6238461538461538
+regular,GA,mean,6,20261210,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,6,20261210,Cálcio,lower,0.0,2,0.1344079999999999
+regular,GA,mean,6,20261210,Magnésio,lower,0.0,1,0.13514516129032253
+regular,GA,mean,6,20261210,Energia,upper,0.0,2,0.4113809523809522
+regular,GA,mean,6,20261210,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,6,20261210,Proteína,upper,0.0,0,0.0
+regular,GA,mean,6,20261210,Lipídios,upper,0.0,2,0.90586118251928
+regular,GA,mean,6,20261210,Sódio,upper,0.0,3,0.24767499999999995
+regular,GA,mean,7,20261211,Energia,lower,0.0,3,0.2593157894736842
+regular,GA,mean,7,20261211,Carboidrato total,lower,0.0,2,0.17822666666666667
+regular,GA,mean,7,20261211,Proteína,lower,0.0,0,0.0
+regular,GA,mean,7,20261211,Lipídios,lower,0.0,2,0.3224549549549549
+regular,GA,mean,7,20261211,Fibra alimentar,lower,0.0,3,0.29647999999999997
+regular,GA,mean,7,20261211,Vitamina A (RAE),lower,0.0,2,0.26757857142857133
+regular,GA,mean,7,20261211,Vitamina C,lower,0.0,0,0.0
+regular,GA,mean,7,20261211,Vitamina D,lower,0.0,3,0.8043333333333333
+regular,GA,mean,7,20261211,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.6268
+regular,GA,mean,7,20261211,Tiamina,lower,0.0,2,0.3545454545454546
+regular,GA,mean,7,20261211,Riboflavina,lower,0.0,2,0.40363636363636357
+regular,GA,mean,7,20261211,Niacina,lower,0.0,0,0.0
+regular,GA,mean,7,20261211,Vitamina B6,lower,0.0,3,0.6
+regular,GA,mean,7,20261211,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,7,20261211,Cálcio,lower,0.0,2,0.3932090000000001
+regular,GA,mean,7,20261211,Magnésio,lower,0.0,1,0.2595322580645162
+regular,GA,mean,7,20261211,Energia,upper,0.0,2,0.41133333333333344
+regular,GA,mean,7,20261211,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,7,20261211,Proteína,upper,0.0,0,0.0
+regular,GA,mean,7,20261211,Lipídios,upper,0.0,2,0.996349614395887
+regular,GA,mean,7,20261211,Sódio,upper,0.0,2,0.6174935
+regular,GA,mean,8,20261212,Energia,lower,0.0,3,0.16594736842105262
+regular,GA,mean,8,20261212,Carboidrato total,lower,0.0,2,0.09870222222222222
+regular,GA,mean,8,20261212,Proteína,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Lipídios,lower,0.0,1,0.006216216216216132
+regular,GA,mean,8,20261212,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Vitamina A (RAE),lower,0.0,1,0.09162571428571434
+regular,GA,mean,8,20261212,Vitamina C,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Vitamina D,lower,0.0,4,0.6192666666666666
+regular,GA,mean,8,20261212,Alfa-tocoferol (Vitamina E),lower,0.0,4,0.2647666666666666
+regular,GA,mean,8,20261212,Tiamina,lower,0.0,1,0.3418181818181819
+regular,GA,mean,8,20261212,Riboflavina,lower,0.0,1,0.08999999999999997
+regular,GA,mean,8,20261212,Niacina,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Vitamina B6,lower,0.0,3,0.7453846153846154
+regular,GA,mean,8,20261212,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Cálcio,lower,0.0,2,0.33111300000000005
+regular,GA,mean,8,20261212,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,8,20261212,Energia,upper,0.0,1,0.5851428571428572
+regular,GA,mean,8,20261212,Carboidrato total,upper,0.0,1,0.07303692307692297
+regular,GA,mean,8,20261212,Proteína,upper,0.0,0,0.0
+regular,GA,mean,8,20261212,Lipídios,upper,0.0,1,1.143611825192802
+regular,GA,mean,8,20261212,Sódio,upper,0.04719270000000006,2,0.7789204999999999
+regular,GA,mean,9,20261213,Energia,lower,0.0,2,0.3600789473684211
+regular,GA,mean,9,20261213,Carboidrato total,lower,0.0,2,0.3305644444444445
+regular,GA,mean,9,20261213,Proteína,lower,0.0,0,0.0
+regular,GA,mean,9,20261213,Lipídios,lower,0.0,1,0.17477477477477474
+regular,GA,mean,9,20261213,Fibra alimentar,lower,0.0,2,0.18552000000000007
+regular,GA,mean,9,20261213,Vitamina A (RAE),lower,0.0,3,0.11830714285714278
+regular,GA,mean,9,20261213,Vitamina C,lower,0.0,0,0.0
+regular,GA,mean,9,20261213,Vitamina D,lower,0.0,3,0.7235999999999999
+regular,GA,mean,9,20261213,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.3150000000000001
+regular,GA,mean,9,20261213,Tiamina,lower,0.0,2,0.07045454545454556
+regular,GA,mean,9,20261213,Riboflavina,lower,0.0,1,0.44045454545454543
+regular,GA,mean,9,20261213,Niacina,lower,0.0,0,0.0
+regular,GA,mean,9,20261213,Vitamina B6,lower,0.0,2,0.1392307692307691
+regular,GA,mean,9,20261213,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,9,20261213,Cálcio,lower,0.0,2,0.546211
+regular,GA,mean,9,20261213,Magnésio,lower,0.0,1,0.13792903225806463
+regular,GA,mean,9,20261213,Energia,upper,0.0,2,0.39652380952380945
+regular,GA,mean,9,20261213,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,9,20261213,Proteína,upper,0.0,0,0.0
+regular,GA,mean,9,20261213,Lipídios,upper,0.0,2,0.7377377892030849
+regular,GA,mean,9,20261213,Sódio,upper,0.0,2,0.3168675000000001
+regular,GA,mean,10,20261214,Energia,lower,0.0,1,0.1618947368421052
+regular,GA,mean,10,20261214,Carboidrato total,lower,0.0,1,0.06324444444444452
+regular,GA,mean,10,20261214,Proteína,lower,0.0,0,0.0
+regular,GA,mean,10,20261214,Lipídios,lower,0.0,1,0.16770270270270282
+regular,GA,mean,10,20261214,Fibra alimentar,lower,0.0,2,0.3414
+regular,GA,mean,10,20261214,Vitamina A (RAE),lower,0.0,1,0.4026714285714285
+regular,GA,mean,10,20261214,Vitamina C,lower,0.0,1,0.32126666666666664
+regular,GA,mean,10,20261214,Vitamina D,lower,0.019066666666666756,3,0.5639333333333333
+regular,GA,mean,10,20261214,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.6203333333333333
+regular,GA,mean,10,20261214,Tiamina,lower,0.0,2,0.31999999999999995
+regular,GA,mean,10,20261214,Riboflavina,lower,0.0,3,0.30363636363636376
+regular,GA,mean,10,20261214,Niacina,lower,0.0,0,0.0
+regular,GA,mean,10,20261214,Vitamina B6,lower,0.0,1,0.663076923076923
+regular,GA,mean,10,20261214,Vitamina B12,lower,0.0,0,0.0
+regular,GA,mean,10,20261214,Cálcio,lower,0.0,2,0.0619670000000001
+regular,GA,mean,10,20261214,Magnésio,lower,0.0,0,0.0
+regular,GA,mean,10,20261214,Energia,upper,0.0,2,0.27057142857142846
+regular,GA,mean,10,20261214,Carboidrato total,upper,0.0,0,0.0
+regular,GA,mean,10,20261214,Proteína,upper,0.0,0,0.0
+regular,GA,mean,10,20261214,Lipídios,upper,0.0,2,0.7394730077120821
+regular,GA,mean,10,20261214,Sódio,upper,0.0,2,0.28842499999999993
+regular,MILP,daily,1,,Energia,lower,0.0,0,0.0
+regular,MILP,daily,1,,Carboidrato total,lower,0.0,0,0.0
+regular,MILP,daily,1,,Proteína,lower,0.0,0,0.0
+regular,MILP,daily,1,,Lipídios,lower,0.0,0,0.0
+regular,MILP,daily,1,,Fibra alimentar,lower,0.0,0,0.0
+regular,MILP,daily,1,,Vitamina A (RAE),lower,0.0,0,0.0
+regular,MILP,daily,1,,Vitamina C,lower,0.0,0,0.0
+regular,MILP,daily,1,,Vitamina D,lower,0.0,0,0.0
+regular,MILP,daily,1,,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+regular,MILP,daily,1,,Tiamina,lower,0.0,0,0.0
+regular,MILP,daily,1,,Riboflavina,lower,0.0,0,0.0
+regular,MILP,daily,1,,Niacina,lower,0.0,0,0.0
+regular,MILP,daily,1,,Vitamina B6,lower,0.0,0,0.0
+regular,MILP,daily,1,,Vitamina B12,lower,0.0,0,0.0
+regular,MILP,daily,1,,Cálcio,lower,0.0,0,0.0
+regular,MILP,daily,1,,Magnésio,lower,0.0,0,0.0
+regular,MILP,daily,1,,Energia,upper,0.0,1,0.003857142857142814
+regular,MILP,daily,1,,Carboidrato total,upper,0.0,0,0.0
+regular,MILP,daily,1,,Proteína,upper,0.0,0,0.0
+regular,MILP,daily,1,,Lipídios,upper,0.0,2,0.012840616966581099
+regular,MILP,daily,1,,Sódio,upper,0.047857299999999665,5,0.05288649999999984
+regular,GA,daily,1,20261205,Energia,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Proteína,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Vitamina D,lower,0.2285999999999999,4,0.5234666666666666
+regular,GA,daily,1,20261205,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.08036666666666671
+regular,GA,daily,1,20261205,Tiamina,lower,0.0,2,0.0654545454545455
+regular,GA,daily,1,20261205,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Niacina,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Vitamina B6,lower,0.0,1,0.019230769230769332
+regular,GA,daily,1,20261205,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,1,20261205,Energia,upper,0.0,2,0.04776190476190463
+regular,GA,daily,1,20261205,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,1,20261205,Proteína,upper,0.0,0,0.0
+regular,GA,daily,1,20261205,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,1,20261205,Sódio,upper,0.11243959999999993,4,0.48997299999999994
+regular,GA,daily,2,20261206,Energia,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Proteína,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Vitamina D,lower,0.20910666666666652,4,0.37606666666666666
+regular,GA,daily,2,20261206,Alfa-tocoferol (Vitamina E),lower,0.036113333333333365,4,0.09180000000000005
+regular,GA,daily,2,20261206,Tiamina,lower,0.0,1,0.02499999999999987
+regular,GA,daily,2,20261206,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Niacina,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,2,20261206,Energia,upper,0.0,1,0.005285714285714243
+regular,GA,daily,2,20261206,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,2,20261206,Proteína,upper,0.0,0,0.0
+regular,GA,daily,2,20261206,Lipídios,upper,0.0,2,0.08100257069408749
+regular,GA,daily,2,20261206,Sódio,upper,0.1554222000000002,5,0.22255750000000013
+regular,GA,daily,3,20261207,Energia,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Proteína,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Vitamina D,lower,0.2075599999999999,4,0.3922666666666667
+regular,GA,daily,3,20261207,Alfa-tocoferol (Vitamina E),lower,0.0016266666666666652,2,0.05353333333333327
+regular,GA,daily,3,20261207,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Niacina,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Cálcio,lower,0.0,1,0.010106000000000108
+regular,GA,daily,3,20261207,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,3,20261207,Energia,upper,0.0,3,0.012571428571428615
+regular,GA,daily,3,20261207,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,3,20261207,Proteína,upper,0.0,0,0.0
+regular,GA,daily,3,20261207,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,3,20261207,Sódio,upper,0.15325919999999996,4,0.306365
+regular,GA,daily,4,20261208,Energia,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Proteína,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Vitamina D,lower,0.37073333333333347,5,0.5048
+regular,GA,daily,4,20261208,Alfa-tocoferol (Vitamina E),lower,0.09925333333333342,4,0.24626666666666683
+regular,GA,daily,4,20261208,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Niacina,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,4,20261208,Magnésio,lower,0.0,2,0.06332258064516127
+regular,GA,daily,4,20261208,Energia,upper,0.0,1,0.00552380952380948
+regular,GA,daily,4,20261208,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,4,20261208,Proteína,upper,0.0,0,0.0
+regular,GA,daily,4,20261208,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,4,20261208,Sódio,upper,0.026964150000000017,4,0.10755549999999994
+regular,GA,daily,5,20261209,Energia,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Proteína,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Vitamina D,lower,0.36291999999999996,4,0.5559999999999999
+regular,GA,daily,5,20261209,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.1285333333333334
+regular,GA,daily,5,20261209,Tiamina,lower,0.0,1,0.016363636363636375
+regular,GA,daily,5,20261209,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Niacina,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,5,20261209,Energia,upper,0.005223809523809645,2,0.11176190476190467
+regular,GA,daily,5,20261209,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,5,20261209,Proteína,upper,0.0,0,0.0
+regular,GA,daily,5,20261209,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,5,20261209,Sódio,upper,0.08539809999999988,4,0.16812850000000026
+regular,GA,daily,6,20261210,Energia,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Proteína,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Vitamina D,lower,0.37141333333333343,5,0.6098666666666667
+regular,GA,daily,6,20261210,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.019400000000000025
+regular,GA,daily,6,20261210,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Niacina,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,6,20261210,Energia,upper,0.0,0,0.0
+regular,GA,daily,6,20261210,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,6,20261210,Proteína,upper,0.0,0,0.0
+regular,GA,daily,6,20261210,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,6,20261210,Sódio,upper,0.0,3,0.06716099999999983
+regular,GA,daily,7,20261211,Energia,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Proteína,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Vitamina D,lower,0.3804266666666666,5,0.603
+regular,GA,daily,7,20261211,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.05020000000000001
+regular,GA,daily,7,20261211,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Niacina,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,7,20261211,Energia,upper,0.0,0,0.0
+regular,GA,daily,7,20261211,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,7,20261211,Proteína,upper,0.0,0,0.0
+regular,GA,daily,7,20261211,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,7,20261211,Sódio,upper,0.008000900000000002,4,0.050209499999999935
+regular,GA,daily,8,20261212,Energia,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Proteína,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Vitamina D,lower,0.33997333333333335,5,0.5146666666666666
+regular,GA,daily,8,20261212,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.04946666666666661
+regular,GA,daily,8,20261212,Tiamina,lower,0.0,1,0.020000000000000018
+regular,GA,daily,8,20261212,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Niacina,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Vitamina B6,lower,0.0,1,0.007692307692307528
+regular,GA,daily,8,20261212,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,8,20261212,Energia,upper,0.0,1,0.010095238095238008
+regular,GA,daily,8,20261212,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,8,20261212,Proteína,upper,0.0,0,0.0
+regular,GA,daily,8,20261212,Lipídios,upper,0.0,0,0.0
+regular,GA,daily,8,20261212,Sódio,upper,0.06324135000000002,4,0.2220625
+regular,GA,daily,9,20261213,Energia,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Proteína,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Vitamina D,lower,0.26382666666666665,4,0.4946666666666667
+regular,GA,daily,9,20261213,Alfa-tocoferol (Vitamina E),lower,0.005166666666666705,1,0.15486666666666668
+regular,GA,daily,9,20261213,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Niacina,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Vitamina B6,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,9,20261213,Energia,upper,0.0,0,0.0
+regular,GA,daily,9,20261213,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,9,20261213,Proteína,upper,0.0,0,0.0
+regular,GA,daily,9,20261213,Lipídios,upper,0.0,2,0.005784061696658134
+regular,GA,daily,9,20261213,Sódio,upper,0.13294814999999993,4,0.265635
+regular,GA,daily,10,20261214,Energia,lower,0.0,1,0.029052631578947392
+regular,GA,daily,10,20261214,Carboidrato total,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Proteína,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Lipídios,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Fibra alimentar,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Vitamina A (RAE),lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Vitamina C,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Vitamina D,lower,0.3257066666666667,5,0.46793333333333337
+regular,GA,daily,10,20261214,Alfa-tocoferol (Vitamina E),lower,0.10706,5,0.3164
+regular,GA,daily,10,20261214,Tiamina,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Riboflavina,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Niacina,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Vitamina B6,lower,0.0,1,0.008461538461538555
+regular,GA,daily,10,20261214,Vitamina B12,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Cálcio,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Magnésio,lower,0.0,0,0.0
+regular,GA,daily,10,20261214,Energia,upper,0.0,1,0.011380952380952424
+regular,GA,daily,10,20261214,Carboidrato total,upper,0.0,0,0.0
+regular,GA,daily,10,20261214,Proteína,upper,0.0,0,0.0
+regular,GA,daily,10,20261214,Lipídios,upper,0.0,1,0.0035218508997429425
+regular,GA,daily,10,20261214,Sódio,upper,0.04822430000000009,4,0.1306674999999998
+vegetariana,MILP,mean,1,,Energia,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Carboidrato total,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Proteína,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Lipídios,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Vitamina A (RAE),lower,0.0,3,0.2998657142857144
+vegetariana,MILP,mean,1,,Vitamina C,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Vitamina D,lower,0.0,1,0.169
+vegetariana,MILP,mean,1,,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.24106666666666665
+vegetariana,MILP,mean,1,,Tiamina,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Riboflavina,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Niacina,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Vitamina B6,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Vitamina B12,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Cálcio,lower,0.0,0,0.0
+vegetariana,MILP,mean,1,,Magnésio,lower,0.0,2,0.12627419354838704
+vegetariana,MILP,mean,1,,Energia,upper,0.0,3,0.06866666666666658
+vegetariana,MILP,mean,1,,Carboidrato total,upper,0.0,0,0.0
+vegetariana,MILP,mean,1,,Proteína,upper,0.0,0,0.0
+vegetariana,MILP,mean,1,,Lipídios,upper,0.0,2,0.09901028277634966
+vegetariana,MILP,mean,1,,Sódio,upper,0.0,3,0.12729899999999997
+vegetariana,GA,mean,1,20271205,Energia,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Vitamina D,lower,0.21878000000000006,5,0.38216666666666665
+vegetariana,GA,mean,1,20271205,Alfa-tocoferol (Vitamina E),lower,0.0,4,0.31326666666666664
+vegetariana,GA,mean,1,20271205,Tiamina,lower,0.0,1,0.14272727272727284
+vegetariana,GA,mean,1,20271205,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Vitamina B6,lower,0.0,1,0.29192307692307695
+vegetariana,GA,mean,1,20271205,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Cálcio,lower,0.0,1,0.12940599999999994
+vegetariana,GA,mean,1,20271205,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Energia,upper,0.0,2,0.03373809523809519
+vegetariana,GA,mean,1,20271205,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,1,20271205,Lipídios,upper,0.0,2,0.0733676092544987
+vegetariana,GA,mean,1,20271205,Sódio,upper,0.0029041499999999587,3,0.09980400000000009
+vegetariana,GA,mean,2,20271206,Energia,lower,0.0,1,0.056973684210526315
+vegetariana,GA,mean,2,20271206,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Vitamina A (RAE),lower,0.0,1,0.07099142857142851
+vegetariana,GA,mean,2,20271206,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Vitamina D,lower,0.13506666666666664,4,0.30366666666666664
+vegetariana,GA,mean,2,20271206,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.07666666666666658
+vegetariana,GA,mean,2,20271206,Tiamina,lower,0.0,1,0.13636363636363638
+vegetariana,GA,mean,2,20271206,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Niacina,lower,0.0,1,0.12050000000000008
+vegetariana,GA,mean,2,20271206,Vitamina B6,lower,0.0,1,0.35692307692307695
+vegetariana,GA,mean,2,20271206,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Magnésio,lower,0.0,1,0.07451612903225814
+vegetariana,GA,mean,2,20271206,Energia,upper,0.0,2,0.0737142857142858
+vegetariana,GA,mean,2,20271206,Carboidrato total,upper,0.0,1,0.010692307692307763
+vegetariana,GA,mean,2,20271206,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,2,20271206,Lipídios,upper,0.0,4,0.12506426735218515
+vegetariana,GA,mean,2,20271206,Sódio,upper,0.00925384999999983,4,0.16684275
+vegetariana,GA,mean,3,20271207,Energia,lower,0.0,1,0.029210526315789475
+vegetariana,GA,mean,3,20271207,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Vitamina A (RAE),lower,0.0,1,0.1870485714285714
+vegetariana,GA,mean,3,20271207,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Vitamina D,lower,0.15608000000000005,4,0.3193333333333333
+vegetariana,GA,mean,3,20271207,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.05466666666666668
+vegetariana,GA,mean,3,20271207,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Energia,upper,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,3,20271207,Lipídios,upper,0.0,2,0.07553984575835469
+vegetariana,GA,mean,3,20271207,Sódio,upper,0.013433250000000044,3,0.05860249999999996
+vegetariana,GA,mean,4,20271208,Energia,lower,0.0,1,0.02099999999999993
+vegetariana,GA,mean,4,20271208,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Vitamina A (RAE),lower,0.0,3,0.36004857142857144
+vegetariana,GA,mean,4,20271208,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Vitamina D,lower,0.03990666666666674,2,0.169
+vegetariana,GA,mean,4,20271208,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.09959999999999998
+vegetariana,GA,mean,4,20271208,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Vitamina B6,lower,0.0,1,0.11769230769230754
+vegetariana,GA,mean,4,20271208,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Energia,upper,0.0,1,0.045047619047619
+vegetariana,GA,mean,4,20271208,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,4,20271208,Lipídios,upper,0.0,1,0.07992287917737793
+vegetariana,GA,mean,4,20271208,Sódio,upper,0.005148600000000101,2,0.1135400000000002
+vegetariana,GA,mean,5,20271209,Energia,lower,0.0,1,0.16344736842105262
+vegetariana,GA,mean,5,20271209,Carboidrato total,lower,0.0,1,0.054382222222222054
+vegetariana,GA,mean,5,20271209,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Vitamina A (RAE),lower,0.0,3,0.2402171428571429
+vegetariana,GA,mean,5,20271209,Vitamina C,lower,0.0,1,0.27326666666666666
+vegetariana,GA,mean,5,20271209,Vitamina D,lower,0.11025999999999989,3,0.3146666666666667
+vegetariana,GA,mean,5,20271209,Alfa-tocoferol (Vitamina E),lower,0.0002866666666664723,2,0.5836
+vegetariana,GA,mean,5,20271209,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Vitamina B6,lower,0.0,2,0.10923076923076916
+vegetariana,GA,mean,5,20271209,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Magnésio,lower,0.0,1,0.01796774193548385
+vegetariana,GA,mean,5,20271209,Energia,upper,0.0,3,0.09933333333333329
+vegetariana,GA,mean,5,20271209,Carboidrato total,upper,0.0,1,0.006476923076923133
+vegetariana,GA,mean,5,20271209,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,5,20271209,Lipídios,upper,0.0,2,0.08776349614395909
+vegetariana,GA,mean,5,20271209,Sódio,upper,0.00701565000000005,3,0.32215499999999997
+vegetariana,GA,mean,6,20271210,Energia,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Vitamina A (RAE),lower,0.0,2,0.13404857142857135
+vegetariana,GA,mean,6,20271210,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Vitamina D,lower,0.0768666666666667,5,0.1293333333333333
+vegetariana,GA,mean,6,20271210,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.13993333333333322
+vegetariana,GA,mean,6,20271210,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Vitamina B6,lower,0.0,1,0.026153846153846177
+vegetariana,GA,mean,6,20271210,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Magnésio,lower,0.0,1,0.10593548387096785
+vegetariana,GA,mean,6,20271210,Energia,upper,0.0,2,0.03347619047619056
+vegetariana,GA,mean,6,20271210,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,6,20271210,Lipídios,upper,0.0,2,0.07830334190231361
+vegetariana,GA,mean,6,20271210,Sódio,upper,0.01729000000000019,3,0.05912525000000005
+vegetariana,GA,mean,7,20271211,Energia,lower,0.0,1,0.05157894736842105
+vegetariana,GA,mean,7,20271211,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Vitamina C,lower,0.0,1,0.145
+vegetariana,GA,mean,7,20271211,Vitamina D,lower,0.2358933333333334,5,0.3428666666666667
+vegetariana,GA,mean,7,20271211,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.3684666666666667
+vegetariana,GA,mean,7,20271211,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Niacina,lower,0.0,1,0.10014285714285721
+vegetariana,GA,mean,7,20271211,Vitamina B6,lower,0.0,2,0.4084615384615385
+vegetariana,GA,mean,7,20271211,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Cálcio,lower,0.0,2,0.145466
+vegetariana,GA,mean,7,20271211,Magnésio,lower,0.0,1,0.005258064516129201
+vegetariana,GA,mean,7,20271211,Energia,upper,0.0,3,0.028333333333333332
+vegetariana,GA,mean,7,20271211,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,7,20271211,Lipídios,upper,0.0,1,0.020205655526992324
+vegetariana,GA,mean,7,20271211,Sódio,upper,0.0,3,0.15728600000000006
+vegetariana,GA,mean,8,20271212,Energia,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Vitamina A (RAE),lower,0.0,1,0.029262857142857195
+vegetariana,GA,mean,8,20271212,Vitamina C,lower,0.0,1,0.4727333333333333
+vegetariana,GA,mean,8,20271212,Vitamina D,lower,0.1705213333333334,5,0.2887333333333333
+vegetariana,GA,mean,8,20271212,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.28846666666666665
+vegetariana,GA,mean,8,20271212,Tiamina,lower,0.0,1,0.14363636363636365
+vegetariana,GA,mean,8,20271212,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Vitamina B6,lower,0.0,1,0.5223076923076924
+vegetariana,GA,mean,8,20271212,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Energia,upper,0.0,2,0.042971428571428466
+vegetariana,GA,mean,8,20271212,Carboidrato total,upper,0.0,1,0.005472615384615333
+vegetariana,GA,mean,8,20271212,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,mean,8,20271212,Sódio,upper,0.013654299999999921,2,0.19676250000000003
+vegetariana,GA,mean,9,20271213,Energia,lower,0.0,2,0.06644736842105263
+vegetariana,GA,mean,9,20271213,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Fibra alimentar,lower,0.0,1,0.0586399999999999
+vegetariana,GA,mean,9,20271213,Vitamina A (RAE),lower,0.0,1,0.0014371428571428168
+vegetariana,GA,mean,9,20271213,Vitamina C,lower,0.0,2,0.2270666666666667
+vegetariana,GA,mean,9,20271213,Vitamina D,lower,0.1585666666666666,4,0.38589999999999997
+vegetariana,GA,mean,9,20271213,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.3208666666666667
+vegetariana,GA,mean,9,20271213,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Vitamina B6,lower,0.0,1,0.05999999999999988
+vegetariana,GA,mean,9,20271213,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Magnésio,lower,0.0,2,0.08769032258064524
+vegetariana,GA,mean,9,20271213,Energia,upper,0.0,2,0.11457142857142853
+vegetariana,GA,mean,9,20271213,Carboidrato total,upper,0.0,1,0.004169230769230825
+vegetariana,GA,mean,9,20271213,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,9,20271213,Lipídios,upper,0.0,2,0.07426735218508987
+vegetariana,GA,mean,9,20271213,Sódio,upper,0.010288600000000087,3,0.11917150000000015
+vegetariana,GA,mean,10,20271214,Energia,lower,0.0,1,0.02647368421052629
+vegetariana,GA,mean,10,20271214,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Proteína,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Vitamina A (RAE),lower,0.0,3,0.3575585714285715
+vegetariana,GA,mean,10,20271214,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Vitamina D,lower,0.03628,1,0.25200000000000006
+vegetariana,GA,mean,10,20271214,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.2793999999999999
+vegetariana,GA,mean,10,20271214,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Niacina,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Vitamina B6,lower,0.0,1,0.03307692307692285
+vegetariana,GA,mean,10,20271214,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Magnésio,lower,0.0,1,0.07414516129032245
+vegetariana,GA,mean,10,20271214,Energia,upper,0.0,2,0.016428571428571428
+vegetariana,GA,mean,10,20271214,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Proteína,upper,0.0,0,0.0
+vegetariana,GA,mean,10,20271214,Lipídios,upper,0.0,2,0.11417737789203079
+vegetariana,GA,mean,10,20271214,Sódio,upper,0.02178194999999994,4,0.15028899999999998
+vegetariana,MILP,daily,1,,Energia,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Carboidrato total,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Proteína,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Lipídios,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Vitamina C,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Vitamina D,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Tiamina,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Riboflavina,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Niacina,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Vitamina B6,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Vitamina B12,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Cálcio,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Magnésio,lower,0.0,0,0.0
+vegetariana,MILP,daily,1,,Energia,upper,0.0,0,0.0
+vegetariana,MILP,daily,1,,Carboidrato total,upper,0.0,0,0.0
+vegetariana,MILP,daily,1,,Proteína,upper,0.0,0,0.0
+vegetariana,MILP,daily,1,,Lipídios,upper,0.0,0,0.0
+vegetariana,MILP,daily,1,,Sódio,upper,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Energia,lower,0.0,1,0.03344736842105261
+vegetariana,GA,daily,1,20271205,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Vitamina D,lower,0.2118000000000001,5,0.39473333333333327
+vegetariana,GA,daily,1,20271205,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,1,20271205,Sódio,upper,0.04241190000000006,4,0.1340340000000001
+vegetariana,GA,daily,2,20271206,Energia,lower,0.0,1,0.003368421052631507
+vegetariana,GA,daily,2,20271206,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Vitamina D,lower,0.27305333333333337,5,0.49933333333333335
+vegetariana,GA,daily,2,20271206,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Vitamina B6,lower,0.0,1,0.03538461538461542
+vegetariana,GA,daily,2,20271206,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,2,20271206,Sódio,upper,0.013067900000000009,4,0.06461400000000003
+vegetariana,GA,daily,3,20271207,Energia,lower,0.0,1,0.04773684210526318
+vegetariana,GA,daily,3,20271207,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Vitamina D,lower,0.21432,5,0.4144666666666666
+vegetariana,GA,daily,3,20271207,Alfa-tocoferol (Vitamina E),lower,0.0,4,0.06913333333333327
+vegetariana,GA,daily,3,20271207,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,3,20271207,Sódio,upper,0.05197570000000019,4,0.17845499999999992
+vegetariana,GA,daily,4,20271208,Energia,lower,0.0,1,0.006842105263157775
+vegetariana,GA,daily,4,20271208,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Vitamina D,lower,0.19730666666666666,5,0.31913333333333327
+vegetariana,GA,daily,4,20271208,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,4,20271208,Sódio,upper,0.029599899999999933,3,0.12349649999999997
+vegetariana,GA,daily,5,20271209,Energia,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Vitamina D,lower,0.25523999999999997,5,0.4123333333333334
+vegetariana,GA,daily,5,20271209,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.0734666666666667
+vegetariana,GA,daily,5,20271209,Tiamina,lower,0.0,1,0.006818181818181672
+vegetariana,GA,daily,5,20271209,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Cálcio,lower,0.0,1,0.03640599999999995
+vegetariana,GA,daily,5,20271209,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,5,20271209,Sódio,upper,0.011828600000000052,3,0.04225999999999999
+vegetariana,GA,daily,6,20271210,Energia,lower,0.0,1,0.03142105263157885
+vegetariana,GA,daily,6,20271210,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Vitamina D,lower,0.14581333333333327,5,0.212
+vegetariana,GA,daily,6,20271210,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.09200000000000005
+vegetariana,GA,daily,6,20271210,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Magnésio,lower,0.0,1,0.0031225806451611643
+vegetariana,GA,daily,6,20271210,Energia,upper,0.0,1,0.023761904761904803
+vegetariana,GA,daily,6,20271210,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,6,20271210,Sódio,upper,0.03881809999999996,3,0.13775750000000017
+vegetariana,GA,daily,7,20271211,Energia,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Vitamina A (RAE),lower,0.0,1,5.4285714285729874e-05
+vegetariana,GA,daily,7,20271211,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Vitamina D,lower,0.21412,5,0.30746666666666655
+vegetariana,GA,daily,7,20271211,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.032199999999999916
+vegetariana,GA,daily,7,20271211,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Cálcio,lower,0.0,1,0.04532000000000005
+vegetariana,GA,daily,7,20271211,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Energia,upper,0.0,2,0.012761904761904632
+vegetariana,GA,daily,7,20271211,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,7,20271211,Lipídios,upper,0.0,1,0.04678663239074551
+vegetariana,GA,daily,7,20271211,Sódio,upper,0.045296800000000075,3,0.13321500000000014
+vegetariana,GA,daily,8,20271212,Energia,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Vitamina D,lower,0.18444000000000002,4,0.3402666666666666
+vegetariana,GA,daily,8,20271212,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.026000000000000037
+vegetariana,GA,daily,8,20271212,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Vitamina B6,lower,0.0,2,0.02346153846153844
+vegetariana,GA,daily,8,20271212,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Lipídios,upper,0.0,0,0.0
+vegetariana,GA,daily,8,20271212,Sódio,upper,0.03347220000000016,3,0.11089249999999992
+vegetariana,GA,daily,9,20271213,Energia,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Vitamina D,lower,0.3257066666666667,5,0.6103333333333334
+vegetariana,GA,daily,9,20271213,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.02953333333333319
+vegetariana,GA,daily,9,20271213,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Vitamina B6,lower,0.0,1,0.013076923076923003
+vegetariana,GA,daily,9,20271213,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,9,20271213,Lipídios,upper,0.0,1,0.02385604113110533
+vegetariana,GA,daily,9,20271213,Sódio,upper,0.07309000000000014,5,0.16954500000000008
+vegetariana,GA,daily,10,20271214,Energia,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Carboidrato total,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Proteína,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Lipídios,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Fibra alimentar,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Vitamina A (RAE),lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Vitamina C,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Vitamina D,lower,0.2123733333333334,5,0.31566666666666665
+vegetariana,GA,daily,10,20271214,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.011000000000000062
+vegetariana,GA,daily,10,20271214,Tiamina,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Riboflavina,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Niacina,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Vitamina B6,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Vitamina B12,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Cálcio,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Magnésio,lower,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Energia,upper,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Carboidrato total,upper,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Proteína,upper,0.0,0,0.0
+vegetariana,GA,daily,10,20271214,Lipídios,upper,0.0,1,0.031208226221079657
+vegetariana,GA,daily,10,20271214,Sódio,upper,0.0,1,0.004637750000000097
+vegana,MILP,mean,1,,Energia,lower,0.0,3,0.05915789473684215
+vegana,MILP,mean,1,,Carboidrato total,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Proteína,lower,0.0,3,0.09371575342465752
+vegana,MILP,mean,1,,Lipídios,lower,0.0,1,0.23756756756756744
+vegana,MILP,mean,1,,Fibra alimentar,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Vitamina A (RAE),lower,0.0,4,0.28854142857142856
+vegana,MILP,mean,1,,Vitamina C,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Vitamina D,lower,0.5806666666666666,5,0.6266666666666666
+vegana,MILP,mean,1,,Alfa-tocoferol (Vitamina E),lower,0.0,4,0.3889333333333333
+vegana,MILP,mean,1,,Tiamina,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Riboflavina,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Niacina,lower,0.0,1,0.026071428571428586
+vegana,MILP,mean,1,,Vitamina B6,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Vitamina B12,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Cálcio,lower,0.010247999999999934,2,0.2758299999999999
+vegana,MILP,mean,1,,Magnésio,lower,0.0,0,0.0
+vegana,MILP,mean,1,,Energia,upper,0.0,1,0.2625714285714284
+vegana,MILP,mean,1,,Carboidrato total,upper,0.0,1,0.02947076923076915
+vegana,MILP,mean,1,,Proteína,upper,0.0,0,0.0
+vegana,MILP,mean,1,,Lipídios,upper,0.0,1,0.8437146529562983
+vegana,MILP,mean,1,,Sódio,upper,0.0,2,0.34874199999999994
+vegana,GA,mean,1,20281205,Energia,lower,0.0,2,0.09668421052631582
+vegana,GA,mean,1,20281205,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Proteína,lower,0.0,1,0.16624999999999993
+vegana,GA,mean,1,20281205,Lipídios,lower,0.0,2,0.16400900900900908
+vegana,GA,mean,1,20281205,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Vitamina A (RAE),lower,0.0,2,0.19316714285714268
+vegana,GA,mean,1,20281205,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Vitamina D,lower,0.618,5,0.8133333333333332
+vegana,GA,mean,1,20281205,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.28973333333333334
+vegana,GA,mean,1,20281205,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Riboflavina,lower,0.0,1,0.3163636363636363
+vegana,GA,mean,1,20281205,Niacina,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Vitamina B12,lower,0.0,1,0.48874999999999996
+vegana,GA,mean,1,20281205,Cálcio,lower,0.138702,5,0.22327999999999998
+vegana,GA,mean,1,20281205,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,1,20281205,Energia,upper,0.0,1,0.3530952380952381
+vegana,GA,mean,1,20281205,Carboidrato total,upper,0.0,3,0.08840000000000006
+vegana,GA,mean,1,20281205,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,1,20281205,Lipídios,upper,0.0,1,1.1678406169665811
+vegana,GA,mean,1,20281205,Sódio,upper,0.005500099999999975,3,0.24284050000000001
+vegana,GA,mean,2,20281206,Energia,lower,0.0,1,0.05763157894736842
+vegana,GA,mean,2,20281206,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Proteína,lower,0.0,2,0.14287671232876714
+vegana,GA,mean,2,20281206,Lipídios,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Vitamina A (RAE),lower,0.0,3,0.33887714285714293
+vegana,GA,mean,2,20281206,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Vitamina D,lower,0.618,5,0.8133333333333332
+vegana,GA,mean,2,20281206,Alfa-tocoferol (Vitamina E),lower,0.009653333333333573,4,0.32393333333333346
+vegana,GA,mean,2,20281206,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Riboflavina,lower,0.0,1,0.0009090909090908089
+vegana,GA,mean,2,20281206,Niacina,lower,0.0,2,0.15585714285714275
+vegana,GA,mean,2,20281206,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Vitamina B12,lower,0.0,1,0.4999999999999999
+vegana,GA,mean,2,20281206,Cálcio,lower,0.19528060000000005,5,0.27759000000000006
+vegana,GA,mean,2,20281206,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,2,20281206,Energia,upper,0.0,0,0.0
+vegana,GA,mean,2,20281206,Carboidrato total,upper,0.0,3,0.10241846153846154
+vegana,GA,mean,2,20281206,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,2,20281206,Lipídios,upper,0.0,0,0.0
+vegana,GA,mean,2,20281206,Sódio,upper,0.022105400000000146,2,0.3114134999999999
+vegana,GA,mean,3,20281207,Energia,lower,0.0,2,0.061526315789473734
+vegana,GA,mean,3,20281207,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Proteína,lower,0.0,1,0.035222602739726064
+vegana,GA,mean,3,20281207,Lipídios,lower,0.0,1,0.11905405405405409
+vegana,GA,mean,3,20281207,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Vitamina A (RAE),lower,0.0,3,0.26252714285714285
+vegana,GA,mean,3,20281207,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Vitamina D,lower,0.618,5,0.8133333333333332
+vegana,GA,mean,3,20281207,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.6848666666666666
+vegana,GA,mean,3,20281207,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Riboflavina,lower,0.0,1,0.39
+vegana,GA,mean,3,20281207,Niacina,lower,0.0,1,0.0842142857142856
+vegana,GA,mean,3,20281207,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Vitamina B12,lower,0.0,1,0.4999999999999999
+vegana,GA,mean,3,20281207,Cálcio,lower,0.20492000000000007,5,0.31376
+vegana,GA,mean,3,20281207,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,3,20281207,Energia,upper,0.0,1,0.3717380952380951
+vegana,GA,mean,3,20281207,Carboidrato total,upper,0.0,2,0.11376307692307679
+vegana,GA,mean,3,20281207,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,3,20281207,Lipídios,upper,0.0,1,0.8712724935732653
+vegana,GA,mean,3,20281207,Sódio,upper,0.005785049999999842,2,0.3314212500000001
+vegana,GA,mean,4,20281208,Energia,lower,0.0,2,0.0788947368421052
+vegana,GA,mean,4,20281208,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Proteína,lower,0.0,1,0.15058219178082174
+vegana,GA,mean,4,20281208,Lipídios,lower,0.0,2,0.10876126126126127
+vegana,GA,mean,4,20281208,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Vitamina A (RAE),lower,0.0,3,0.31982714285714287
+vegana,GA,mean,4,20281208,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Vitamina D,lower,0.6093333333333333,5,0.8133333333333332
+vegana,GA,mean,4,20281208,Alfa-tocoferol (Vitamina E),lower,0.00038666666666659446,3,0.6242
+vegana,GA,mean,4,20281208,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Riboflavina,lower,0.0,1,0.0645454545454547
+vegana,GA,mean,4,20281208,Niacina,lower,0.0,3,0.17896428571428555
+vegana,GA,mean,4,20281208,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Vitamina B12,lower,0.0,1,0.4999999999999999
+vegana,GA,mean,4,20281208,Cálcio,lower,0.18552099999999996,5,0.287
+vegana,GA,mean,4,20281208,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,4,20281208,Energia,upper,0.0005571428571426753,2,0.2914285714285712
+vegana,GA,mean,4,20281208,Carboidrato total,upper,0.0,2,0.2104953846153846
+vegana,GA,mean,4,20281208,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,4,20281208,Lipídios,upper,0.0,1,1.06706940874036
+vegana,GA,mean,4,20281208,Sódio,upper,0.006383499999999913,2,0.22127199999999994
+vegana,GA,mean,5,20281209,Energia,lower,0.0,1,0.040578947368421006
+vegana,GA,mean,5,20281209,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,5,20281209,Proteína,lower,0.0,1,0.08082191780821917
+vegana,GA,mean,5,20281209,Lipídios,lower,0.0,1,0.17988738738738744
+vegana,GA,mean,5,20281209,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,5,20281209,Vitamina A (RAE),lower,0.0,2,0.14968142857142847
+vegana,GA,mean,5,20281209,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,5,20281209,Vitamina D,lower,0.6093333333333334,5,0.8133333333333332
+vegana,GA,mean,5,20281209,Alfa-tocoferol (Vitamina E),lower,0.0,4,0.3247333333333334
+vegana,GA,mean,5,20281209,Tiamina,lower,0.0,1,0.05636363636363641
+vegana,GA,mean,5,20281209,Riboflavina,lower,0.0,1,0.3609090909090909
+vegana,GA,mean,5,20281209,Niacina,lower,0.0,2,0.6198214285714284
+vegana,GA,mean,5,20281209,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,5,20281209,Vitamina B12,lower,0.0,1,0.4999999999999999
+vegana,GA,mean,5,20281209,Cálcio,lower,0.13564200000000004,4,0.36295000000000005
+vegana,GA,mean,5,20281209,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,5,20281209,Energia,upper,0.004042857142857039,1,0.27297619047619026
+vegana,GA,mean,5,20281209,Carboidrato total,upper,0.011339692307692356,3,0.09756615384615368
+vegana,GA,mean,5,20281209,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,5,20281209,Lipídios,upper,0.0,1,0.9685475578406173
+vegana,GA,mean,5,20281209,Sódio,upper,0.03922199999999998,3,0.392249
+vegana,GA,mean,6,20281210,Energia,lower,0.0,1,0.08444736842105266
+vegana,GA,mean,6,20281210,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,6,20281210,Proteína,lower,0.0,1,0.00652397260273973
+vegana,GA,mean,6,20281210,Lipídios,lower,0.0,1,0.12130630630630622
+vegana,GA,mean,6,20281210,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,6,20281210,Vitamina A (RAE),lower,0.0,2,0.38803857142857145
+vegana,GA,mean,6,20281210,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,6,20281210,Vitamina D,lower,0.6093333333333333,5,0.8133333333333332
+vegana,GA,mean,6,20281210,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.48960000000000004
+vegana,GA,mean,6,20281210,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,6,20281210,Riboflavina,lower,0.0,2,0.29272727272727267
+vegana,GA,mean,6,20281210,Niacina,lower,0.0,2,0.262142857142857
+vegana,GA,mean,6,20281210,Vitamina B6,lower,0.0,1,0.06076923076923091
+vegana,GA,mean,6,20281210,Vitamina B12,lower,0.0,2,0.4999999999999999
+vegana,GA,mean,6,20281210,Cálcio,lower,0.12618000000000007,5,0.30248
+vegana,GA,mean,6,20281210,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,6,20281210,Energia,upper,0.0,1,0.07571428571428572
+vegana,GA,mean,6,20281210,Carboidrato total,upper,0.0,2,0.1526953846153847
+vegana,GA,mean,6,20281210,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,6,20281210,Lipídios,upper,0.0,1,0.04587403598971726
+vegana,GA,mean,6,20281210,Sódio,upper,0.08630944999999997,4,0.367856
+vegana,GA,mean,7,20281211,Energia,lower,0.0,2,0.03263157894736842
+vegana,GA,mean,7,20281211,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Proteína,lower,0.0,1,0.00731164383561631
+vegana,GA,mean,7,20281211,Lipídios,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Vitamina A (RAE),lower,0.0,3,0.42164428571428575
+vegana,GA,mean,7,20281211,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Vitamina D,lower,0.6093333333333333,5,0.8133333333333332
+vegana,GA,mean,7,20281211,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.2441333333333334
+vegana,GA,mean,7,20281211,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Riboflavina,lower,0.0,1,0.06181818181818187
+vegana,GA,mean,7,20281211,Niacina,lower,0.0,1,0.15224999999999994
+vegana,GA,mean,7,20281211,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Vitamina B12,lower,0.0,1,0.4999999999999999
+vegana,GA,mean,7,20281211,Cálcio,lower,0.16231600000000004,5,0.32939999999999997
+vegana,GA,mean,7,20281211,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,7,20281211,Energia,upper,0.0,1,0.335
+vegana,GA,mean,7,20281211,Carboidrato total,upper,0.0,3,0.02411384615384612
+vegana,GA,mean,7,20281211,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,7,20281211,Lipídios,upper,0.0,1,0.8275321336760928
+vegana,GA,mean,7,20281211,Sódio,upper,0.013329500000000053,3,0.2928335000000002
+vegana,GA,mean,8,20281212,Energia,lower,0.0,1,0.08052631578947368
+vegana,GA,mean,8,20281212,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Proteína,lower,0.001527397260274063,2,0.16523972602739723
+vegana,GA,mean,8,20281212,Lipídios,lower,0.0,2,0.13864864864864862
+vegana,GA,mean,8,20281212,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Vitamina A (RAE),lower,0.0,3,0.31150714285714287
+vegana,GA,mean,8,20281212,Vitamina C,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Vitamina D,lower,0.618,5,0.6266666666666666
+vegana,GA,mean,8,20281212,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.4167333333333333
+vegana,GA,mean,8,20281212,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Riboflavina,lower,0.0,1,0.11818181818181818
+vegana,GA,mean,8,20281212,Niacina,lower,0.0,1,0.11324999999999985
+vegana,GA,mean,8,20281212,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Cálcio,lower,0.20550679999999988,5,0.35997
+vegana,GA,mean,8,20281212,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,8,20281212,Energia,upper,0.0,1,0.29204761904761894
+vegana,GA,mean,8,20281212,Carboidrato total,upper,0.0,2,0.11260615384615395
+vegana,GA,mean,8,20281212,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,8,20281212,Lipídios,upper,0.0,1,1.0245886889460156
+vegana,GA,mean,8,20281212,Sódio,upper,0.006441400000000044,2,0.19143000000000007
+vegana,GA,mean,9,20281213,Energia,lower,0.0,1,0.10994736842105256
+vegana,GA,mean,9,20281213,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Proteína,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Lipídios,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Vitamina A (RAE),lower,0.0,4,0.37762714285714283
+vegana,GA,mean,9,20281213,Vitamina C,lower,0.0,1,0.07250666666666651
+vegana,GA,mean,9,20281213,Vitamina D,lower,0.618,5,0.8133333333333332
+vegana,GA,mean,9,20281213,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.7406
+vegana,GA,mean,9,20281213,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Riboflavina,lower,0.0,1,0.1768181818181817
+vegana,GA,mean,9,20281213,Niacina,lower,0.0,2,0.21314285714285713
+vegana,GA,mean,9,20281213,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Vitamina B12,lower,0.0,2,0.4999999999999999
+vegana,GA,mean,9,20281213,Cálcio,lower,0.11492600000000004,5,0.301
+vegana,GA,mean,9,20281213,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,9,20281213,Energia,upper,0.0,1,0.3230952380952381
+vegana,GA,mean,9,20281213,Carboidrato total,upper,0.0,2,0.10109846153846144
+vegana,GA,mean,9,20281213,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,9,20281213,Lipídios,upper,0.0,1,1.0939974293059127
+vegana,GA,mean,9,20281213,Sódio,upper,0.0,2,0.32603999999999994
+vegana,GA,mean,10,20281214,Energia,lower,0.0,2,0.04610526315789469
+vegana,GA,mean,10,20281214,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Proteína,lower,0.0,2,0.06554794520547938
+vegana,GA,mean,10,20281214,Lipídios,lower,0.0,1,0.14067567567567557
+vegana,GA,mean,10,20281214,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Vitamina A (RAE),lower,0.0,4,0.6374342857142858
+vegana,GA,mean,10,20281214,Vitamina C,lower,0.0,1,0.1323733333333333
+vegana,GA,mean,10,20281214,Vitamina D,lower,0.6266666666666666,5,0.6266666666666666
+vegana,GA,mean,10,20281214,Alfa-tocoferol (Vitamina E),lower,0.010440000000000064,4,0.41873333333333324
+vegana,GA,mean,10,20281214,Tiamina,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Riboflavina,lower,0.0,1,0.019999999999999813
+vegana,GA,mean,10,20281214,Niacina,lower,0.0,3,0.27410714285714277
+vegana,GA,mean,10,20281214,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Cálcio,lower,0.11840499999999997,4,0.31406000000000006
+vegana,GA,mean,10,20281214,Magnésio,lower,0.0,0,0.0
+vegana,GA,mean,10,20281214,Energia,upper,0.0,1,0.30547619047619046
+vegana,GA,mean,10,20281214,Carboidrato total,upper,0.0,3,0.07260615384615396
+vegana,GA,mean,10,20281214,Proteína,upper,0.0,0,0.0
+vegana,GA,mean,10,20281214,Lipídios,upper,0.0,1,0.8993059125964014
+vegana,GA,mean,10,20281214,Sódio,upper,0.011469900000000052,2,0.2527270000000001
+vegana,MILP,daily,1,,Energia,lower,0.009147368421052569,4,0.02889473684210531
+vegana,MILP,daily,1,,Carboidrato total,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Proteína,lower,0.0,1,0.01806506849315068
+vegana,MILP,daily,1,,Lipídios,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Fibra alimentar,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Vitamina A (RAE),lower,0.0,1,0.02324142857142858
+vegana,MILP,daily,1,,Vitamina C,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Vitamina D,lower,0.618,5,0.6266666666666666
+vegana,MILP,daily,1,,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegana,MILP,daily,1,,Tiamina,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Riboflavina,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Niacina,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Vitamina B6,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Vitamina B12,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Cálcio,lower,0.005322000000000117,2,0.05702999999999997
+vegana,MILP,daily,1,,Magnésio,lower,0.0,0,0.0
+vegana,MILP,daily,1,,Energia,upper,0.0,0,0.0
+vegana,MILP,daily,1,,Carboidrato total,upper,0.0,2,0.03032923076923068
+vegana,MILP,daily,1,,Proteína,upper,0.0,0,0.0
+vegana,MILP,daily,1,,Lipídios,upper,0.0,0,0.0
+vegana,MILP,daily,1,,Sódio,upper,0.0523279,4,0.12043699999999989
+vegana,GA,daily,1,20281205,Energia,lower,0.0,1,0.02878947368421055
+vegana,GA,daily,1,20281205,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Lipídios,lower,0.0,1,0.035698198198198215
+vegana,GA,daily,1,20281205,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Vitamina D,lower,0.6266666666666666,5,0.6266666666666666
+vegana,GA,daily,1,20281205,Alfa-tocoferol (Vitamina E),lower,0.04924666666666665,4,0.13046666666666684
+vegana,GA,daily,1,20281205,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Cálcio,lower,0.15355600000000016,5,0.25653
+vegana,GA,daily,1,20281205,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,1,20281205,Energia,upper,0.0,0,0.0
+vegana,GA,daily,1,20281205,Carboidrato total,upper,0.02216492307692306,2,0.07989230769230761
+vegana,GA,daily,1,20281205,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,1,20281205,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,1,20281205,Sódio,upper,0.14142675000000007,4,0.24044775000000004
+vegana,GA,daily,2,20281206,Energia,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Vitamina D,lower,0.6266666666666666,5,0.6266666666666666
+vegana,GA,daily,2,20281206,Alfa-tocoferol (Vitamina E),lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Cálcio,lower,0.13729560000000005,5,0.23445999999999992
+vegana,GA,daily,2,20281206,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,2,20281206,Energia,upper,0.0,1,0.002666666666666623
+vegana,GA,daily,2,20281206,Carboidrato total,upper,0.0,1,0.08515076923076934
+vegana,GA,daily,2,20281206,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,2,20281206,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,2,20281206,Sódio,upper,0.1646008999999999,5,0.23561999999999989
+vegana,GA,daily,3,20281207,Energia,lower,0.0,1,0.009499999999999975
+vegana,GA,daily,3,20281207,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Lipídios,lower,0.0,1,0.007387387387387295
+vegana,GA,daily,3,20281207,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Vitamina A (RAE),lower,0.0,1,0.0751242857142857
+vegana,GA,daily,3,20281207,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Vitamina D,lower,0.618,5,0.6266666666666666
+vegana,GA,daily,3,20281207,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.02306666666666679
+vegana,GA,daily,3,20281207,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Riboflavina,lower,0.0,1,0.006363636363636268
+vegana,GA,daily,3,20281207,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Cálcio,lower,0.16686900000000002,4,0.29367499999999996
+vegana,GA,daily,3,20281207,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,3,20281207,Energia,upper,0.0,1,0.0021904761904761472
+vegana,GA,daily,3,20281207,Carboidrato total,upper,0.0,2,0.06372307692307703
+vegana,GA,daily,3,20281207,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,3,20281207,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,3,20281207,Sódio,upper,0.15871870000000013,3,0.5386400000000001
+vegana,GA,daily,4,20281208,Energia,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Proteína,lower,0.0,1,0.04801369863013702
+vegana,GA,daily,4,20281208,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Vitamina D,lower,0.6174666666666666,5,0.6266666666666666
+vegana,GA,daily,4,20281208,Alfa-tocoferol (Vitamina E),lower,0.0,3,0.05446666666666668
+vegana,GA,daily,4,20281208,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Cálcio,lower,0.25963660000000005,5,0.46852
+vegana,GA,daily,4,20281208,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,4,20281208,Energia,upper,0.0,1,0.04197619047619052
+vegana,GA,daily,4,20281208,Carboidrato total,upper,0.013401846153846096,3,0.06526461538461542
+vegana,GA,daily,4,20281208,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,4,20281208,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,4,20281208,Sódio,upper,0.1593397,5,0.4422849999999999
+vegana,GA,daily,5,20281209,Energia,lower,0.0,1,0.06678947368421058
+vegana,GA,daily,5,20281209,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Lipídios,lower,0.0,1,0.002950450450450456
+vegana,GA,daily,5,20281209,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Vitamina A (RAE),lower,0.0,1,0.014104285714285783
+vegana,GA,daily,5,20281209,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Vitamina D,lower,0.6261333333333333,5,0.6266666666666666
+vegana,GA,daily,5,20281209,Alfa-tocoferol (Vitamina E),lower,0.0,2,0.07723333333333346
+vegana,GA,daily,5,20281209,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Cálcio,lower,0.2995283999999999,5,0.388442
+vegana,GA,daily,5,20281209,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,5,20281209,Energia,upper,0.0,0,0.0
+vegana,GA,daily,5,20281209,Carboidrato total,upper,0.0,2,0.08576000000000004
+vegana,GA,daily,5,20281209,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,5,20281209,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,5,20281209,Sódio,upper,0.045932199999999965,4,0.09686349999999994
+vegana,GA,daily,6,20281210,Energia,lower,0.0,1,0.02226315789473694
+vegana,GA,daily,6,20281210,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Vitamina D,lower,0.6639999999999999,5,0.8133333333333332
+vegana,GA,daily,6,20281210,Alfa-tocoferol (Vitamina E),lower,0.0,1,0.015366666666666735
+vegana,GA,daily,6,20281210,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Vitamina B12,lower,0.09774999999999978,1,0.48874999999999996
+vegana,GA,daily,6,20281210,Cálcio,lower,0.20467200000000002,5,0.2971099999999999
+vegana,GA,daily,6,20281210,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,6,20281210,Energia,upper,0.0,0,0.0
+vegana,GA,daily,6,20281210,Carboidrato total,upper,0.04903569230769213,3,0.11936615384615379
+vegana,GA,daily,6,20281210,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,6,20281210,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,6,20281210,Sódio,upper,0.04010420000000022,2,0.28213499999999997
+vegana,GA,daily,7,20281211,Energia,lower,0.0048789473684210435,2,0.02494736842105256
+vegana,GA,daily,7,20281211,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Proteína,lower,0.0,1,0.003732876712328706
+vegana,GA,daily,7,20281211,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Vitamina D,lower,0.6266666666666666,5,0.6266666666666666
+vegana,GA,daily,7,20281211,Alfa-tocoferol (Vitamina E),lower,0.05169999999999995,3,0.24319999999999997
+vegana,GA,daily,7,20281211,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Cálcio,lower,0.21195000000000006,4,0.31831000000000004
+vegana,GA,daily,7,20281211,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,7,20281211,Energia,upper,0.0,0,0.0
+vegana,GA,daily,7,20281211,Carboidrato total,upper,0.0002153846153845944,3,0.015033846153846227
+vegana,GA,daily,7,20281211,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,7,20281211,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,7,20281211,Sódio,upper,0.04770724999999993,2,0.19480199999999992
+vegana,GA,daily,8,20281212,Energia,lower,0.0,1,0.05236842105263158
+vegana,GA,daily,8,20281212,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Proteína,lower,0.0,1,0.017517123287671167
+vegana,GA,daily,8,20281212,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Vitamina D,lower,0.6546666666666667,5,0.8133333333333332
+vegana,GA,daily,8,20281212,Alfa-tocoferol (Vitamina E),lower,0.008293333333333309,2,0.17753333333333335
+vegana,GA,daily,8,20281212,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Riboflavina,lower,0.0,2,0.019090909090909006
+vegana,GA,daily,8,20281212,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Vitamina B12,lower,0.08316666666666639,1,0.48874999999999996
+vegana,GA,daily,8,20281212,Cálcio,lower,0.1563950000000001,4,0.28353999999999996
+vegana,GA,daily,8,20281212,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,8,20281212,Energia,upper,0.0,0,0.0
+vegana,GA,daily,8,20281212,Carboidrato total,upper,0.0,3,0.06843384615384611
+vegana,GA,daily,8,20281212,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,8,20281212,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,8,20281212,Sódio,upper,0.09956420000000003,5,0.18396000000000004
+vegana,GA,daily,9,20281213,Energia,lower,0.0,1,0.00984210526315792
+vegana,GA,daily,9,20281213,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Vitamina A (RAE),lower,0.0,1,0.042658571428571414
+vegana,GA,daily,9,20281213,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Vitamina D,lower,0.618,5,0.6266666666666666
+vegana,GA,daily,9,20281213,Alfa-tocoferol (Vitamina E),lower,0.025026666666666843,3,0.08853333333333341
+vegana,GA,daily,9,20281213,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Cálcio,lower,0.20837660000000005,5,0.312173
+vegana,GA,daily,9,20281213,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,9,20281213,Energia,upper,0.0,0,0.0
+vegana,GA,daily,9,20281213,Carboidrato total,upper,0.005463384615384607,2,0.13934769230769234
+vegana,GA,daily,9,20281213,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,9,20281213,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,9,20281213,Sódio,upper,0.17517724999999995,5,0.2552515000000001
+vegana,GA,daily,10,20281214,Energia,lower,0.0,2,0.005684210526315885
+vegana,GA,daily,10,20281214,Carboidrato total,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Proteína,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Lipídios,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Fibra alimentar,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Vitamina A (RAE),lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Vitamina C,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Vitamina D,lower,0.6266666666666666,5,0.6266666666666666
+vegana,GA,daily,10,20281214,Alfa-tocoferol (Vitamina E),lower,0.03053333333333323,3,0.1056000000000001
+vegana,GA,daily,10,20281214,Tiamina,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Riboflavina,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Niacina,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Vitamina B6,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Vitamina B12,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Cálcio,lower,0.1822296,5,0.25387799999999994
+vegana,GA,daily,10,20281214,Magnésio,lower,0.0,0,0.0
+vegana,GA,daily,10,20281214,Energia,upper,0.0,0,0.0
+vegana,GA,daily,10,20281214,Carboidrato total,upper,0.0,3,0.026593846153846242
+vegana,GA,daily,10,20281214,Proteína,upper,0.0,0,0.0
+vegana,GA,daily,10,20281214,Lipídios,upper,0.0,0,0.0
+vegana,GA,daily,10,20281214,Sódio,upper,0.15683050000000004,5,0.23427999999999996

@@ -1,0 +1,44 @@
+[
+  {
+    "profile": "regular",
+    "status_code": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 0.005948000001808396,
+    "solver_calls": 1,
+    "raw_conforming": true,
+    "exported_conforming": false,
+    "raw_maximum_relative_violation_pct": 2.4333655334250006e-14,
+    "exported_maximum_relative_violation_pct": 0.055099999999993085,
+    "raw_carbon_gco2eq_per_day": 893.1590111390985,
+    "exported_carbon_gco2eq_per_day": 893.0230000000001,
+    "exported_quantities_match_retained_basket": true
+  },
+  {
+    "profile": "vegetariana",
+    "status_code": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 0.0034247999974468257,
+    "solver_calls": 1,
+    "raw_conforming": true,
+    "exported_conforming": false,
+    "raw_maximum_relative_violation_pct": 1.2166827667125003e-14,
+    "exported_maximum_relative_violation_pct": 0.022900000000004184,
+    "raw_carbon_gco2eq_per_day": 830.6701112726296,
+    "exported_carbon_gco2eq_per_day": 830.66,
+    "exported_quantities_match_retained_basket": true
+  },
+  {
+    "profile": "vegana",
+    "status_code": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "duration_seconds": 0.0029369000003498513,
+    "solver_calls": 1,
+    "raw_conforming": true,
+    "exported_conforming": false,
+    "raw_maximum_relative_violation_pct": 5.921189464667501e-14,
+    "exported_maximum_relative_violation_pct": 0.04860999999999649,
+    "raw_carbon_gco2eq_per_day": 844.5801138318938,
+    "exported_carbon_gco2eq_per_day": 844.538,
+    "exported_quantities_match_retained_basket": true
+  }
+]

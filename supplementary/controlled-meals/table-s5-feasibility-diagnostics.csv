@@ -1,0 +1,4 @@
+profile,mean_integer_feasibility,daily_integer_feasibility,controlled_mean_conforming_outputs,controlled_all_days_conforming_outputs,strict_mean_solver_status,strict_daily_status,minimum_daily_deviation_incumbent,best_known_daily_deviation,minimum_daily_deviation_lower_bound,positive_minimum_certified
+regular,feasible,infeasible,5,0,limit_reached,infeasible,0.06256264591655251,0.05331253319867781,0.0,False
+vegetariana,feasible,feasible,2,1,optimal,optimal,0,0.0,0,False
+vegana,infeasible,infeasible,0,0,infeasible_by_relaxation,infeasible_by_relaxation,0.6955259035087719,0.695525903508772,0.6353066768584165,True

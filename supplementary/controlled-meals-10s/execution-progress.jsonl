@@ -1,0 +1,205 @@
+{"event": "inputs_prepared", "utc": "2026-12-10T16:30:50.256224+00:00", "profile": "regular", "preparation_seconds": 0.14369360000273446, "candidates": 735, "bounds": 21}
+{"event": "milp_started", "utc": "2026-12-10T16:30:50.256595+00:00", "profile": "regular", "condition": "mean"}
+{"event": "export_finished", "utc": "2026-12-10T16:31:00.294126+00:00", "file": "milp-regular-mean.json", "export_seconds": 0.0010148000001208857}
+{"event": "milp_finished", "utc": "2026-12-10T16:31:00.294449+00:00", "profile": "regular", "condition": "mean", "status": "limit_reached", "objective": 1.0175740000000002, "dual_bound": 0.9911649426171932, "duration_seconds": 10.019151799999236}
+{"event": "ga_started", "utc": "2026-12-10T16:31:00.294880+00:00", "profile": "regular", "condition": "mean", "run": 1, "seed": 20261205}
+{"event": "export_finished", "utc": "2026-12-10T16:31:10.297573+00:00", "file": "ga-regular-mean-01.json", "export_seconds": 0.000966899999184534}
+{"event": "ga_finished", "utc": "2026-12-10T16:31:10.297899+00:00", "profile": "regular", "condition": "mean", "run": 1, "objective": 1.6893900000000002, "duration_seconds": 10.000657200002024, "generations": 13899, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:31:10.298225+00:00", "profile": "regular", "condition": "mean", "run": 2, "seed": 20261206}
+{"event": "export_finished", "utc": "2026-12-10T16:31:20.300922+00:00", "file": "ga-regular-mean-02.json", "export_seconds": 0.0011754000006476417}
+{"event": "ga_finished", "utc": "2026-12-10T16:31:20.301268+00:00", "profile": "regular", "condition": "mean", "run": 2, "objective": 2.0866949999999997, "duration_seconds": 10.000208199999179, "generations": 13978, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:31:20.301576+00:00", "profile": "regular", "condition": "mean", "run": 3, "seed": 20261207}
+{"event": "export_finished", "utc": "2026-12-10T16:31:30.304699+00:00", "file": "ga-regular-mean-03.json", "export_seconds": 0.0014491000001726206}
+{"event": "ga_finished", "utc": "2026-12-10T16:31:30.305207+00:00", "profile": "regular", "condition": "mean", "run": 3, "objective": 1.536485, "duration_seconds": 10.000538599997526, "generations": 13960, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:31:30.305656+00:00", "profile": "regular", "condition": "mean", "run": 4, "seed": 20261208}
+{"event": "export_finished", "utc": "2026-12-10T16:31:40.308738+00:00", "file": "ga-regular-mean-04.json", "export_seconds": 0.0013495000021066517}
+{"event": "ga_finished", "utc": "2026-12-10T16:31:40.309054+00:00", "profile": "regular", "condition": "mean", "run": 4, "objective": 1.834625, "duration_seconds": 10.000166499998159, "generations": 14130, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:31:40.309352+00:00", "profile": "regular", "condition": "mean", "run": 5, "seed": 20261209}
+{"event": "export_finished", "utc": "2026-12-10T16:31:50.311792+00:00", "file": "ga-regular-mean-05.json", "export_seconds": 0.0010188999985984992}
+{"event": "ga_finished", "utc": "2026-12-10T16:31:50.312092+00:00", "profile": "regular", "condition": "mean", "run": 5, "objective": 1.5672900000000003, "duration_seconds": 10.000509500001499, "generations": 14141, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:31:50.312312+00:00", "profile": "regular", "condition": "mean", "run": 6, "seed": 20261210}
+{"event": "export_finished", "utc": "2026-12-10T16:32:00.314641+00:00", "file": "ga-regular-mean-06.json", "export_seconds": 0.0012693999997281935}
+{"event": "ga_finished", "utc": "2026-12-10T16:32:00.314963+00:00", "profile": "regular", "condition": "mean", "run": 6, "objective": 1.24914, "duration_seconds": 10.000187499997992, "generations": 13910, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:32:00.315258+00:00", "profile": "regular", "condition": "mean", "run": 7, "seed": 20261211}
+{"event": "export_finished", "utc": "2026-12-10T16:32:10.317318+00:00", "file": "ga-regular-mean-07.json", "export_seconds": 0.00100880000172765}
+{"event": "ga_finished", "utc": "2026-12-10T16:32:10.317796+00:00", "profile": "regular", "condition": "mean", "run": 7, "objective": 2.14821, "duration_seconds": 10.000194600001123, "generations": 13855, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:32:10.318030+00:00", "profile": "regular", "condition": "mean", "run": 8, "seed": 20261212}
+{"event": "export_finished", "utc": "2026-12-10T16:32:20.320061+00:00", "file": "ga-regular-mean-08.json", "export_seconds": 0.000919999998586718}
+{"event": "ga_finished", "utc": "2026-12-10T16:32:20.320380+00:00", "profile": "regular", "condition": "mean", "run": 8, "objective": 2.1477869999999997, "duration_seconds": 10.0002628000002, "generations": 14128, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:32:20.320656+00:00", "profile": "regular", "condition": "mean", "run": 9, "seed": 20261213}
+{"event": "export_finished", "utc": "2026-12-10T16:32:30.322899+00:00", "file": "ga-regular-mean-09.json", "export_seconds": 0.0009444999996048864}
+{"event": "ga_finished", "utc": "2026-12-10T16:32:30.323208+00:00", "profile": "regular", "condition": "mean", "run": 9, "objective": 1.5808000000000004, "duration_seconds": 10.000413199999457, "generations": 14070, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:32:30.323635+00:00", "profile": "regular", "condition": "mean", "run": 10, "seed": 20261214}
+{"event": "export_finished", "utc": "2026-12-10T16:32:40.325970+00:00", "file": "ga-regular-mean-10.json", "export_seconds": 0.0009132999985013157}
+{"event": "ga_finished", "utc": "2026-12-10T16:32:40.326248+00:00", "profile": "regular", "condition": "mean", "run": 10, "objective": 2.5380339999999997, "duration_seconds": 10.000560299999051, "generations": 14019, "stop_reason": "time_limit"}
+{"event": "milp_started", "utc": "2026-12-10T16:32:40.326493+00:00", "profile": "regular", "condition": "daily"}
+{"event": "export_finished", "utc": "2026-12-10T16:32:50.376512+00:00", "file": "milp-regular-daily.json", "export_seconds": 0.0008643000001029577}
+{"event": "milp_finished", "utc": "2026-12-10T16:32:50.376783+00:00", "profile": "regular", "condition": "daily", "status": "limit_reached", "objective": 1566.661611074601, "dual_bound": 1.5558264396670254, "duration_seconds": 10.029286900000443}
+{"event": "ga_started", "utc": "2026-12-10T16:32:50.377036+00:00", "profile": "regular", "condition": "daily", "run": 1, "seed": 20261205}
+{"event": "export_finished", "utc": "2026-12-10T16:33:00.379595+00:00", "file": "ga-regular-daily-01.json", "export_seconds": 0.0012409999981173314}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:00.380018+00:00", "profile": "regular", "condition": "daily", "run": 1, "objective": 3343.993052361905, "duration_seconds": 10.000411700002587, "generations": 13803, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:00.380418+00:00", "profile": "regular", "condition": "daily", "run": 2, "seed": 20261206}
+{"event": "export_finished", "utc": "2026-12-10T16:33:10.383372+00:00", "file": "ga-regular-daily-02.json", "export_seconds": 0.0011272999981883913}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:10.383674+00:00", "profile": "regular", "condition": "daily", "run": 2, "objective": 3283.229776710832, "duration_seconds": 10.000586000001931, "generations": 13892, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:10.383928+00:00", "profile": "regular", "condition": "daily", "run": 3, "seed": 20261207}
+{"event": "export_finished", "utc": "2026-12-10T16:33:20.386337+00:00", "file": "ga-regular-daily-03.json", "export_seconds": 0.001333899999735877}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:20.386617+00:00", "profile": "regular", "condition": "daily", "run": 3, "objective": 2724.253065333334, "duration_seconds": 10.000217299999349, "generations": 13944, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:20.386893+00:00", "profile": "regular", "condition": "daily", "run": 4, "seed": 20261208}
+{"event": "export_finished", "utc": "2026-12-10T16:33:30.389085+00:00", "file": "ga-regular-daily-04.json", "export_seconds": 0.0010522000011405908}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:30.389351+00:00", "profile": "regular", "condition": "daily", "run": 4, "objective": 2299.833227757577, "duration_seconds": 10.000201700000616, "generations": 14012, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:30.389616+00:00", "profile": "regular", "condition": "daily", "run": 5, "seed": 20261209}
+{"event": "export_finished", "utc": "2026-12-10T16:33:40.391875+00:00", "file": "ga-regular-daily-05.json", "export_seconds": 0.0012010999998892657}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:40.392227+00:00", "profile": "regular", "condition": "daily", "run": 5, "objective": 3197.3937138311367, "duration_seconds": 10.000070699999924, "generations": 13783, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:40.392486+00:00", "profile": "regular", "condition": "daily", "run": 6, "seed": 20261210}
+{"event": "export_finished", "utc": "2026-12-10T16:33:50.394903+00:00", "file": "ga-regular-daily-06.json", "export_seconds": 0.00104750000173226}
+{"event": "ga_finished", "utc": "2026-12-10T16:33:50.395185+00:00", "profile": "regular", "condition": "daily", "run": 6, "objective": 2550.348637566667, "duration_seconds": 10.000536899999133, "generations": 13943, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:33:50.395421+00:00", "profile": "regular", "condition": "daily", "run": 7, "seed": 20261211}
+{"event": "export_finished", "utc": "2026-12-10T16:34:00.397864+00:00", "file": "ga-regular-daily-07.json", "export_seconds": 0.001035499997669831}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:00.398254+00:00", "profile": "regular", "condition": "daily", "run": 7, "objective": 2909.6326530333336, "duration_seconds": 10.000552699999389, "generations": 14096, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:34:00.398632+00:00", "profile": "regular", "condition": "daily", "run": 8, "seed": 20261212}
+{"event": "export_finished", "utc": "2026-12-10T16:34:10.401005+00:00", "file": "ga-regular-daily-08.json", "export_seconds": 0.0010853999992832541}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:10.401276+00:00", "profile": "regular", "condition": "daily", "run": 8, "objective": 2406.6500381410265, "duration_seconds": 10.000408900003094, "generations": 14000, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:34:10.401535+00:00", "profile": "regular", "condition": "daily", "run": 9, "seed": 20261213}
+{"event": "export_finished", "utc": "2026-12-10T16:34:20.404108+00:00", "file": "ga-regular-daily-09.json", "export_seconds": 0.0011997000001429114}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:20.404460+00:00", "profile": "regular", "condition": "daily", "run": 9, "objective": 3248.4483925333343, "duration_seconds": 10.000543599999219, "generations": 14014, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:34:20.404704+00:00", "profile": "regular", "condition": "daily", "run": 10, "seed": 20261214}
+{"event": "export_finished", "utc": "2026-12-10T16:34:30.406649+00:00", "file": "ga-regular-daily-10.json", "export_seconds": 0.0010228999999526422}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:30.406997+00:00", "profile": "regular", "condition": "daily", "run": 10, "objective": 2946.1587347666673, "duration_seconds": 10.000140000000101, "generations": 14028, "stop_reason": "time_limit"}
+{"event": "inputs_prepared", "utc": "2026-12-10T16:34:30.553077+00:00", "profile": "vegetariana", "preparation_seconds": 0.14576030000171158, "candidates": 696, "bounds": 21}
+{"event": "milp_started", "utc": "2026-12-10T16:34:30.553530+00:00", "profile": "vegetariana", "condition": "mean"}
+{"event": "export_finished", "utc": "2026-12-10T16:34:33.508271+00:00", "file": "milp-vegetariana-mean.json", "export_seconds": 0.0010102000014740042}
+{"event": "milp_finished", "utc": "2026-12-10T16:34:33.508609+00:00", "profile": "vegetariana", "condition": "mean", "status": "optimal", "objective": 1.101825, "dual_bound": 1.1018249999999998, "duration_seconds": 2.9372354000006453}
+{"event": "ga_started", "utc": "2026-12-10T16:34:33.508900+00:00", "profile": "vegetariana", "condition": "mean", "run": 1, "seed": 20271205}
+{"event": "export_finished", "utc": "2026-12-10T16:34:43.510880+00:00", "file": "ga-vegetariana-mean-01.json", "export_seconds": 0.0011001000020769425}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:43.511161+00:00", "profile": "vegetariana", "condition": "mean", "run": 1, "objective": 1.31867, "duration_seconds": 10.000082599999587, "generations": 14227, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:34:43.511505+00:00", "profile": "vegetariana", "condition": "mean", "run": 2, "seed": 20271206}
+{"event": "export_finished", "utc": "2026-12-10T16:34:53.513476+00:00", "file": "ga-vegetariana-mean-02.json", "export_seconds": 0.0010404000022390392}
+{"event": "ga_finished", "utc": "2026-12-10T16:34:53.513784+00:00", "profile": "vegetariana", "condition": "mean", "run": 2, "objective": 1.25624, "duration_seconds": 10.000101099998574, "generations": 14216, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:34:53.514138+00:00", "profile": "vegetariana", "condition": "mean", "run": 3, "seed": 20271207}
+{"event": "export_finished", "utc": "2026-12-10T16:35:03.516432+00:00", "file": "ga-vegetariana-mean-03.json", "export_seconds": 0.001195900000311667}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:03.516714+00:00", "profile": "vegetariana", "condition": "mean", "run": 3, "objective": 1.1914950000000002, "duration_seconds": 10.000218200002564, "generations": 14156, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:03.516957+00:00", "profile": "vegetariana", "condition": "mean", "run": 4, "seed": 20271208}
+{"event": "export_finished", "utc": "2026-12-10T16:35:13.519741+00:00", "file": "ga-vegetariana-mean-04.json", "export_seconds": 0.0019552000012481585}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:13.520048+00:00", "profile": "vegetariana", "condition": "mean", "run": 4, "objective": 55.25906970000018, "duration_seconds": 10.000012600001355, "generations": 13886, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:13.520291+00:00", "profile": "vegetariana", "condition": "mean", "run": 5, "seed": 20271209}
+{"event": "export_finished", "utc": "2026-12-10T16:35:23.522762+00:00", "file": "ga-vegetariana-mean-05.json", "export_seconds": 0.0010245999983453657}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:23.523047+00:00", "profile": "vegetariana", "condition": "mean", "run": 5, "objective": 747.2662691333328, "duration_seconds": 10.00050149999879, "generations": 14048, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:23.523347+00:00", "profile": "vegetariana", "condition": "mean", "run": 6, "seed": 20271210}
+{"event": "export_finished", "utc": "2026-12-10T16:35:33.525912+00:00", "file": "ga-vegetariana-mean-06.json", "export_seconds": 0.0010188000014750287}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:33.526218+00:00", "profile": "vegetariana", "condition": "mean", "run": 6, "objective": 12.067119999998042, "duration_seconds": 10.000521700003446, "generations": 13844, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:33.526578+00:00", "profile": "vegetariana", "condition": "mean", "run": 7, "seed": 20271211}
+{"event": "export_finished", "utc": "2026-12-10T16:35:43.528487+00:00", "file": "ga-vegetariana-mean-07.json", "export_seconds": 0.0009812999996938743}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:43.528815+00:00", "profile": "vegetariana", "condition": "mean", "run": 7, "objective": 647.9135499833325, "duration_seconds": 10.000122100002045, "generations": 13968, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:43.529101+00:00", "profile": "vegetariana", "condition": "mean", "run": 8, "seed": 20271212}
+{"event": "export_finished", "utc": "2026-12-10T16:35:53.531606+00:00", "file": "ga-vegetariana-mean-08.json", "export_seconds": 0.0010795999987749383}
+{"event": "ga_finished", "utc": "2026-12-10T16:35:53.531901+00:00", "profile": "vegetariana", "condition": "mean", "run": 8, "objective": 158.11730950000035, "duration_seconds": 10.000509699999384, "generations": 14019, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:35:53.532162+00:00", "profile": "vegetariana", "condition": "mean", "run": 9, "seed": 20271213}
+{"event": "export_finished", "utc": "2026-12-10T16:36:03.534304+00:00", "file": "ga-vegetariana-mean-09.json", "export_seconds": 0.0009589000001142267}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:03.534607+00:00", "profile": "vegetariana", "condition": "mean", "run": 9, "objective": 461.3260720880958, "duration_seconds": 10.000292500000796, "generations": 14156, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:36:03.534921+00:00", "profile": "vegetariana", "condition": "mean", "run": 10, "seed": 20271214}
+{"event": "export_finished", "utc": "2026-12-10T16:36:13.537435+00:00", "file": "ga-vegetariana-mean-10.json", "export_seconds": 0.0010723000013967976}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:13.537879+00:00", "profile": "vegetariana", "condition": "mean", "run": 10, "objective": 1.268335, "duration_seconds": 10.000599700000748, "generations": 14081, "stop_reason": "time_limit"}
+{"event": "milp_started", "utc": "2026-12-10T16:36:13.538272+00:00", "profile": "vegetariana", "condition": "daily"}
+{"event": "export_finished", "utc": "2026-12-10T16:36:16.650870+00:00", "file": "milp-vegetariana-daily.json", "export_seconds": 0.0011172999984410126}
+{"event": "milp_finished", "utc": "2026-12-10T16:36:16.651272+00:00", "profile": "vegetariana", "condition": "daily", "status": "optimal", "objective": 1.19065, "dual_bound": 1.190649999999998, "duration_seconds": 3.0942658999993}
+{"event": "ga_started", "utc": "2026-12-10T16:36:16.651522+00:00", "profile": "vegetariana", "condition": "daily", "run": 1, "seed": 20271205}
+{"event": "export_finished", "utc": "2026-12-10T16:36:26.654006+00:00", "file": "ga-vegetariana-daily-01.json", "export_seconds": 0.0011306000014883466}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:26.654314+00:00", "profile": "vegetariana", "condition": "daily", "run": 1, "objective": 1041.334326573597, "duration_seconds": 10.000504999999976, "generations": 13836, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:36:26.654558+00:00", "profile": "vegetariana", "condition": "daily", "run": 2, "seed": 20271206}
+{"event": "export_finished", "utc": "2026-12-10T16:36:36.656798+00:00", "file": "ga-vegetariana-daily-02.json", "export_seconds": 0.0010408999987703282}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:36.657063+00:00", "profile": "vegetariana", "condition": "daily", "run": 2, "objective": 1019.6698690571436, "duration_seconds": 10.000165699999343, "generations": 13863, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:36:36.657313+00:00", "profile": "vegetariana", "condition": "daily", "run": 3, "seed": 20271207}
+{"event": "export_finished", "utc": "2026-12-10T16:36:46.659922+00:00", "file": "ga-vegetariana-daily-03.json", "export_seconds": 0.0011883000006491784}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:46.660233+00:00", "profile": "vegetariana", "condition": "daily", "run": 3, "objective": 1409.2520535000003, "duration_seconds": 10.00064580000253, "generations": 13999, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:36:46.660595+00:00", "profile": "vegetariana", "condition": "daily", "run": 4, "seed": 20271208}
+{"event": "export_finished", "utc": "2026-12-10T16:36:56.671164+00:00", "file": "ga-vegetariana-daily-04.json", "export_seconds": 0.009691700000985293}
+{"event": "ga_finished", "utc": "2026-12-10T16:36:56.671452+00:00", "profile": "vegetariana", "condition": "daily", "run": 4, "objective": 1314.2397593000003, "duration_seconds": 10.000020600000425, "generations": 13679, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:36:56.671722+00:00", "profile": "vegetariana", "condition": "daily", "run": 5, "seed": 20271209}
+{"event": "export_finished", "utc": "2026-12-10T16:37:06.674141+00:00", "file": "ga-vegetariana-daily-05.json", "export_seconds": 0.0011879000012413599}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:06.674427+00:00", "profile": "vegetariana", "condition": "daily", "run": 5, "objective": 1170.3952259794344, "duration_seconds": 10.000348099998519, "generations": 13771, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:37:06.674747+00:00", "profile": "vegetariana", "condition": "daily", "run": 6, "seed": 20271210}
+{"event": "export_finished", "utc": "2026-12-10T16:37:16.677513+00:00", "file": "ga-vegetariana-daily-06.json", "export_seconds": 0.0013123999997333158}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:16.677920+00:00", "profile": "vegetariana", "condition": "daily", "run": 6, "objective": 1379.2245421095238, "duration_seconds": 10.000568600000406, "generations": 13646, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:37:16.678226+00:00", "profile": "vegetariana", "condition": "daily", "run": 7, "seed": 20271211}
+{"event": "export_finished", "utc": "2026-12-10T16:37:26.680591+00:00", "file": "ga-vegetariana-daily-07.json", "export_seconds": 0.0010441999984323047}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:26.680850+00:00", "profile": "vegetariana", "condition": "daily", "run": 7, "objective": 1486.0058706050067, "duration_seconds": 10.00030980000156, "generations": 13908, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:37:26.681109+00:00", "profile": "vegetariana", "condition": "daily", "run": 8, "seed": 20271212}
+{"event": "export_finished", "utc": "2026-12-10T16:37:36.683417+00:00", "file": "ga-vegetariana-daily-08.json", "export_seconds": 0.0010188999985984992}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:36.683691+00:00", "profile": "vegetariana", "condition": "daily", "run": 8, "objective": 684.0572714333335, "duration_seconds": 10.000437200000306, "generations": 13944, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:37:36.683900+00:00", "profile": "vegetariana", "condition": "daily", "run": 9, "seed": 20271213}
+{"event": "export_finished", "utc": "2026-12-10T16:37:46.685926+00:00", "file": "ga-vegetariana-daily-09.json", "export_seconds": 0.001142900000559166}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:46.686206+00:00", "profile": "vegetariana", "condition": "daily", "run": 9, "objective": 1388.0323733785713, "duration_seconds": 10.000050499998906, "generations": 13983, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:37:46.686478+00:00", "profile": "vegetariana", "condition": "daily", "run": 10, "seed": 20271214}
+{"event": "export_finished", "utc": "2026-12-10T16:37:56.688938+00:00", "file": "ga-vegetariana-daily-10.json", "export_seconds": 0.001061800001480151}
+{"event": "ga_finished", "utc": "2026-12-10T16:37:56.689252+00:00", "profile": "vegetariana", "condition": "daily", "run": 10, "objective": 455.5204297142855, "duration_seconds": 10.00055589999829, "generations": 13889, "stop_reason": "time_limit"}
+{"event": "inputs_prepared", "utc": "2026-12-10T16:37:56.831879+00:00", "profile": "vegana", "preparation_seconds": 0.14233930000045802, "candidates": 684, "bounds": 21}
+{"event": "milp_started", "utc": "2026-12-10T16:37:56.832126+00:00", "profile": "vegana", "condition": "mean"}
+{"event": "export_finished", "utc": "2026-12-10T16:38:02.888636+00:00", "file": "milp-vegana-mean.json", "export_seconds": 0.0008296000014524907}
+{"event": "milp_finished", "utc": "2026-12-10T16:38:02.888969+00:00", "profile": "vegana", "condition": "mean", "status": "optimal", "objective": 5914.166549333332, "dual_bound": 5914.166539333333, "duration_seconds": 6.039439300002414}
+{"event": "ga_started", "utc": "2026-12-10T16:38:02.889248+00:00", "profile": "vegana", "condition": "mean", "run": 1, "seed": 20281205}
+{"event": "export_finished", "utc": "2026-12-10T16:38:12.891855+00:00", "file": "ga-vegana-mean-01.json", "export_seconds": 0.0011773999976867344}
+{"event": "ga_finished", "utc": "2026-12-10T16:38:12.892202+00:00", "profile": "vegana", "condition": "mean", "run": 1, "objective": 7295.6509326, "duration_seconds": 10.000569699997868, "generations": 13853, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:38:12.892537+00:00", "profile": "vegana", "condition": "mean", "run": 2, "seed": 20281206}
+{"event": "export_finished", "utc": "2026-12-10T16:38:22.894786+00:00", "file": "ga-vegana-mean-02.json", "export_seconds": 0.001102599999285303}
+{"event": "ga_finished", "utc": "2026-12-10T16:38:22.895067+00:00", "profile": "vegana", "condition": "mean", "run": 2, "objective": 7605.080702871794, "duration_seconds": 10.00017470000239, "generations": 14126, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:38:22.895325+00:00", "profile": "vegana", "condition": "mean", "run": 3, "seed": 20281207}
+{"event": "export_finished", "utc": "2026-12-10T16:38:32.897627+00:00", "file": "ga-vegana-mean-03.json", "export_seconds": 0.0011226000024180394}
+{"event": "ga_finished", "utc": "2026-12-10T16:38:32.897876+00:00", "profile": "vegana", "condition": "mean", "run": 3, "objective": 6672.928942333336, "duration_seconds": 10.000376700001652, "generations": 14146, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:38:32.898150+00:00", "profile": "vegana", "condition": "mean", "run": 4, "seed": 20281208}
+{"event": "export_finished", "utc": "2026-12-10T16:38:42.900311+00:00", "file": "ga-vegana-mean-04.json", "export_seconds": 0.000920600003155414}
+{"event": "ga_finished", "utc": "2026-12-10T16:38:42.900631+00:00", "profile": "vegana", "condition": "mean", "run": 4, "objective": 6786.394044033332, "duration_seconds": 10.000384099999792, "generations": 14138, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:38:42.900902+00:00", "profile": "vegana", "condition": "mean", "run": 5, "seed": 20281209}
+{"event": "export_finished", "utc": "2026-12-10T16:38:52.902910+00:00", "file": "ga-vegana-mean-05.json", "export_seconds": 0.001002699998934986}
+{"event": "ga_finished", "utc": "2026-12-10T16:38:52.903190+00:00", "profile": "vegana", "condition": "mean", "run": 5, "objective": 6552.4523523666685, "duration_seconds": 10.00021310000011, "generations": 14166, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:38:52.903635+00:00", "profile": "vegana", "condition": "mean", "run": 6, "seed": 20281210}
+{"event": "export_finished", "utc": "2026-12-10T16:39:02.906207+00:00", "file": "ga-vegana-mean-06.json", "export_seconds": 0.0009338000018033199}
+{"event": "ga_finished", "utc": "2026-12-10T16:39:02.906497+00:00", "profile": "vegana", "condition": "mean", "run": 6, "objective": 7760.570060850001, "duration_seconds": 10.000523400001839, "generations": 14037, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:39:02.906767+00:00", "profile": "vegana", "condition": "mean", "run": 7, "seed": 20281211}
+{"event": "export_finished", "utc": "2026-12-10T16:39:12.908914+00:00", "file": "ga-vegana-mean-07.json", "export_seconds": 0.0010220000003755558}
+{"event": "ga_finished", "utc": "2026-12-10T16:39:12.909192+00:00", "profile": "vegana", "condition": "mean", "run": 7, "objective": 6773.413352333335, "duration_seconds": 10.000306599999021, "generations": 14248, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:39:12.909474+00:00", "profile": "vegana", "condition": "mean", "run": 8, "seed": 20281212}
+{"event": "export_finished", "utc": "2026-12-10T16:39:22.911515+00:00", "file": "ga-vegana-mean-08.json", "export_seconds": 0.0009222999979101587}
+{"event": "ga_finished", "utc": "2026-12-10T16:39:22.911773+00:00", "profile": "vegana", "condition": "mean", "run": 8, "objective": 7108.454236775604, "duration_seconds": 10.000251300003583, "generations": 14046, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:39:22.912012+00:00", "profile": "vegana", "condition": "mean", "run": 9, "seed": 20281213}
+{"event": "export_finished", "utc": "2026-12-10T16:39:32.914735+00:00", "file": "ga-vegana-mean-09.json", "export_seconds": 0.0013784000002488028}
+{"event": "ga_finished", "utc": "2026-12-10T16:39:32.915010+00:00", "profile": "vegana", "condition": "mean", "run": 9, "objective": 6756.361729514286, "duration_seconds": 10.000595299999986, "generations": 14131, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:39:32.915298+00:00", "profile": "vegana", "condition": "mean", "run": 10, "seed": 20281214}
+{"event": "export_finished", "utc": "2026-12-10T16:39:42.917139+00:00", "file": "ga-vegana-mean-10.json", "export_seconds": 0.0009226000001945067}
+{"event": "ga_finished", "utc": "2026-12-10T16:39:42.917492+00:00", "profile": "vegana", "condition": "mean", "run": 10, "objective": 7461.217183866665, "duration_seconds": 10.00011269999959, "generations": 14142, "stop_reason": "time_limit"}
+{"event": "milp_started", "utc": "2026-12-10T16:39:42.917910+00:00", "profile": "vegana", "condition": "daily"}
+{"event": "export_finished", "utc": "2026-12-10T16:39:52.959380+00:00", "file": "milp-vegana-daily.json", "export_seconds": 0.0009348999992653262}
+{"event": "milp_finished", "utc": "2026-12-10T16:39:52.959630+00:00", "profile": "vegana", "condition": "daily", "status": "limit_reached", "objective": 7233.49304474211, "dual_bound": 6282.371291678235, "duration_seconds": 10.021555400002399}
+{"event": "ga_started", "utc": "2026-12-10T16:39:52.959868+00:00", "profile": "vegana", "condition": "daily", "run": 1, "seed": 20281205}
+{"event": "export_finished", "utc": "2026-12-10T16:40:02.962207+00:00", "file": "ga-vegana-daily-01.json", "export_seconds": 0.00098729999808711}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:02.962527+00:00", "profile": "vegana", "condition": "daily", "run": 1, "objective": 8549.356145384912, "duration_seconds": 10.00053889999981, "generations": 14002, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:02.962813+00:00", "profile": "vegana", "condition": "daily", "run": 2, "seed": 20281206}
+{"event": "export_finished", "utc": "2026-12-10T16:40:13.015998+00:00", "file": "ga-vegana-daily-02.json", "export_seconds": 0.052293499997176696}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:13.016493+00:00", "profile": "vegana", "condition": "daily", "run": 2, "objective": 8659.908718850895, "duration_seconds": 10.000003499997547, "generations": 13437, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:13.016769+00:00", "profile": "vegana", "condition": "daily", "run": 3, "seed": 20281207}
+{"event": "export_finished", "utc": "2026-12-10T16:40:23.018932+00:00", "file": "ga-vegana-daily-03.json", "export_seconds": 0.0010803000004671048}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:23.019475+00:00", "profile": "vegana", "condition": "daily", "run": 3, "objective": 8231.985239818696, "duration_seconds": 10.00018640000053, "generations": 13066, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:23.019752+00:00", "profile": "vegana", "condition": "daily", "run": 4, "seed": 20281208}
+{"event": "export_finished", "utc": "2026-12-10T16:40:33.022228+00:00", "file": "ga-vegana-daily-04.json", "export_seconds": 0.001051200000802055}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:33.022519+00:00", "profile": "vegana", "condition": "daily", "run": 4, "objective": 8957.761134923834, "duration_seconds": 10.000668399999995, "generations": 13789, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:33.022843+00:00", "profile": "vegana", "condition": "daily", "run": 5, "seed": 20281209}
+{"event": "export_finished", "utc": "2026-12-10T16:40:43.026406+00:00", "file": "ga-vegana-daily-05.json", "export_seconds": 0.002304300000105286}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:43.026697+00:00", "profile": "vegana", "condition": "daily", "run": 5, "objective": 8413.250391964506, "duration_seconds": 10.000388700002077, "generations": 14020, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:43.027021+00:00", "profile": "vegana", "condition": "daily", "run": 6, "seed": 20281210}
+{"event": "export_finished", "utc": "2026-12-10T16:40:53.029412+00:00", "file": "ga-vegana-daily-06.json", "export_seconds": 0.0013700999988941476}
+{"event": "ga_finished", "utc": "2026-12-10T16:40:53.029695+00:00", "profile": "vegana", "condition": "daily", "run": 6, "objective": 8882.20325194734, "duration_seconds": 10.000171600000613, "generations": 13838, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:40:53.029982+00:00", "profile": "vegana", "condition": "daily", "run": 7, "seed": 20281211}
+{"event": "export_finished", "utc": "2026-12-10T16:41:03.031963+00:00", "file": "ga-vegana-daily-07.json", "export_seconds": 0.0010545000004640315}
+{"event": "ga_finished", "utc": "2026-12-10T16:41:03.032261+00:00", "profile": "vegana", "condition": "daily", "run": 7, "objective": 8801.876171857759, "duration_seconds": 10.000068299999839, "generations": 13648, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:41:03.032577+00:00", "profile": "vegana", "condition": "daily", "run": 8, "seed": 20281212}
+{"event": "export_finished", "utc": "2026-12-10T16:41:13.034993+00:00", "file": "ga-vegana-daily-08.json", "export_seconds": 0.0010134000003745314}
+{"event": "ga_finished", "utc": "2026-12-10T16:41:13.035273+00:00", "profile": "vegana", "condition": "daily", "run": 8, "objective": 9060.698684421268, "duration_seconds": 10.000555299997359, "generations": 13999, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:41:13.035548+00:00", "profile": "vegana", "condition": "daily", "run": 9, "seed": 20281213}
+{"event": "export_finished", "utc": "2026-12-10T16:41:23.037959+00:00", "file": "ga-vegana-daily-09.json", "export_seconds": 0.001188700000056997}
+{"event": "ga_finished", "utc": "2026-12-10T16:41:23.038449+00:00", "profile": "vegana", "condition": "daily", "run": 9, "objective": 8613.045329968263, "duration_seconds": 10.000423899997259, "generations": 13669, "stop_reason": "time_limit"}
+{"event": "ga_started", "utc": "2026-12-10T16:41:23.038776+00:00", "profile": "vegana", "condition": "daily", "run": 10, "seed": 20281214}
+{"event": "export_finished", "utc": "2026-12-10T16:41:33.041283+00:00", "file": "ga-vegana-daily-10.json", "export_seconds": 0.001086700001906138}
+{"event": "ga_finished", "utc": "2026-12-10T16:41:33.041548+00:00", "profile": "vegana", "condition": "daily", "run": 10, "objective": 8562.986496371792, "duration_seconds": 10.000635399999737, "generations": 13697, "stop_reason": "time_limit"}
+{"event": "regular_diagnosis_started", "utc": "2026-12-10T16:41:33.200635+00:00"}
+{"event": "export_finished", "utc": "2026-12-10T16:41:34.168052+00:00", "file": "regular-one-day-diagnosis.json", "export_seconds": 0.0007469999982276931}
+{"event": "regular_diagnosis_finished", "utc": "2026-12-10T16:41:34.168387+00:00", "status": "optimal", "incumbent": 0.04707490616966602, "dual_bound": 0.04707490616966602}
+{"event": "completed", "utc": "2026-12-10T16:41:34.189319+00:00", "ga_runs": 60, "milp_references": 6, "exact_solves": 7}

@@ -1,0 +1,23 @@
+{
+  "study": "controlled-whole-meal-selection",
+  "profiles": ["regular", "vegetariana", "vegana"],
+  "conditions": ["mean", "daily"],
+  "runs_per_profile_condition": 10,
+  "seed_base": 20261205,
+  "bootstrap_seed": 20261205,
+  "bootstrap_resamples": 2000,
+  "days": 5,
+  "ga_time_limit_seconds": 30,
+  "solver_time_limit_seconds": 60,
+  "solver_relative_gap": 0.000001,
+  "maximum_exact_solves": 18,
+  "nutrient_penalty_factor": 10007,
+  "carbon_reference_gco2eq_per_day": 2000,
+  "target_configuration": "configs/study-nutrition-protocol.json",
+  "candidate_exclusions": "configs/profile-exclusions.json",
+  "candidate_deduplication": "identical ordered food items and recorded quantities within each profile and meal slot",
+  "missing_nutrient_handling": "retain original calculator behavior (absent fields contribute zero), report field coverage separately; conformity is conditional on recorded coefficients",
+  "vitamin_a_field": "Vitamina A (RAE)",
+  "niacin_field_interpretation": "recorded niacin in mg, compared numerically with 14 mg; not a measurement of niacin equivalents",
+  "public_release": "pending_author_review"
+}
